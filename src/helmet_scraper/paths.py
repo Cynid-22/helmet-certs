@@ -37,5 +37,13 @@ class ProjectPaths:
         return self.data / "changelog.md"
 
     @property
+    def site(self) -> Path:
+        return self.root / "docs"
+
+    @property
+    def site_data(self) -> Path:
+        return self.site / "data" / "helmets.json"
+
+    @property
     def manufacturers_config(self) -> Path:
         return self.root / "config" / "manufacturers.json"

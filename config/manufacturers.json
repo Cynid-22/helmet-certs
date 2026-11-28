@@ -69,7 +69,8 @@
     "collapse_slug_variants": false,
     "content_selector": "main",
     "exclude_selectors": [
-      ".swiper-wrapper"
+      ".swiper-wrapper",
+      ".dropdown-menu"
     ],
     "model_selector": "h1",
     "model_strip_patterns": [
@@ -105,7 +106,8 @@
     "collapse_slug_variants": false,
     "content_selector": "main",
     "exclude_selectors": [
-      ".swiper-wrapper"
+      ".swiper-wrapper",
+      ".dropdown-menu"
     ],
     "model_selector": "h1",
     "model_strip_patterns": [
@@ -408,6 +410,17 @@
     "collapse_slug_variants": true,
     "content_selector": "main",
     "model_selector": "h1",
+    "model_strip_patterns": [
+      "^Limited Edition\\s+"
+    ],
+    "model_lines": [
+      "Supertech M10",
+      "Supertech R10",
+      "S-M7",
+      "S-R7",
+      "SM3 Youth",
+      "SM3"
+    ],
     "render": false,
     "min_interval_seconds": 30,
     "enabled": true
@@ -486,6 +499,17 @@
     "model_selector": "h1",
     "model_strip_patterns": [
       "\\s*[|-].*$"
+    ],
+    "model_lines": [
+      "AVIATOR III",
+      "COMMANDER 2",
+      "CONNOR",
+      "GP800",
+      "MATRYX",
+      "SPARK 2",
+      "STRYCKER",
+      "TWIST 3",
+      "WRAAAP"
     ],
     "render": false,
     "min_interval_seconds": 65,

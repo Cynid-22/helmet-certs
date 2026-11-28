@@ -42,6 +42,7 @@ def collapse_whitespace(text: str) -> str:
 class NameOverrides:
     brand_display_by_key: dict[str, str] = field(default_factory=dict)
     model_key_by_alias_key: dict[tuple[str, str], str] = field(default_factory=dict)
+    model_name_by_key: dict[tuple[str, str], str] = field(default_factory=dict)
     distinct_model_pairs: set[tuple[str, frozenset[str]]] = field(default_factory=set)
     equivalent_groups: list[tuple[str, frozenset[str], str | None]] = field(default_factory=list)
 
@@ -59,6 +60,7 @@ class NameOverrides:
             for entry in json.loads(model_path.read_text(encoding="utf-8")):
                 brand_key = overrides.brand_key(entry["brand"])
                 canonical_key = name_key(entry["model"])
+                overrides.model_name_by_key[(brand_key, canonical_key)] = entry["model"]
                 for alias in entry["aliases"]:
                     overrides.model_key_by_alias_key[(brand_key, name_key(alias))] = canonical_key
         distinct_path = overrides_directory / DISTINCT_MODELS_FILENAME
@@ -91,6 +93,11 @@ class NameOverrides:
 
     def brand_key(self, raw_brand: str) -> str:
         return brand_base_key(self.brand_display(raw_brand))
+
+    def canonical_model_name(self, raw_brand: str, raw_model: str) -> str | None:
+        brand_key = self.brand_key(raw_brand)
+        canonical_key = self.model_key_by_alias_key.get((brand_key, name_key(raw_model)))
+        return self.model_name_by_key.get((brand_key, canonical_key)) if canonical_key else None
 
     def model_key(self, raw_brand: str, raw_model: str) -> str:
         brand_key = self.brand_key(raw_brand)

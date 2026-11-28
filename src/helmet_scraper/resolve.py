@@ -7,7 +7,9 @@ from rapidfuzz import fuzz
 
 from helmet_scraper.certifications import CERTIFICATIONS_BY_ID
 from helmet_scraper.claims import Claim, ClaimField, EvidenceLabel, split_rating_value
-from helmet_scraper.names import NameOverrides, slug
+from helmet_scraper.names import NameOverrides, name_key, slug
+
+LIST_SOURCES = frozenset({"fim", "snell"})
 
 MERGE_SUGGESTION_MIN_SCORE = 85
 HELMET_TYPE_PARENT = {"off-road": "full-face", "adventure": "full-face", "modular": "full-face"}
@@ -154,9 +156,19 @@ def group_claims(claims: list[Claim], overrides: NameOverrides) -> dict[HelmetKe
     return groups
 
 
+def _display_model(claims: list[Claim], overrides: NameOverrides, brand: str) -> str:
+    model = _most_common([claim.model for claim in claims])
+    named_only_by_lists = all(
+        claim.source_id in LIST_SOURCES for claim in claims if name_key(claim.model) == name_key(model)
+    )
+    if named_only_by_lists:
+        return overrides.canonical_model_name(brand, model) or model
+    return model
+
+
 def _build_helmet(claims: list[Claim], overrides: NameOverrides, region: str | None) -> Helmet:
     brand = overrides.brand_display(_most_common([claim.brand for claim in claims]))
-    model = _most_common([claim.model for claim in claims])
+    model = _display_model(claims, overrides, brand)
     claims_by_field: dict[ClaimField, list[Claim]] = defaultdict(list)
     for claim in claims:
         claims_by_field[claim.field].append(claim)

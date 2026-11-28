@@ -3,15 +3,18 @@ from dataclasses import dataclass, field
 from datetime import date
 
 from helmet_scraper.changes import ChangeSet, compare_helmets, render_changelog_section
-from helmet_scraper.claims import read_claims
+from helmet_scraper.certifications import CERTIFICATIONS_BY_ID, CertificationKind
+from helmet_scraper.claims import Claim, ClaimField, read_claims
 from helmet_scraper.fileio import write_text_atomic
 from helmet_scraper.merge_review import PairReview, Verdict, apply_decisions, review_merges
 from helmet_scraper.names import NameOverrides
 from helmet_scraper.paths import ProjectPaths
 from helmet_scraper.resolve import resolve_helmets
+from helmet_scraper.sources.fim import FimSource
 
 CHANGELOG_HEADER = "# Data changelog\n"
 MAX_REVIEW_PASSES = 5
+RACING_LIST_SOURCE = FimSource.source_id
 
 
 @dataclass
@@ -44,8 +47,18 @@ def _prepend_changelog(paths: ProjectPaths, section: str) -> None:
     write_text_atomic(paths.changelog, f"{CHANGELOG_HEADER}\n{section}\n{body}")
 
 
+def is_unlisted_racing_claim(claim: Claim) -> bool:
+    certification = CERTIFICATIONS_BY_ID.get(claim.value) if claim.field == ClaimField.CERTIFICATION else None
+    return certification is not None and certification.kind == CertificationKind.RACING and claim.source_id != RACING_LIST_SOURCE
+
+
 def build(paths: ProjectPaths, run_date: date, apply_review: bool = False) -> BuildReport:
-    claims = [claim for claims_file in sorted(paths.claims.glob("*.jsonl")) for claim in read_claims(claims_file)]
+    claims = [
+        claim
+        for claims_file in sorted(paths.claims.glob("*.jsonl"))
+        for claim in read_claims(claims_file)
+        if not is_unlisted_racing_claim(claim)
+    ]
     overrides = NameOverrides.load(paths.overrides)
     helmets = resolve_helmets(claims, overrides)
     reviews = review_merges(helmets, overrides)

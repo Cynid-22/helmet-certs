@@ -26,6 +26,8 @@ discover -> fetch -> snapshots/ -> extract -> data/claims/*.jsonl -> build -> da
 | `certimoov` | certimoov.com | Certimoov score out of 5, type, test year | List pagination, one page per helmet |
 | `maker-*` | Manufacturer sites in `config/manufacturers.json` | Manufacturer-claimed certifications, features, weight, shell, retention | Generic bot, see below |
 
+FIM homologation is taken only from the three FIM lists. Manufacturer pages that mention FRHPhe-01 or FRHPhe-02 still produce claims in `data/claims/`, but the build ignores them, because the lists name the discipline and only list helmets that are actually homologated. FIM entry names often carry a version note (`PISTA GP RR (Standard Version ECE 22-06)`, `X-Fifteen 02`); these are matched to the maker's helmet in `data/overrides/model_aliases.json`, and a row known only from a list shows the alias's main name.
+
 MOTOCAP (motocap.com.au, which publishes the Australian CRASH helmet ratings) is not scraped: its server refuses all non-browser requests, including robots.txt.
 
 ## Manufacturer bot
@@ -116,6 +118,31 @@ Exit codes: `0` ok, `1` a source failed, `2` the build removed helmets, certific
 Every log line starts with the date and time. Press Ctrl+C once to stop: each site finishes its current page (this can take up to about two minutes on slow sites), everything is saved, and the command exits. Press Ctrl+C a second time to quit at once. Pages already downloaded are kept either way, and all data files are written atomically, so an interruption never leaves a half-written file. After stopping, run `helmet-scraper extract` and `helmet-scraper review --apply`.
 
 Set `HELMET_SCRAPER_CONTACT` to a URL or email to add it to the scraper's User-Agent.
+
+## Website
+
+`docs/` is a static site (plain HTML, CSS and JavaScript, no build step) for searching the helmets and reading the quote behind each claim. It loads `docs/data/helmets.json`, a compact copy of `data/helmets.json` in which each quote is stored once and referenced by index. `build`, `review` and `run` rewrite it; to write it on its own:
+
+```bash
+.venv/Scripts/helmet-scraper site
+python -m http.server 8765 --directory docs
+```
+
+Then open `http://localhost:8765`. Filters, the sort order and the open helmet live in the URL, so any view can be shared as a link. To publish, set GitHub Pages to deploy from the `master` branch, `/docs` folder.
+
+### Feedback form
+
+The "Report wrong information", "Suggest a missing helmet" and "Report a problem" buttons open one Google Form once `docs/feedback.js` has its address. Until then they open a pre-filled GitHub issue on this repository. To set up the form:
+
+1. Create a Google Form with these questions: **What is this about?** (multiple choice with exactly these three options: `Wrong or outdated information`, `A helmet is missing`, `Problem with the website`), **Which helmet? Brand, model and market, for example Arai RX-7V, Europe** (short answer), **Which page on the Helmet certs site were you on? (filled in for you when you use a report button)** (short answer), **What should it say, and where did you see it?** (paragraph), **Link to a source** (short answer, optional), **Email, if you want a reply** (short answer, optional).
+2. In the form's menu choose **Get pre-filled link**, type any text into the helmet and page questions, pick an option for the first question, and copy the link.
+3. In `docs/feedback.js`, set `url` to the part of that link before `?` (it ends in `/viewform`), and set `fields.issue`, `fields.helmet` and `fields.page` to the matching `entry.NNNNNNN` names from the link.
+
+The buttons then pre-fill the helmet's name, market and id and a link back to it.
+
+### Accessibility
+
+The site targets WCAG 2.2 AA: keyboard use throughout, screen reader labels and announced result counts, AA contrast in light, dark and high-contrast modes, reflow at 320 px, and an Accessibility menu in the top bar for text size, colours, contrast, motion and link underlines. The accessibility statement is at `?view=accessibility`.
 
 ## Overrides
 

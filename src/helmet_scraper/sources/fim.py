@@ -2,7 +2,6 @@ from dataclasses import dataclass
 
 from bs4 import BeautifulSoup
 
-from helmet_scraper.certifications import find_certifications
 from helmet_scraper.claims import Claim, ClaimField, EvidenceLabel
 from helmet_scraper.fetching import FetchTarget
 from helmet_scraper.names import collapse_whitespace
@@ -98,8 +97,4 @@ class FimSource:
             claim(ClaimField.HELMET_TYPE, fim_list.helmet_type, heading),
         ]
         claims.extend(claim(ClaimField.ALTERNATE_NAME, name, listing_entry) for name in alternate_names)
-        claims.extend(
-            claim(ClaimField.CERTIFICATION, match.certification_id, listing_entry)
-            for match in find_certifications(listing_entry)
-        )
         return claims

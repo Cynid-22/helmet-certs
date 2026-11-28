@@ -2,6 +2,149 @@
 
 ## 2026-11-28
 
+**Needs review:** removals below.
+
+### Added
+- agv-pista-gp-rr-futuro
+- bell-pro-star
+
+### Removed
+- agv-pista-gp-rr-futuro-version-ece-22-05
+- bell-pro-star-ece-02
+
+## 2026-11-28
+
+**Needs review:** removals below.
+
+### Added
+- airoh-aviator-iii-us
+- airoh-commander-2-us
+- airoh-connor-us
+- airoh-gp800-us
+- airoh-matryx-us
+- airoh-spark-2-us
+- airoh-strycker-us
+- airoh-twist-3-us
+- airoh-wraaap-us
+- alpinestars-s-m7-us
+- alpinestars-s-r7-us
+- alpinestars-sm3-us
+- alpinestars-sm3-youth-us
+- alpinestars-supertech-m10-us
+- alpinestars-supertech-r10-us
+- leatt-moto-9-5
+- lubro-gp-tech
+- suomy-s1-xr-gp-kx-1-race-gp
+- suomy-sr-gp-gp
+
+### Removed
+- acerbis-italia-spa-airstrike-fim-racing-2
+- agv-pista-gp-rr-futuro-version-ece-22-06
+- agv-pista-gp-rr-standard-version-ece-22-05
+- agv-pista-gp-rr-standard-version-ece-22-06
+- airoh-aviator-3-evo
+- airoh-aviator-iii-carbon-us
+- airoh-aviator-iii-glory-us
+- airoh-aviator-iii-sabre-us
+- airoh-aviator-iii-solids-us
+- airoh-commander-2-carbon-us
+- airoh-commander-2-doom-us
+- airoh-commander-2-mavic-us
+- airoh-commander-2-solids-us
+- airoh-connor-nobleman-us
+- airoh-gp800-competition-us
+- airoh-gp800-fim-us
+- airoh-gp800-solids-us
+- airoh-matryx-carbon-us
+- airoh-matryx-solids-us
+- airoh-matryx-thron-us
+- airoh-matryx-vision-us
+- airoh-spark-2-dart-us
+- airoh-spark-2-deco-us
+- airoh-spark-2-solids-us
+- airoh-strycker-solids-us
+- airoh-twist-3-hustle-us
+- airoh-twist-3-solids-us
+- airoh-twist-3-thunder-us
+- airoh-twist-3-triad-us
+- airoh-wraaap-reloaded-us
+- airoh-wraaap-solids-us
+- airoh-wraaap-vision-us
+- alpinestars-limited-edition-s-m7-beast-coast-helmet-ece-dot-us
+- alpinestars-limited-edition-supertech-m10-jett-lawrence-r01-helmet-us
+- alpinestars-limited-edition-supertech-r10-martinator-thai-helmet-us
+- alpinestars-s-m10
+- alpinestars-s-m7-blaster-helmet-ece06-dot-us
+- alpinestars-s-m7-cast-helmet-ece06-dot-us
+- alpinestars-s-m7-core-helmet-ece06-dot-us
+- alpinestars-s-m7-dasher-helmet-ece06-dot-us
+- alpinestars-s-m7-deed-helmet-ece06-dot-us
+- alpinestars-s-m7-solid-helmet-ece06-dot-us
+- alpinestars-s-r10
+- alpinestars-s-r7-a-core-helmet-ece06-dot-us
+- alpinestars-s-r7-solid-helmet-ece06-dot-us
+- alpinestars-s-r7-taiyo-furusato-helmet-ece06-dot-us
+- alpinestars-s-r7-zeal-helmet-ece06-dot-us
+- alpinestars-sm3-falcon-helmet-ece06-dot-us
+- alpinestars-sm3-heat-helmet-ece06-dot-us
+- alpinestars-sm3-jettson-helmet-ece06-dot-us
+- alpinestars-sm3-radium-helmet-ece06-dot-us
+- alpinestars-sm3-solid-helmet-ece06-dot-us
+- alpinestars-sm3-youth-falcon-helmet-ece06-dot-us
+- alpinestars-sm3-youth-fray-helmet-ece06-dot-us
+- alpinestars-sm3-youth-jettson-helmet-ece-dot-us
+- alpinestars-sm3-youth-radium-helmet-ece06-dot-us
+- alpinestars-sm3-youth-solid-helmet-ece06-dot-us
+- alpinestars-sm3-youth-wurx-helmet-ece06-dot-us
+- alpinestars-supertech-m10-era-helmet-us
+- alpinestars-supertech-m10-fame-helmet-us
+- alpinestars-supertech-m10-flood-helmet-us
+- alpinestars-supertech-m10-solid-helmet-us
+- alpinestars-supertech-r10-arius-helmet-ece06-dot-us
+- alpinestars-supertech-r10-element-helmet-us
+- alpinestars-supertech-r10-solid-helmet-us
+- alpinestars-supertech-r10-team-helmet-us
+- arai-rx-7v-racing
+- arai-rx-7x-racing
+- bell-pro-star-ece
+- bell-pro-star-ece-22-06
+- just1-j-gp-r-02
+- leatt-corporation-moto-9-5
+- lubro-helmet-gp-tech
+- mt-axxis-kre-plus
+- nexx-nexx-x-r3-r
+- rymic-s-gt-22-06
+- scorpion-exo-race-air-exo-warp-exo-race-air-fim-racing-2
+- scorpion-vx-22-air-fim-racing-2
+- shoei-x-fifteen-02
+- shoei-x-spr-pro-02
+- suomy-kyt-s1-xr-gp-kx-1-race-gp
+- suomy-kyt-sr-gp-gp
+- yohe-fg-101-22-06
+
+### Changed
+- acerbis-airstrike-fim-racing-2-eu: +fim_frhphe_02_offroad; -fim_frhphe_02; type None -> off-road
+- agv-pista-gp-rr-eu: +fim_frhphe_01
+- agv-pista-gp-rr-futuro-version-ece-22-05: -ece_22_05
+- agv-pista-gp-rr-us: +fim_frhphe_01
+- airoh-aviator-3-eu: +fim_frhphe_02_offroad; -fim_frhphe_02; type None -> off-road
+- arai-mx-v-fim-racing-2-eu: -fim_frhphe_02
+- arai-rx-7v-eu: -fim_frhphe_02
+- arai-rx-7v-us: +fim_frhphe_01
+- bell-moto-10-gp-us: -fim_frhphe_02
+- bell-pro-star-ece-02: +fim_frhphe_01
+- just1-j-gp-r: +fim_frhphe_02_circuit
+- ls2-x-force-pro: -fim_frhphe_02
+- nexx-x-r3r-eu: +fim_frhphe_01; type None -> full-face
+- nhk-neo-gp-id: -fim_frhphe_02
+- scorpion-exo-race-air-carbon-eu: +fim_frhphe_02_circuit; type None -> full-face
+- scorpion-exo-warp-carbon-us: +fim_frhphe_02_circuit; -fim_frhphe_02; type None -> full-face
+- scorpion-vx-22-air-eu: +fim_frhphe_02_offroad; type None -> off-road
+- shoei-x-fifteen-us: +fim_frhphe_02_circuit
+- shoei-x-spr-pro-eu: +fim_frhphe_02_circuit
+
+## 2026-11-28
+
 ### Added
 - airoh-aviator-iii-carbon-us
 - airoh-aviator-iii-glory-us

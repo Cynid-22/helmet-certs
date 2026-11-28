@@ -12,6 +12,7 @@ from helmet_scraper.build import build
 from helmet_scraper.fetching import Fetcher, PolitenessPolicy
 from helmet_scraper.paths import ProjectPaths
 from helmet_scraper.pipeline import extract_source, fetch_source
+from helmet_scraper.site_data import export_site_data
 from helmet_scraper.snapshots import SnapshotStore
 from helmet_scraper.sources import ALL_SOURCES
 
@@ -180,6 +181,8 @@ def _run(args: argparse.Namespace) -> int:
         sources_ok &= run_extract(sources, store, paths)
     if args.command in ("build", "run", "review"):
         build_ok = run_build(paths, apply_review=args.command == "run" or getattr(args, "apply", False))
+    if args.command in ("build", "run", "review", "site"):
+        _log(f"  site data: {export_site_data(paths)}")
     _log(f"[done] {args.command}")
 
     if not sources_ok:
@@ -204,6 +207,7 @@ def main(argv: list[str] | None = None) -> int:
                 "--missing-only", action="store_true", help="skip pages that already have a saved snapshot, whatever their date"
             )
     subcommands.add_parser("build")
+    subcommands.add_parser("site", help="write docs/data/helmets.json for the website from data/helmets.json")
     models_command = subcommands.add_parser("models", help="show model names per manufacturer site and suggest model_lines")
     models_command.add_argument("--source", action="append", dest="sources", help="source id; repeatable")
     review_command = subcommands.add_parser("review", help="classify similar model names and rebuild")

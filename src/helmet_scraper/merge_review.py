@@ -10,9 +10,7 @@ from pydantic import BaseModel
 
 from helmet_scraper.fileio import write_text_atomic
 from helmet_scraper.names import DISTINCT_MODELS_FILENAME, MODEL_ALIASES_FILENAME, NameOverrides, name_key
-from helmet_scraper.resolve import Evidence, Helmet, fuzzy_pairs
-
-LIST_SOURCES = frozenset({"fim", "snell"})
+from helmet_scraper.resolve import LIST_SOURCES, Evidence, Helmet, fuzzy_pairs
 MAX_HELMETS_SHARING_URL = 2
 MAX_CODE_TOKEN_LENGTH = 2
 LABEL_NOISE = re.compile(r"\bfim\s*racing\s*#?\s*\d*\b|\b(?:motorcycle|helmets?)\b", re.IGNORECASE)

@@ -18,15 +18,6 @@
     "auto": true
   },
   {
-    "brand": "AGV",
-    "models": [
-      "PISTA GP RR (Standard Version ECE 22-05)",
-      "PISTA GP RR (Standard Version ECE 22-06)"
-    ],
-    "reason": "listed as separate entries on the same fim list page; model codes differ (05, 06)",
-    "auto": true
-  },
-  {
     "brand": "Alpinestars",
     "models": [
       "S-M10 FIM RACING #2",
@@ -690,24 +681,6 @@
       "RF-SR2"
     ],
     "reason": "maker-shoei-us has a separate page for each; listed as separate entries on the same snell list page; model codes differ (2)",
-    "auto": true
-  },
-  {
-    "brand": "Shoei",
-    "models": [
-      "X-Fifteen",
-      "X-Fifteen 02"
-    ],
-    "reason": "model codes differ (02)",
-    "auto": true
-  },
-  {
-    "brand": "Shoei",
-    "models": [
-      "X-SPR Pro",
-      "X-SPR Pro 02"
-    ],
-    "reason": "model codes differ (02)",
     "auto": true
   },
   {
@@ -2463,6 +2436,24 @@
       "SKWAL JET Blank Black"
     ],
     "reason": "maker-shark-eu has a separate page for each; model codes differ (rs)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "Supertech M10",
+      "Supertech R10"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (m, r)",
+    "auto": true
+  },
+  {
+    "brand": "Suomy",
+    "models": [
+      "SR GP (GP)",
+      "SR GPR (GPR)"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (gp)",
     "auto": true
   }
 ]

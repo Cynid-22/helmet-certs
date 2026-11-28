@@ -37,6 +37,28 @@ def test_model_aliases_merge_renamed_models(tmp_path):
     assert len(resolve_helmets(claims, overrides)) == 1
 
 
+def test_list_only_row_shows_the_alias_main_name(tmp_path):
+    overrides = overrides_with(
+        tmp_path,
+        model_aliases=[{"brand": "ACME", "model": "Racer GP", "aliases": ["Racer GP (Version ECE 22-05)", "Racer GP ECE 22-06"]}],
+    )
+    claims = [
+        make_claim(source_id="fim", model="Racer GP (Version ECE 22-05)", value="fim_frhphe_01"),
+        make_claim(source_id="fim", model="Racer GP ECE 22-06", value="fim_frhphe_01", snippet="b"),
+    ]
+    [helmet] = resolve_helmets(claims, overrides)
+    assert helmet.model == "Racer GP"
+
+
+def test_maker_name_wins_over_the_alias_main_name(tmp_path):
+    overrides = overrides_with(
+        tmp_path, model_aliases=[{"brand": "ACME", "model": "Racer Air", "aliases": ["Racer Warp"]}]
+    )
+    claims = [make_claim(source_id="maker-acme-us", region="US", model="Racer Warp", value="dot")]
+    [helmet] = resolve_helmets(claims, overrides)
+    assert helmet.model == "Racer Warp"
+
+
 def test_regions_stay_separate_rows(tmp_path):
     claims = [make_claim(region="US", value="dot"), make_claim(region="EU")]
     helmets = resolve_helmets(claims, overrides_with(tmp_path))

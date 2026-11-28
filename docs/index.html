@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Helmet certification database</title>
+<meta name="description" content="Motorcycle helmets and the safety certifications their makers and test bodies list, each linked to the sentence it was read from.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<script>document.documentElement.classList.add("js");try{const root=document.documentElement;const allowed={mode:["dark","light"],text:["large","larger"],contrast:["high"],motion:["reduce"],links:["underline"]};for(const [name,values] of Object.entries(allowed)){const value=localStorage.getItem(name);if(values.includes(value))root.dataset[name]=value;}}catch(error){}</script>
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="container topbar__inner">
+    <a class="wordmark" href="./" aria-label="Helmet certs, home">Helmet certs</a>
+    <nav class="tabs" aria-label="Views">
+      <a class="tabs__link" href="?view=helmets" data-view="helmets">Helmets</a>
+      <a class="tabs__link" href="?view=standards" data-view="standards">Standards</a>
+      <a class="tabs__link" href="?view=sources" data-view="sources">Sources</a>
+      <a class="tabs__link" href="?view=method" data-view="method">Method</a>
+    </nav>
+    <p class="topbar__date">Data from <time id="generated-on" class="num">loading</time></p>
+    <button type="button" class="key key--small mode-toggle" id="mode-toggle" aria-pressed="false">Dark mode</button>
+    <button type="button" class="key key--small" id="open-display" aria-haspopup="dialog">Accessibility</button>
+  </div>
+</header>
+
+<main id="main">
+  <section class="intro container" aria-labelledby="intro-title">
+    <h1 id="intro-title">Motorcycle helmet certifications</h1>
+    <p class="lead">Look up which safety standards a helmet meets. Every mark links to the page it was read from.</p>
+  </section>
+
+  <noscript>
+    <div class="container notice">
+      <p>Search and filters need JavaScript. The full dataset is one file: <a href="data/helmets.json">data/helmets.json</a>.</p>
+    </div>
+  </noscript>
+
+  <section class="view container" id="view-helmets" data-view-panel="helmets" aria-label="Helmets">
+    <div class="workbench">
+      <aside class="filters" id="filters" aria-labelledby="filters-title">
+        <div class="filters__head">
+          <h2 id="filters-title" class="filters__title">Filters</h2>
+          <button type="button" class="key key--small" id="clear-filters">Clear all</button>
+          <button type="button" class="key key--small filters__close" id="close-filters">Show results</button>
+        </div>
+        <form id="filter-form" class="filters__form" role="search" aria-label="Filter helmets">
+          <div class="field">
+            <label for="q" class="field__label">Search</label>
+            <input class="input" id="q" name="q" type="search" autocomplete="off" spellcheck="false" placeholder="Brand, model or old name">
+          </div>
+          <fieldset class="facet" data-facet="cert">
+            <legend class="facet__legend">Certifications</legend>
+            <p class="facet__note">Shows helmets that list every mark you tick.</p>
+            <div class="facet__groups" id="facet-cert"></div>
+          </fieldset>
+          <fieldset class="facet" data-facet="sharp">
+            <legend class="facet__legend">SHARP rating, at least</legend>
+            <div class="tray" id="facet-sharp" role="radiogroup" aria-label="Minimum SHARP stars"></div>
+          </fieldset>
+          <fieldset class="facet" data-facet="type">
+            <legend class="facet__legend">Helmet type</legend>
+            <div class="keys" id="facet-type"></div>
+          </fieldset>
+          <fieldset class="facet" data-facet="region">
+            <legend class="facet__legend">Market</legend>
+            <div class="keys" id="facet-region"></div>
+          </fieldset>
+          <fieldset class="facet" data-facet="feature">
+            <legend class="facet__legend">Features</legend>
+            <div class="keys" id="facet-feature"></div>
+            <div class="field field--inline">
+              <div class="range__head">
+                <p class="field__label" id="weight-label">Weight</p>
+                <p class="range__value num" id="weight-value" aria-hidden="true">Any</p>
+              </div>
+              <div class="range" role="group" aria-labelledby="weight-label">
+                <div class="range__track" aria-hidden="true"><span class="range__fill" id="weight-fill"></span></div>
+                <input class="range__input" type="range" id="minw" aria-label="Lightest weight">
+                <input class="range__input" type="range" id="maxw" aria-label="Heaviest weight">
+              </div>
+              <p class="field__help">A range leaves out helmets with no stated weight.</p>
+            </div>
+          </fieldset>
+          <details class="facet facet--brand" id="brand-facet">
+            <summary>Brand <span class="facet__picked num" id="brand-picked"></span></summary>
+            <div class="facet__body">
+              <label for="brand-find" class="visually-hidden">Find a brand</label>
+              <input class="input input--small" id="brand-find" type="search" autocomplete="off" placeholder="Find a brand">
+              <div class="facet__options facet__options--scroll" id="facet-brand" role="group" aria-label="Brands"></div>
+            </div>
+          </details>
+        </form>
+      </aside>
+      <div class="filters__backdrop" id="filters-backdrop" hidden></div>
+
+      <div class="results" aria-labelledby="results-title">
+        <h2 class="visually-hidden" id="results-title">Results</h2>
+        <div class="toolbar">
+          <p class="toolbar__count" id="result-count" role="status" aria-live="polite">Loading helmets</p>
+          <button type="button" class="key key--small toolbar__filters" id="open-filters" aria-controls="filters" aria-expanded="false">Filters <span class="num" id="filter-total"></span></button>
+          <a class="key key--small toolbar__suggest" data-feedback="missing" href="#" target="_blank" rel="noopener noreferrer" hidden>Suggest a missing helmet<span class="visually-hidden"> (opens in a new tab)</span></a>
+        </div>
+        <div class="active" id="active-filters" aria-label="Active filters"></div>
+
+        <table class="grid" id="helmet-table">
+          <caption class="visually-hidden">Helmets and the certifications found for each. Select a column heading to sort by it.</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="col-helmet" data-sort-col="brand"><button type="button" class="sort" data-sort="brand">Helmet</button></th>
+              <th scope="col" class="col-market" data-sort-col="market"><button type="button" class="sort" data-sort="market">Market</button></th>
+              <th scope="col" class="col-type" data-sort-col="type"><button type="button" class="sort" data-sort="type">Type</button></th>
+              <th scope="col" class="col-certs" data-sort-col="certs"><button type="button" class="sort" data-sort="certs">Certifications found</button></th>
+              <th scope="col" class="col-sharp" data-sort-col="sharp"><button type="button" class="sort" data-sort="sharp">SHARP</button></th>
+              <th scope="col" class="col-weight num" data-sort-col="weight"><button type="button" class="sort" data-sort="weight">Weight</button></th>
+            </tr>
+          </thead>
+          <tbody id="helmet-rows">
+            <tr class="skeleton" aria-hidden="true"><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+            <tr class="skeleton" aria-hidden="true"><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+            <tr class="skeleton" aria-hidden="true"><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+            <tr class="skeleton" aria-hidden="true"><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+            <tr class="skeleton" aria-hidden="true"><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+            <tr class="skeleton" aria-hidden="true"><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td><td><span></span></td></tr>
+          </tbody>
+        </table>
+
+        <div class="empty" id="empty-state" hidden>
+          <h3>No helmet matches every filter</h3>
+          <p>Certification filters must all match, so each extra mark narrows the list. Remove one above, or start again.</p>
+          <button type="button" class="key" id="empty-clear">Clear all filters</button>
+        </div>
+        <div class="failure" id="error-state" role="alert" hidden>
+          <h3>The helmet data did not load</h3>
+          <p id="error-detail">Reload the page. If it keeps failing, the raw file is at <a href="data/helmets.json">data/helmets.json</a>.</p>
+          <button type="button" class="key" id="retry-load">Try again</button>
+        </div>
+        <div class="more">
+          <button type="button" class="key" id="show-more" hidden>Show the next 100</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="view container" id="view-standards" data-view-panel="standards" aria-labelledby="standards-title" hidden>
+    <div class="view__head">
+      <h2 id="standards-title" tabindex="-1">Standards the scraper reads for</h2>
+      <p>Each mark is matched by its exact wording on the source page. Standards no helmet lists yet are hidden; each section can show them.</p>
+    </div>
+    <div id="standards-body"></div>
+  </section>
+
+  <section class="view container" id="view-sources" data-view-panel="sources" aria-labelledby="sources-title" hidden>
+    <div class="view__head">
+      <h2 id="sources-title" tabindex="-1">Where each claim was read</h2>
+      <p>Pages are saved as snapshots when read, so every quote can be checked against the copy it came from.</p>
+    </div>
+    <div id="sources-body"></div>
+  </section>
+
+  <section class="view container prose" id="view-method" data-view-panel="method" aria-labelledby="method-title" hidden>
+    <div class="view__head">
+      <h2 id="method-title" tabindex="-1">How a claim gets in</h2>
+    </div>
+    <div class="method">
+      <div class="method__part">
+        <h3>Read, save, match</h3>
+        <p>A scraper reads each maker&rsquo;s product pages and the published lists from SHARP, Snell, FIM and Certimoov. Every page is saved as a snapshot, then searched for the exact wording of each standard. A match keeps the sentence it was found in, the page address, the date and the snapshot&rsquo;s hash.</p>
+      </div>
+      <div class="method__part">
+        <h3>What the labels mean</h3>
+        <dl class="terms">
+          <div><dt>Manufacturer claim</dt><dd>The maker&rsquo;s own page says it. DOT in particular is self-certified by the maker.</dd></div>
+          <div><dt>Official list</dt><dd>The helmet appears on the certifying body&rsquo;s own list, as with Snell and FIM.</dd></div>
+          <div><dt>Independent rating</dt><dd>A test programme&rsquo;s score, such as SHARP stars. A rating, not a pass or fail.</dd></div>
+        </dl>
+      </div>
+      <div class="method__part">
+        <h3>What it cannot tell you</h3>
+        <p>A missing mark means no source read for this run named it, not that the helmet lacks it. Certification is pass or fail, so more marks do not make a helmet safer than another. Regional versions are listed separately because they can carry different approvals.</p>
+        <p>Check the label sewn inside the helmet and the maker&rsquo;s own page before you buy.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="view container prose" id="view-accessibility" data-view-panel="accessibility" aria-labelledby="accessibility-title" hidden>
+    <div class="view__head">
+      <h2 id="accessibility-title" tabindex="-1">Accessibility</h2>
+      <p>This site aims to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. Last reviewed 28 November 2026.</p>
+    </div>
+    <div class="method">
+      <div class="method__part">
+        <h3>What is built in</h3>
+        <ul class="plain-list">
+          <li>Every control works with a keyboard, with a visible focus outline.</li>
+          <li>Labels, headings and table headers are marked up for screen readers, and result counts are announced as filters change.</li>
+          <li>The Accessibility button sets text size, colours, higher contrast, reduced motion and always-underlined links. Settings stay on this device.</li>
+          <li>Dark mode, phone layouts and zoom up to 400% without sideways scrolling.</li>
+        </ul>
+      </div>
+      <div class="method__part">
+        <h3>Known limits</h3>
+        <p>Quotes are copied exactly as they appear on the source pages, so some are in other languages or contain characters the source page garbled. Linked maker and test body pages are run by others and may not meet the same standard.</p>
+      </div>
+      <div class="method__part">
+        <h3>Report a barrier</h3>
+        <p>If something on this site is hard to use, tell us what page and what happened, and we will fix it or send the information another way.</p>
+        <p><a data-feedback="site" href="#" target="_blank" rel="noopener noreferrer" hidden>Report it on the feedback page<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+        <p><a href="https://github.com/Cynid-22/helmet-certs/issues" target="_blank" rel="noopener noreferrer">Open an issue on GitHub<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog class="settings" id="display-settings" aria-labelledby="display-title">
+  <form method="dialog" class="settings__form">
+    <div class="settings__head">
+      <h2 id="display-title">Accessibility</h2>
+      <button type="submit" class="key key--small" value="close">Close</button>
+    </div>
+    <fieldset class="facet">
+      <legend class="facet__legend">Text size</legend>
+      <div class="keys">
+        <label class="opt"><input class="opt__input" type="radio" name="text" value="standard"><span class="opt__label">Standard</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="text" value="large"><span class="opt__label">Large</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="text" value="larger"><span class="opt__label">Larger</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="facet">
+      <legend class="facet__legend">Colours</legend>
+      <div class="keys">
+        <label class="opt"><input class="opt__input" type="radio" name="mode" value="system"><span class="opt__label">Match device</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="mode" value="light"><span class="opt__label">Light</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="mode" value="dark"><span class="opt__label">Dark</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="facet">
+      <legend class="facet__legend">Contrast</legend>
+      <div class="keys">
+        <label class="opt"><input class="opt__input" type="radio" name="contrast" value="standard"><span class="opt__label">Standard</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="contrast" value="high"><span class="opt__label">High</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="facet">
+      <legend class="facet__legend">Motion</legend>
+      <div class="keys">
+        <label class="opt"><input class="opt__input" type="radio" name="motion" value="system"><span class="opt__label">Match device</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="motion" value="reduce"><span class="opt__label">Reduce</span></label>
+      </div>
+    </fieldset>
+    <fieldset class="facet">
+      <legend class="facet__legend">Links</legend>
+      <div class="keys">
+        <label class="opt"><input class="opt__input" type="radio" name="links" value="standard"><span class="opt__label">Standard</span></label>
+        <label class="opt"><input class="opt__input" type="radio" name="links" value="underline"><span class="opt__label">Always underline</span></label>
+      </div>
+    </fieldset>
+    <div class="settings__foot">
+      <button type="button" class="key key--small" id="reset-display">Reset to default</button>
+      <a href="?view=accessibility" data-view="accessibility" data-close-settings>Read the accessibility statement</a>
+    </div>
+  </form>
+</dialog>
+
+<footer class="footer">
+  <div class="container footer__inner">
+    <p>Informational only. Not affiliated with any manufacturer or test body.</p>
+    <p>Brand names identify products and imply no endorsement.</p>
+    <p><a href="data/helmets.json">Download the dataset</a> (JSON)</p>
+    <p><a href="?view=accessibility" data-view="accessibility">Accessibility</a></p>
+    <p><a data-feedback="site" href="#" target="_blank" rel="noopener noreferrer" hidden>Report a problem<span class="visually-hidden"> (opens in a new tab)</span></a></p>
+  </div>
+</footer>
+</body>
+</html>

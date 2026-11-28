@@ -40,10 +40,10 @@ def test_extracts_every_listed_helmet(fim_snapshot, fim_listing_html):
     }
 
 
-def test_ece_version_in_model_name_becomes_claim(fim_snapshot, fim_listing_html):
+def test_ece_version_in_model_name_is_only_a_version_label(fim_snapshot, fim_listing_html):
     claims = FimSource().extract(fim_snapshot, fim_listing_html)
-    ece_models = {claim.model for claim in claims if claim.value == "ece_22_06"}
-    assert ece_models == {"RACER TWO (Version ECE 22-06)"}
+    certifications = {claim.value for claim in claims if claim.field == ClaimField.CERTIFICATION}
+    assert certifications == {"fim_frhphe_01"}
 
 
 def test_pipe_separated_names_become_alternate_names(fim_snapshot, fim_listing_html):

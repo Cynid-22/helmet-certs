@@ -11,31 +11,34 @@
   },
   {
     "brand": "Alpinestars",
-    "model": "S-R10",
+    "model": "Supertech R10",
     "aliases": [
-      "S-R10 FIM RACING #2"
+      "S-R10 FIM RACING #2",
+      "S-R10"
     ],
-    "reason": "names differ only by a label such as FIM Racing #N",
-    "auto": true
+    "reason": "matched by hand against the FIM homologation lists: S-R10 is Alpinestars' short name",
+    "auto": false
   },
   {
     "brand": "Arai",
     "model": "RX-7V",
     "aliases": [
-      "RX-7V FIM Racing#2"
+      "RX-7V FIM Racing#2",
+      "RX-7V Racing"
     ],
-    "reason": "names differ only by a label such as FIM Racing #N",
-    "auto": true
+    "reason": "matched by hand against the FIM homologation lists: Racing is the race-spec version of the same shell",
+    "auto": false
   },
   {
     "brand": "Arai",
     "model": "RX-7X",
     "aliases": [
       "RX-7X FIM Racing #1",
-      "RX-7X FIM Racing#2"
+      "RX-7X FIM Racing#2",
+      "RX-7X Racing"
     ],
-    "reason": "names differ only by a label such as FIM Racing #N",
-    "auto": true
+    "reason": "matched by hand against the FIM homologation lists: Racing is the race-spec version of the same shell",
+    "auto": false
   },
   {
     "brand": "Shark",
@@ -49,11 +52,12 @@
   },
   {
     "brand": "Alpinestars",
-    "model": "S-M10",
+    "model": "Supertech M10",
     "aliases": [
-      "S-M10 FIM RACING #2"
+      "S-M10 FIM RACING #2",
+      "S-M10"
     ],
-    "reason": "checked on FIM page: two label versions (2 and 3) of the same helmet",
+    "reason": "matched by hand against the FIM homologation lists: S-M10 is Alpinestars' short name, as in its own product URLs",
     "auto": false
   },
   {
@@ -63,5 +67,120 @@
       "Alpha Boxer"
     ],
     "reason": "same helmet; the shop writes the name both ways"
+  },
+  {
+    "brand": "AGV",
+    "model": "PISTA GP RR",
+    "aliases": [
+      "PISTA GP RR (Standard Version ECE 22-05)",
+      "PISTA GP RR (Standard Version ECE 22-06)"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: the ECE note only names the version",
+    "auto": false
+  },
+  {
+    "brand": "AGV",
+    "model": "PISTA GP RR FUTURO",
+    "aliases": [
+      "PISTA GP RR FUTURO (VERSION ECE 22-05)",
+      "PISTA GP RR FUTURO VERSION ECE 22-06"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: the ECE note only names the version",
+    "auto": false
+  },
+  {
+    "brand": "Airoh",
+    "model": "AVIATOR 3",
+    "aliases": [
+      "AVIATOR 3 EVO",
+      "AVIATOR III"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: Airoh's EU page for this row is /prodotto/aviator-3-evo/ and the US site writes III",
+    "auto": false
+  },
+  {
+    "brand": "Bell",
+    "model": "Pro Star",
+    "aliases": [
+      "Pro Star ECE",
+      "Pro Star ECE 22-06",
+      "PRO STAR ECE (02)"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: one helmet listed per ECE version and FIM phase",
+    "auto": false
+  },
+  {
+    "brand": "Nexx",
+    "model": "X.R3R",
+    "aliases": [
+      "NEXX X.R3 R"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: same name written with spaces",
+    "auto": false
+  },
+  {
+    "brand": "Scorpion",
+    "model": "VX-22 AIR",
+    "aliases": [
+      "VX-22 AIR FIM RACING #2"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: FIM Racing #2 is a label",
+    "auto": false
+  },
+  {
+    "brand": "Scorpion",
+    "model": "EXO-RACE AIR",
+    "aliases": [
+      "EXO-RACE AIR _ EXO-WARP_ EXO-RACE AIR FIM RACING #2",
+      "EXO-RACE AIR CARBON",
+      "EXO-WARP CARBON"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: FIM lists EXO-Race Air (EU) and EXO-Warp (US) as one helmet",
+    "auto": false
+  },
+  {
+    "brand": "Shoei",
+    "model": "X-Fifteen",
+    "aliases": [
+      "X-Fifteen 02"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: 02 marks the FRHPhe-02 homologation of the same helmet",
+    "auto": false
+  },
+  {
+    "brand": "Shoei",
+    "model": "X-SPR Pro",
+    "aliases": [
+      "X-SPR Pro 02"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: 02 marks the FRHPhe-02 homologation of the same helmet",
+    "auto": false
+  },
+  {
+    "brand": "Just1",
+    "model": "J-GP R",
+    "aliases": [
+      "J-GP R (02)"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: (02) marks the FRHPhe-02 homologation of the same helmet",
+    "auto": false
+  },
+  {
+    "brand": "Rymic",
+    "model": "S-GT",
+    "aliases": [
+      "S-GT_22-06"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
+    "auto": false
+  },
+  {
+    "brand": "Yohe",
+    "model": "FG-101",
+    "aliases": [
+      "FG-101_22-06"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
+    "auto": false
   }
 ]

@@ -1,5 +1,6 @@
 {
   "6D": ["6D HELMETS"],
+  "Acerbis": ["ACERBIS ITALIA SPA"],
   "AGV": [],
   "Airoh": [],
   "Alpinestars": [],
@@ -8,7 +9,10 @@
   "Caberg": [],
   "HJC": [],
   "Kabuto": [],
+  "Leatt": ["LEATT CORPORATION"],
   "LS2": [],
+  "Lubro": ["LUBRO HELMET"],
+  "MT": ["MT - AXXIS"],
   "Nexx": ["NEXXPRO"],
   "Nolan": [],
   "Schuberth": [],
@@ -18,6 +22,6 @@
   "Shoei": [],
   "Simpson": [],
   "Sparco": [],
-  "Suomy": [],
+  "Suomy": ["SUOMY (KYT)"],
   "X-Lite": ["X-LITE - NOLAN", "X Lite"]
 }
