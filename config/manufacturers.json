@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "shoei-us",
+    "brand": "Shoei",
+    "market": "US",
+    "sitemaps": [
+      "https://shoei-helmets.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://shoei-helmets\\.com/products/[a-z0-9-]+\\.html$",
+    "collapse_slug_variants": true,
+    "content_selector": "main"
+  },
+  {
+    "id": "shoei-eu",
+    "brand": "Shoei",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.shoei-europe.com/helmet-sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.shoei-europe\\.com/products/[a-z0-9-]+/$",
+    "content_selector": "main"
+  },
+  {
+    "id": "arai-us",
+    "brand": "Arai",
+    "market": "US",
+    "listing_pages": [
+      "https://www.araiamericas.com/helmets"
+    ],
+    "product_url_include": "^https://www\\.araiamericas\\.com/[a-z0-9-]+-variation$",
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav"
+    ],
+    "model_strip_patterns": [
+      "\\s*\\|.*$"
+    ]
+  },
+  {
+    "id": "arai-eu",
+    "brand": "Arai",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.araihelmet.eu/sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.araihelmet\\.eu/en/collection/detail/[a-z0-9-]+$",
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav"
+    ],
+    "render": true,
+    "min_interval_seconds": 3,
+    "product_url_exclude": "brochure|/detail/20\\d\\d|compare|-xs-xxxl$"
+  },
+  {
+    "id": "agv-gb",
+    "brand": "AGV",
+    "market": "UK",
+    "sitemaps": [
+      "https://www.agv.com/sitemap_index.xml"
+    ],
+    "sitemap_child_include": "^https://www\\.agv\\.com/sitemap_\\d+-product\\.xml",
+    "product_url_include": "^https://www\\.agv\\.com/gb/en/[^/]*(helmet|e2206|e2205)[^/]*-[0-9A-Za-z]+\\.html$",
+    "product_url_exclude": "/gb/en/((agv-)?visor|[^/]*replacement|pinlock|racing-kit|agv-(crown|cheek|legends|tricolore|rubber)|helmet-bag|sunvisor)|helmet-(bag|sack)",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "exclude_selectors": [
+      ".swiper-wrapper"
+    ],
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "\\s+AGV\\s+(DOT\\(E2206\\)|E2206)",
+      "\\s+DOT\\(E2206\\)",
+      "\\s+E2206\\b",
+      "\\s+MPLK\\b",
+      "\\s*-\\s*(motorbike|full-face|full face|flip-up|motorcycle).*$"
+    ],
+    "render": false,
+    "min_interval_seconds": 5,
+    "model_lines": [
+      "AX9",
+      "K1 S",
+      "K3",
+      "K5 JET EVO",
+      "K5",
+      "K6 S",
+      "K7",
+      "PISTA GP RR",
+      "STREETMODULAR",
+      "TOURMODULAR",
+      "ETERES",
+      "IRIDES"
+    ]
+  },
+  {
+    "id": "agv-us",
+    "brand": "AGV",
+    "market": "US",
+    "product_url_include": "^https://www\\.agv\\.com/us/en/[^/]*(helmet|e2206)[^/]*-[0-9A-Za-z]+\\.html$",
+    "product_url_exclude": "/us/en/((agv-)?visor|[^/]*replacement|pinlock|racing-kit|agv-(crown|cheek|legends|tricolore|rubber)|helmet-bag|sunvisor)|helmet-(bag|sack)",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "exclude_selectors": [
+      ".swiper-wrapper"
+    ],
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "\\s+AGV\\s+(DOT\\(E2206\\)|E2206)",
+      "\\s+DOT\\(E2206\\)",
+      "\\s+E2206\\b",
+      "\\s+MPLK\\b",
+      "\\s*-\\s*(motorbike|full-face|full face|flip-up|motorcycle).*$"
+    ],
+    "render": false,
+    "min_interval_seconds": 5,
+    "listing_pages": [
+      "https://www.agv.com/us/en/full-face/ax9/?start=0&sz=100",
+      "https://www.agv.com/us/en/full-face/k1-s/?start=0&sz=100",
+      "https://www.agv.com/us/en/full-face/k3/?start=0&sz=100",
+      "https://www.agv.com/us/en/full-face/k6-s/?start=0&sz=100",
+      "https://www.agv.com/us/en/full-face/k7/?start=0&sz=100",
+      "https://www.agv.com/us/en/full-face/pista-gp-rr/?start=0&sz=100",
+      "https://www.agv.com/us/en/modular/streetmodular/?start=0&sz=100",
+      "https://www.agv.com/us/en/modular/tourmodular/?start=0&sz=100",
+      "https://www.agv.com/us/en/full-face/?start=0&sz=100",
+      "https://www.agv.com/us/en/modular/?start=0&sz=100",
+      "https://www.agv.com/us/en/outlet/?start=0&sz=100"
+    ],
+    "model_lines": [
+      "AX9",
+      "K1 S",
+      "K3",
+      "K5 JET EVO",
+      "K5",
+      "K6 S",
+      "K7",
+      "PISTA GP RR",
+      "STREETMODULAR",
+      "TOURMODULAR",
+      "ETERES",
+      "IRIDES"
+    ]
+  },
+  {
+    "id": "bell-us",
+    "brand": "Bell",
+    "market": "US",
+    "sitemaps": [
+      "https://www.bellhelmets.com/sitemap_index.xml"
+    ],
+    "product_url_include": "^https://www\\.bellhelmets\\.com/product/[^/]+/250(03|04|05|07|10)\\d{13}\\.html$",
+    "collapse_slug_variants": false,
+    "content_selector": "#maincontent",
+    "model_selector": "h1.product-name",
+    "render": false,
+    "min_interval_seconds": 3,
+    "model_strip_patterns": [
+      "\\s+(Slayco\\s+)?(Special|Limited)\\s+Edition$"
+    ]
+  },
+  {
+    "id": "scorpion-na",
+    "brand": "Scorpion",
+    "market": "US",
+    "sitemaps": [
+      "https://scorpionexo.com/na/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://scorpionexo\\.com/na/product/[a-z0-9-]+/$",
+    "product_url_exclude": "(glove|jacket|pant|armor|protector|shield|visor|screw|kit|cord|cap|hat|pad|liner|cover|skirt|baseplate|donut|boot|shirt|vest|hoodie|sock|jean|bag|sticker|mask|balaclava|bracket|spoiler|peak|strap|plate|mount|shoulder|hip|elbow|knee|back|bluetooth|intercom)",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "\\s*(Full-Face|Modular|Open-Face|Off-Road|Dual Sport)?\\s*Helmet.*$",
+      "\\s*\\|.*$"
+    ],
+    "render": false,
+    "min_interval_seconds": 3,
+    "exclude_selectors": [
+      ".popup_important_notice"
+    ],
+    "model_lines": [
+      "EXO-AT960",
+      "EXO-ECLIPSE CARBON",
+      "EXO-GT930 TRANSFORMER",
+      "EXO-R1 AIR ONYX CARBON",
+      "EXO-R1 AIR CARBON",
+      "EXO-R1 AIR",
+      "EXO-R330",
+      "EXO-R430",
+      "EXO-T520",
+      "EXO-T530i LED",
+      "EXO-T530",
+      "EXO-TECH II CARBON",
+      "EXO-WARP CARBON",
+      "RYZER",
+      "XT9000 CARBON"
+    ]
+  },
+  {
+    "id": "scorpion-eu",
+    "brand": "Scorpion",
+    "market": "EU",
+    "sitemaps": [
+      "https://scorpionexo.com/eu/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://scorpionexo\\.com/eu/product/[a-z0-9-]+/$",
+    "product_url_exclude": "(faceshield|visor|mask|__trashed|screw|kit|pad|liner)",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "\\s*\\|.*$"
+    ],
+    "render": false,
+    "min_interval_seconds": 3,
+    "exclude_selectors": [
+      ".popup_important_notice"
+    ],
+    "model_lines": [
+      "ADF-9000 CARBON AIR",
+      "ADF-9000 AIR",
+      "ADX-2",
+      "BELFAST II ONYX CARBON",
+      "BELFAST II CARBON",
+      "BELFAST II",
+      "COVERT FX",
+      "EXO-1500 ONYX CARBON AIR",
+      "EXO-1500 CARBON AIR",
+      "EXO-1500 AIR",
+      "EXO-230",
+      "EXO-391",
+      "EXO-491",
+      "EXO-530i AIR",
+      "EXO-530 AIR",
+      "EXO-930 EVO",
+      "EXO-CITY II",
+      "EXO-COMBAT II",
+      "EXO-GT JET CARBON",
+      "EXO-GT SP AIR CARBON",
+      "EXO-JNR AIR",
+      "EXO-R1 EVO II ONYX CARBON AIR",
+      "EXO-R1 EVO ONYX CARBON AIR",
+      "EXO-R1 EVO II CARBON AIR",
+      "EXO-R1 EVO II AIR",
+      "EXO-RACE AIR CARBON",
+      "EXO-TECH EVO CARBON",
+      "EXO-TECH EVO PRO",
+      "EXO-TECH II ONYX CARBON",
+      "EXO-TECH II CARBON",
+      "EXO-TECH II",
+      "EXO-TECH LITE",
+      "EXO-Z1 ONYX CARBON",
+      "EXO-Z1 CARBON",
+      "EXO-Z1",
+      "SMX-10",
+      "VX-22 AIR"
+    ]
+  },
+  {
+    "id": "ls2-global",
+    "brand": "LS2",
+    "market": "Global",
+    "sitemaps": [
+      "https://ls2helmets.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://ls2helmets[.]com/helmets/[a-z0-9-]+/[a-z0-9-]+$",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "^[A-Z]{2}\\d{3}[A-Z]?(\\s+II(?=\\s+FAST\\s+EVO))?\\s+",
+      "^NEW\\s+"
+    ],
+    "render": false,
+    "min_interval_seconds": 10
+  },
+  {
+    "id": "schuberth-eu",
+    "brand": "Schuberth",
+    "market": "EU",
+    "sitemaps": [
+      "https://schuberth.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://schuberth[.]com/en/(c5|c5-carbon|s3|e2|e1|c3-pro|m1-pro)$",
+    "render": true,
+    "min_interval_seconds": 3
+  },
+  {
+    "id": "schuberth-us",
+    "brand": "Schuberth",
+    "market": "US",
+    "sitemaps": [
+      "https://schuberth.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://schuberth[.]com/us/(c5|c5-carbon|s3|e2|e1|c3-pro|m1-pro)$",
+    "render": true,
+    "min_interval_seconds": 3
+  },
+  {
+    "id": "shark-eu",
+    "brand": "Shark",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.shark-helmets.com/en/sitemap_products_1.xml?from=15647594545476&to=15653605638468"
+    ],
+    "product_url_include": "^https://www\\.shark-helmets\\.com/en/products/.+-he\\d{4}[a-z0-9]*$",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "exclude_selectors": ["related-articles-component"],
+    "model_selector": "h1",
+    "render": false,
+    "min_interval_seconds": 65,
+    "url_group_pattern": "/products/([a-z0-9]+(?:-[a-z0-9]+)?)",
+    "url_group_limit": 1,
+    "enabled": true
+  },
+  {
+    "id": "nolan-eu",
+    "brand": "Nolan",
+    "product_url_include": "^https://nolan-helmets\\.com/products/n\\d{2,3}-\\d",
+    "market": "EU",
+    "sitemaps": [
+      "https://nolan-helmets.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://nolan-helmets\\.com/sitemap_products_1\\.xml",
+    "product_url_exclude": "/products/[^/]*(visor|mesh|bluetooth|small|large)",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "min_interval_seconds": 65,
+    "model_strip_patterns": [
+      "\\s+[A-Z][a-z].*$"
+    ],
+    "url_group_pattern": "/products/([a-z]\\d+-\\d+)",
+    "url_group_limit": 3,
+    "enabled": true
+  },
+  {
+    "id": "xlite-eu",
+    "brand": "X-Lite",
+    "product_url_include": "^https://nolan-helmets\\.com/products/x-\\d{3,4}-",
+    "market": "EU",
+    "sitemaps": [
+      "https://nolan-helmets.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://nolan-helmets\\.com/sitemap_products_1\\.xml",
+    "product_url_exclude": "/products/[^/]*(visor|mesh|bluetooth|small|large)",
+    "collapse_slug_variants": false,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "min_interval_seconds": 65,
+    "model_strip_patterns": [
+      "\\s+[A-Z][a-z].*$"
+    ],
+    "url_group_pattern": "/products/(x-\\d+(?:-[a-z]{1,3})?)-",
+    "url_group_limit": 3,
+    "enabled": true
+  },
+  {
+    "id": "icon-us",
+    "brand": "Icon",
+    "market": "US",
+    "sitemaps": [
+      "https://www.rideicon.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.rideicon\\.com/product/p/(airflite|airform|airframe-pro|domain|elsinore|threshold|ultraflite)-",
+    "product_url_exclude": "(glove|tee|boot|backpack|motoshield|shield|jacket|pant|jersey|hoodie|hat|shirt|visor|liner|pad|bag|sock)",
+    "collapse_slug_variants": true,
+    "content_selector": "main",
+    "model_selector": "title",
+    "model_strip_patterns": [],
+    "render": false,
+    "min_interval_seconds": 3,
+    "model_lines": [
+      "Airflite",
+      "Airform",
+      "Airframe Pro",
+      "Domain",
+      "Elsinore",
+      "Threshold",
+      "Thresher",
+      "Ultraflite",
+      "Airflite Carbon",
+      "Airform Carbon",
+      "Airframe Pro Carbon",
+      "Domain Carbon",
+      "Elsinore Carbon",
+      "Threshold Carbon",
+      "Thresher Carbon",
+      "Ultraflite Carbon"
+    ]
+  },
+  {
+    "id": "alpinestars-us",
+    "brand": "Alpinestars",
+    "market": "US",
+    "listing_pages": [
+      "https://www.alpinestars.com/collections/motorcycle-helmets",
+      "https://www.alpinestars.com/collections/motorcycle-helmets?page=2"
+    ],
+    "product_url_include": "^https://www[.]alpinestars[.]com/products/[a-z0-9-]*helmet[a-z0-9-]*$",
+    "product_url_exclude": "-tee-|-hat-|visor|bag",
+    "collapse_slug_variants": true,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "render": false,
+    "min_interval_seconds": 30,
+    "enabled": true
+  },
+  {
+    "id": "nexx-eu",
+    "brand": "Nexx",
+    "market": "EU",
+    "sitemaps": [
+      "https://nexx-helmets.com/helmet-sitemap.xml"
+    ],
+    "product_url_include": "^https://nexx-helmets\\.com/en/helmets/[^/]+/$",
+    "min_interval_seconds": 3
+  },
+  {
+    "id": "airoh-eu",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.airoh.com/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.airoh\\.com/prodotto/(?!.*(?:camera|naked|peak|visor|screw|kit|gift|pad|vent|plate|spoiler|guard|stop-wind|pinlock|lining|inner|neck-roll|tear-off|dust|bag|cap|hoodie|shirt|jacket|windbreaker|backpack|keychain|conn-tap|taps|bumper|accessories|awc|trim|nose|battery|box|dock|cover|extension))[^/]+/?$",
+    "exclude_selectors": [
+      ".related",
+      "header",
+      "footer",
+      "nav"
+    ],
+    "brand": "Airoh",
+    "collapse_slug_variants": true,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "\\s*[|-].*$"
+    ],
+    "render": false,
+    "min_interval_seconds": 3,
+    "model_lines": [
+      "AVIATOR ACE 2",
+      "AVIATOR 3",
+      "AVIATOR 2.3",
+      "COMMANDER 2",
+      "CONNOR",
+      "GP 800",
+      "GP 550 S",
+      "H 21",
+      "HELYOS",
+      "J 110",
+      "KOMBAKT",
+      "MATHISSE II",
+      "MATRYX",
+      "SPARK 2",
+      "TRR II",
+      "TWIST 3",
+      "WRAAAP",
+      "REV 19",
+      "STRYCKER",
+      "VALOR",
+      "BADX"
+    ]
+  },
+  {
+    "id": "airoh-us",
+    "market": "US",
+    "sitemaps": [
+      "https://airohusa.com/sitemap_products_1.xml?from=8376116215961&to=10319273558169"
+    ],
+    "product_url_include": "^https://airohusa\\.com/products/(?!.*(?:screen|sun|peak|visor|screw|kit|pad|vent|plate|stop-wind|pinlock|nose|chin|mechanism|padding|cover|tap|spoiler|goggle|lens|tear-off|shield|system|bag|windbreaker|beanie|backpack|parts|chinstrap|dust|cap|shirt|hoodie|jacket|gift))[^/]+$",
+    "exclude_selectors": [
+      ".related-products",
+      "header",
+      "footer"
+    ],
+    "brand": "Airoh",
+    "collapse_slug_variants": true,
+    "content_selector": "main",
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "\\s*[|-].*$"
+    ],
+    "render": false,
+    "min_interval_seconds": 65,
+    "enabled": true
+  },
+  {
+    "id": "caberg-eu",
+    "brand": "Caberg",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.caberg.it/sitemap.xml"
+    ],
+    "product_url_include": "^https://www[.]caberg[.]it/en/helmets/(full-face|modular|open-face)/[^/]+/$",
+    "min_interval_seconds": 3
+  },
+  {
+    "id": "hjc-us",
+    "brand": "HJC",
+    "market": "US",
+    "sitemaps": [
+      "https://hjchelmets.us/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://hjchelmets\\.us/sitemap_products_\\d+\\.xml",
+    "product_url_include": "^https://hjchelmets\\.us/products/[a-z0-9-]+$",
+    "content_selector": "main",
+    "model_strip_patterns": [
+      "\\s+(?:full[\\s-]?face|modular|open[\\s-]?face|off[\\s-]?road|motocross|adventure)?\\s*(?:motorcycle\\s+)?helmet$"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "Product pages state no certification, so nothing can be extracted. Re-enable only if HJC adds certification text."
+  },
+  {
+    "id": "hjc-eu",
+    "brand": "HJC",
+    "market": "EU",
+    "sitemaps": [
+      "https://hjchelmets.eu/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://hjchelmets\\.eu/sitemap_products_\\d+\\.xml",
+    "product_url_include": "^https://hjchelmets\\.eu/products/[a-z0-9-]+$",
+    "content_selector": "main",
+    "model_strip_patterns": [
+      "\\s+(?:full[\\s-]?face|modular|open[\\s-]?face|off[\\s-]?road|motocross|adventure)?\\s*(?:motorcycle\\s+)?helmet$"
+    ],
+    "min_interval_seconds": 65,
+    "enabled": false,
+    "note": "Product pages state no certification, so nothing can be extracted. Re-enable only if HJC adds certification text."
+  },
+  {
+    "id": "asia-vn",
+    "brand": "Asia",
+    "market": "VN",
+    "sitemaps": [
+      "https://mubaohiemasia.com/product-sitemap.xml"
+    ],
+    "product_url_include": "https://mubaohiemasia\\.com/[a-z0-9-]*(mu|non)-bao-hiem",
+    "product_url_exclude": "royal|phu-kien|kinh-|luoi",
+    "model_strip_patterns": [
+      "^(Mũ|Nón) bảo hiểm\\s*",
+      "^MBH\\s*",
+      "^(1/2|3/4|nửa|fullface)( đầu)?\\s*",
+      "^có kính\\s*"
+    ],
+    "enabled": false,
+    "min_interval_seconds": 6,
+    "note": "Domain mubaohiemasia.com describes itself as a logo-printing helmet seller; not confirmed as the Asia brand's own site."
+  },
+  {
+    "id": "royal-vn",
+    "brand": "Royal",
+    "market": "VN",
+    "sitemaps": [
+      "https://royalhelmet.com.vn/product-sitemap.xml"
+    ],
+    "product_url_include": "https://royalhelmet\\.com\\.vn/mu-bao-hiem/",
+    "product_url_exclude": "/phu-kien/|asia|royce|kio|aisa|asia",
+    "enabled": true,
+    "model_strip_patterns": [
+      "^(Mũ|Nón) bảo hiểm\\s*(1/2|3/4|nửa|fullface)?( đầu)?\\s*(có kính)?\\s*",
+      "^M(?:ũ|u)(?:\\s+b(?:ả|a)o\\s+hi(?:ể|e)m)?(?:\\s+Royal)?\\s+",
+      "\\s+\\d\\s*k(?:í|i)nh\\b.*$",
+      "\\s+(?:Tem|Tr(?:ơ|o)n|Design)\\b.*$",
+      "^(M1)\\s+S\\d+$"
+    ],
+    "min_interval_seconds": 6,
+    "note": "Many pages say only 'Dat chuan QCVN' with no number and are skipped; site also lists Asia/Royce/KIO helmets, excluded by URL"
+  },
+  {
+    "id": "ego-vn",
+    "brand": "Ego",
+    "market": "VN",
+    "sitemaps": [
+      "https://egohelmet.com/product-sitemap.xml"
+    ],
+    "product_url_include": "https://egohelmet\\.com/san-pham/.*(mu-|ego-e)",
+    "product_url_exclude": "gang-tay|de-nhua|the-thao|kinh-|phu-kien|ao-|balo|loa|tai-nghe|mu-bao-hiem-tre-em-the",
+    "model_strip_patterns": [
+      "^(Mũ|Nón) bảo hiểm\\s*",
+      "^(Nửa Đầu|3/4|Fullface|Lật Hàm)\\s*",
+      "\\s*[–-]\\s*(Solid|Matt|Gloss|Black|White|Red|Blue|Grey|Green|Yellow|Orange).*$"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": true,
+    "note": "E-32 page also yields a false snell_m2025 from the words 'nam 2025' (vocabulary matches 'm 2025')"
+  },
+  {
+    "id": "gro-vn",
+    "brand": "GRO",
+    "market": "VN",
+    "sitemaps": [
+      "https://gro.vn/product-sitemap.xml"
+    ],
+    "product_url_include": "https://gro\\.vn/san-pham/",
+    "product_url_exclude": "amby|/shop$",
+    "collapse_slug_variants": true,
+    "model_strip_patterns": [
+      "\\s+–\\s+[^–]*$",
+      ",.*$",
+      "^(Mũ|Nón) bảo hiểm\\s*",
+      "Chính\\W+hãng\\s*",
+      "\bGro( Helmet)?\b",
+      "\bAmby\b",
+      "\bTrơn\b",
+      "\\s{2,}"
+    ],
+    "model_lines": [
+      "Fullface Cacbon Lật Hàm",
+      "Fullface Lật Hàm",
+      "Fullface TSS Helmet",
+      "Fullface 2 Kính",
+      "Fullface Cacbon",
+      "Fullface",
+      "Nửa Đầu",
+      "3/4 đầu T318.V2",
+      "3/4 đầu",
+      "Trẻ em",
+      "ST30"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "Owner of gro.vn not confirmed as the GRO brand; pages are generic colourway listings."
+  },
+  {
+    "id": "amby-vn",
+    "brand": "Amby",
+    "market": "VN",
+    "sitemaps": [
+      "https://gro.vn/product-sitemap.xml"
+    ],
+    "product_url_include": "https://gro\\.vn/san-pham/.*amby",
+    "collapse_slug_variants": true,
+    "model_strip_patterns": [
+      "\\s+–\\s+[^–]*$",
+      ",.*$",
+      "^(Mũ|Nón) bảo hiểm\\s*",
+      "Chính\\W+hãng\\s*",
+      "\bGro( Helmet)?\b",
+      "\bAmby\b",
+      "\bTrơn\b",
+      "\\s{2,}"
+    ],
+    "model_lines": [
+      "Fullface Vân Cacbon",
+      "Nửa Đầu Cacbon",
+      "Nửa Đầu"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "Listed on gro.vn, whose owner is not confirmed as the Amby brand."
+  },
+  {
+    "id": "protec-vn",
+    "brand": "Protec",
+    "market": "VN",
+    "sitemaps": [
+      "https://protec.com.vn/sitemap.xml"
+    ],
+    "sitemap_child_include": ".*sitemap-pt-product-",
+    "product_url_include": "https://protec\\.com\\.vn/(mu-bao-hiem|non-bao-hiem)[^/]*/",
+    "product_url_exclude": "bike|xe-dap|children|/en/",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "Pages do not state any certification; the only claim found (snell_m2020 on MO-001) is a false match on the words 'nam 2020' (the vocabulary matches 'm 2020')."
+  },
+  {
+    "id": "nonson-vn",
+    "brand": "Nón Sơn",
+    "market": "VN",
+    "sitemaps": [
+      "https://nonson.vn/sitemap.xml"
+    ],
+    "product_url_include": "https://nonson\\.vn/mu-bao-hiem-[a-z]{2,4}-[a-z]{2}\\d+",
+    "min_interval_seconds": 6,
+    "enabled": true,
+    "model_selector": "h1",
+    "model_strip_patterns": [
+      "^M(?:ũ|u)\\s+b(?:ả|a)o\\s+hi(?:ể|e)m\\s+",
+      "-[A-ZĐ]{2}\\d{3}.*$"
+    ]
+  },
+  {
+    "id": "astone-tw",
+    "brand": "Astone",
+    "market": "Global",
+    "listing_pages": [
+      "https://www.astone-helmets.com.tw/en/product_list.php?item=192",
+      "https://www.astone-helmets.com.tw/en/product_list.php?item=194",
+      "https://www.astone-helmets.com.tw/en/product_list.php?item=237",
+      "https://www.astone-helmets.com.tw/en/product_list.php?item=58"
+    ],
+    "product_url_include": "^https://www[.]astone-helmets[.]com[.]tw/en/product[.]php[?]item=",
+    "content_selector": ".product_info_contain",
+    "model_selector": ".product_title",
+    "model_lines": [
+      "GT9",
+      "GTO7",
+      "GTO6",
+      "GT6 PLUS",
+      "GT6F",
+      "GT6",
+      "GT4",
+      "SPECTRUM",
+      "GT-1000F",
+      "GTB600",
+      "RT6F",
+      "RT6",
+      "RT7",
+      "RV6",
+      "RT1500",
+      "XF6",
+      "DJ14",
+      "DJ15",
+      "DJ16",
+      "DJ18",
+      "DJ19F",
+      "MINIJET S6",
+      "MINIJET SK6",
+      "CJ300"
+    ],
+    "min_interval_seconds": 5,
+    "enabled": true
+  },
+  {
+    "id": "m2r-tw",
+    "brand": "M2R",
+    "market": "TW",
+    "listing_pages": [
+      "https://te-an.tw/M2R/M2R_Full-Face.html",
+      "https://te-an.tw/M2R/M2R_Jet-Type.html",
+      "https://te-an.tw/M2R/M2R_Modular.html",
+      "https://te-an.tw/M2R/M2R_Open-Face.html",
+      "https://te-an.tw/M2R/M2R_X-Cross.html"
+    ],
+    "product_url_include": "^https://te-an[.]tw/M2R/",
+    "product_url_exclude": "M2R_(?:Full-Face|Jet-Type|Modular|Open-Face|X-Cross|Gloves|Raincoat|Cycling-Cap)[.]html|/M2R[.]html$",
+    "content_selector": ".product-dtl",
+    "model_selector": ".breadcrumb-item.active",
+    "min_interval_seconds": 5,
+    "enabled": true,
+    "model_lines": [
+      "BB-200",
+      "BB-300",
+      "CX-1",
+      "F-7",
+      "FR-2 EX",
+      "FR-2 SP",
+      "FR-2",
+      "J-5P",
+      "J-5",
+      "J-7",
+      "J-X",
+      "M390SP",
+      "M700",
+      "MO-2",
+      "MO-3",
+      "MX-2 SV",
+      "OX-3",
+      "VO-1",
+      "X4.5",
+      "XR-5 SP",
+      "ST-303"
+    ]
+  },
+  {
+    "id": "soman-cn",
+    "brand": "Soman",
+    "market": "CN",
+    "sitemaps": [
+      "https://www.somangear.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://www[.]somangear[.]com/(?:CARBON|FULLFACE|OFFROAD|MODULAR|OPENFACE|HALFFACE|PERSONALITY)_[0-9]+[.]html$",
+    "min_interval_seconds": 5,
+    "enabled": true,
+    "content_selector": ".pro-show .col-md-9",
+    "model_strip_patterns": [
+      "[ ]+.*$"
+    ]
+  },
+  {
+    "id": "thh-global",
+    "brand": "THH",
+    "market": "Global",
+    "listing_pages": [
+      "http://www.thh-helmets.com/",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=25&&NO3=18&NO4=C",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=26&&NO3=113&NO4=C",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=27&&NO3=20&NO4=C",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=27&&NO3=69&NO4=C",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=27&&NO3=81&NO4=C",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=28&&NO3=77&NO4=C",
+      "http://www.thh-helmets.com/product.php?NO1=4&NO2=9&&NO3=108&NO4=C"
+    ],
+    "product_url_include": "^http://(?:www[.])?thh-helmets[.]com/product_detail[.]php[?]id=",
+    "content_selector": ".pro_inner_main_box1",
+    "model_selector": ".pro_d_title",
+    "min_interval_seconds": 5,
+    "enabled": true,
+    "model_strip_patterns": [
+      "[ ]+[A-Za-z].*$"
+    ]
+  },
+  {
+    "id": "sol-tw",
+    "brand": "SOL",
+    "market": "TW",
+    "listing_pages": [
+      "https://www.solhelmets.com/v2/official/SalePageCategory/0"
+    ],
+    "product_url_include": "^https://www[.]solhelmets[.]com/SalePage/Index/",
+    "render": true,
+    "model_strip_patterns": [
+      "\\s*[一-鿿【].*$"
+    ],
+    "min_interval_seconds": 5,
+    "enabled": true,
+    "note": "Shopping site needs JavaScript rendering; many pages list no certification and are skipped"
+  },
+  {
+    "id": "evo-tw",
+    "brand": "EVO",
+    "market": "TW",
+    "listing_pages": [
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=279",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=406",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=407",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=408",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=409",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=410",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=412",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=413",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=414",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=415",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=417",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=423",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=426",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=427",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=428",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=429",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=430",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=431",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=432",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=433",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=434",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=435",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=436",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=437",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=441",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=442",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1610",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1611",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1612",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1613",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1614",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1615",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1616",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1619",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1620",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=1622",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2140",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2150",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2155",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2162",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2170",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2195",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2198",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2201",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2203",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2205",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2210",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2245",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2269",
+      "http://www.helmets.com.tw/index.php?option=product&lang=en&task=showlist&id=2277"
+    ],
+    "product_url_include": "^http://www[.]helmets[.]com[.]tw/index[.]php[?]option=product&lang=en&task=pageinfo&id=[0-9]+&belongid=",
+    "url_group_pattern": "belongid=([0-9]+)",
+    "url_group_limit": 4,
+    "content_selector": ".product-info .product_spec",
+    "model_selector": ".product-info h2",
+    "model_strip_patterns": [
+      "\\s*[\\uff5c|].*$",
+      "(?<=CA310)(?:XL|L|M)$",
+      "(?<=Yaiba)\\s+\\d+$",
+      "\\s*-\\s*X?small$"
+    ],
+    "min_interval_seconds": 5,
+    "enabled": true,
+    "note": "Many colourway pages omit the spec table and are skipped"
+  },
+  {
+    "id": "zeus-global",
+    "brand": "Zeus",
+    "market": "Global",
+    "sitemaps": [
+      "https://www.zeus-helmets.com/dynamic-helmet_p_860344f2_4b65_4912_a70c_52f6cc9be0cb_0_5000-sitemap.xml"
+    ],
+    "product_url_include": "^https://www[.]zeus-helmets[.]com/helmet/",
+    "content_selector": "main",
+    "min_interval_seconds": 5,
+    "enabled": false,
+    "note": "Every sampled page shows the identical spec row (Certification ECE, DOT; same weights), including a bicycle helmet, so it looks like a template placeholder"
+  },
+  {
+    "id": "vcoros-us",
+    "brand": "VCOROS",
+    "market": "Global",
+    "listing_pages": [
+      "https://www.vcoros.com/collections/all"
+    ],
+    "product_url_include": "^https://www[.]vcoros[.]com/products/",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "Blocked: HTTP 429 from the Shopify store"
+  },
+  {
+    "id": "index-th",
+    "brand": "Index",
+    "market": "TH",
+    "sitemaps": [
+      "https://www.indexhelmets.com/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.indexhelmets\\.com/product/",
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav",
+      ".footer-certification-container",
+      ".et_pb_section_0_tb_header",
+      ".et_pb_section_0_tb_footer"
+    ],
+    "model_strip_patterns": [
+      "^หมวกกันน็อค\\s*",
+      "^(INDEX\\s+)?helmet\\s+model\\s+",
+      "^(INDEX\\s+)?model\\s+",
+      "\\s*หมวกกันน็อค.*$"
+    ],
+    "model_lines": [
+      "DUNK IX",
+      "LADY JR",
+      "ZYRA JR",
+      "ZYRA",
+      "ASTRO",
+      "C 300",
+      "BIG-1",
+      "LADY",
+      "811",
+      "MONZA",
+      "SPARK-JR",
+      "TESLA",
+      "TITAN IX",
+      "TITAN NEW",
+      "TITAN 8",
+      "VICTOR",
+      "XTR",
+      "411"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": true
+  },
+  {
+    "id": "bilmola-th",
+    "brand": "Bilmola",
+    "market": "TH",
+    "sitemaps": [
+      "https://www.bilmola.com/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.bilmola\\.com/product/",
+    "product_url_exclude": "/product/(?:visor|one-piece)-|-ae86|-rx-7-",
+    "url_group_pattern": "^https://www\\.bilmola\\.com/product/((?:rapid-rslt|rapid-rs|terra|ad-jet|nex-r))-",
+    "url_group_limit": 2,
+    "content_selector": "article.col-md-9",
+    "exclude_selectors": [
+      "section.related",
+      ".related.products",
+      "nav"
+    ],
+    "model_lines": [
+      "RAPID RSLT",
+      "RAPID RS",
+      "TERRA",
+      "AD JET",
+      "NEX R",
+      "GUNDAM UNICORN",
+      "ONE PIECE"
+    ],
+    "min_interval_seconds": 10,
+    "model_selector": ".summary .pronto_product_cat",
+    "model_strip_patterns": [
+      "^(OPEN|FULL|MODULAR)\\s+FACE\\s+"
+    ],
+    "enabled": true
+  },
+  {
+    "id": "nhk-id",
+    "brand": "NHK",
+    "market": "ID",
+    "sitemaps": [
+      "https://nhkhelmet.com/page-sitemap.xml"
+    ],
+    "product_url_include": "^https://nhkhelmet[.]com/[a-z0-9-]+/$",
+    "product_url_exclude": "/(cart|checkout|my-account|shop|log-in|home|helmets|support|warranty|company|riders|other-riders|subscribes|news-events|contact-us|nhk-accessories|airbrush|custom-helmet|special-edition-helmet|your-nhk-dealer-2|moto-[a-z0-9-]*riders?|full-face-helmet|open-face-helmet|cross-helmet|racing-helmet)/$",
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": true,
+    "note": "Only some model pages (e.g. NEO GP) state ECE 22.06/FIM; most pages state nothing, so yield is low."
+  },
+  {
+    "id": "avex-th",
+    "brand": "Avex",
+    "market": "TH",
+    "listing_pages": [
+      "https://avexhelmets.com/product-category/%e0%b8%84%e0%b8%a3%e0%b8%b6%e0%b9%88%e0%b8%87%e0%b9%83%e0%b8%9a/",
+      "https://avexhelmets.com/product-category/%e0%b9%80%e0%b8%95%e0%b9%87%e0%b8%a1%e0%b9%83%e0%b8%9a/",
+      "https://avexhelmets.com/product-category/%e0%b8%a2%e0%b8%81%e0%b8%84%e0%b8%b2%e0%b8%87/",
+      "https://avexhelmets.com/product-category/%e0%b8%ab%e0%b8%b8%e0%b9%89%e0%b8%a1%e0%b8%84%e0%b8%b2%e0%b8%87/"
+    ],
+    "product_url_include": "^https://avexhelmets\\.com/product/",
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "Product pages state no certification in text."
+  },
+  {
+    "id": "spacecrown-th",
+    "brand": "Space Crown",
+    "market": "TH",
+    "sitemaps": [
+      "https://www.spacecrownhelmet.com/sitemaptarget/mainpage1_sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.spacecrownhelmet\\.com/(?!Full|Open|Half|Kids|Home|Clients|Lifestyle|About|Contact)[^/]+/[0-9a-f]{24}$",
+    "render": true,
+    "content_selector": ".product-detail",
+    "model_selector": ".product-detail h2",
+    "exclude_selectors": [
+      "nav"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "Rendered product pages state no certification."
+  },
+  {
+    "id": "leatt-us",
+    "brand": "Leatt",
+    "market": "US",
+    "sitemaps": [
+      "https://us.leatt.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://us\\.leatt\\.com/sitemap_products_",
+    "product_url_include": "^https://us\\.leatt\\.com/products/(moto-[0-9]-[0-9]-(junior-|fim-|cardo-)?helmet(-kit)?|helmet-kit-(moto|adv)-[a-z0-9-]+|helmet-moto-[a-z0-9-]+)$",
+    "content_selector": "main",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "us.leatt.com answered 429 local_rate_limited during testing; not verified. No ZA store exists (leatt.co.za does not resolve). Discovery found only 9 helmet URLs; ADV 8.5/9.5 kits not matched by the include regex."
+  },
+  {
+    "id": "ogk-kabuto-jp",
+    "brand": "OGK Kabuto",
+    "market": "JP",
+    "listing_pages": [
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/aeroblade6/aeroblade6.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/aeroblade6r/aeroblade6r.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/f17/f17.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/f17_mips/f17_mips_joan-mir.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/hyuga/hyuga.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/kamui3/kamui3.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/kamui5/kamui5.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/rt33/rt-33x.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/fullface/shuma/shuma.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/offroad/geosys/geosys.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/offroad/geosys-r/geosys-r.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/openface/avand2/avand2.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/openface/exceed-2/exceed-2.html",
+      "https://www.ogkkabuto.co.jp/motorcycle/products/system/ryuki/ryuki.html"
+    ],
+    "product_url_include": "^https://www[.]ogkkabuto[.]co[.]jp/motorcycle/products/[a-z]+/[^/]+/[^/]+/technology[.]html$",
+    "content_selector": "main",
+    "model_selector": "main h2",
+    "model_strip_patterns": [
+      "シリーズ$"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "Only RT-33X technology page states a certification (ECE 22.05, 1 of 14 pages); the others say generic JIS only, which the scraper does not match. 14 listing fetches needed to discover pages (model page links to .../technology.html). Enable only if JIS/SG detection is added."
+  },
+  {
+    "id": "roof-fr",
+    "brand": "Roof",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.roof.fr/en/86-helmets",
+      "https://www.roof.fr/en/86-helmets?page=2",
+      "https://www.roof.fr/en/86-helmets?page=3",
+      "https://www.roof.fr/en/86-helmets?page=4",
+      "https://www.roof.fr/en/86-helmets?page=5",
+      "https://www.roof.fr/en/86-helmets?page=6",
+      "https://www.roof.fr/en/86-helmets?page=7"
+    ],
+    "product_url_include": "^https://www\\.roof\\.fr/en/[a-z0-9-]+/\\d+-\\d+-[a-z0-9-]+\\.html$",
+    "url_group_pattern": "/(\\d+)-\\d+-",
+    "url_group_limit": 1,
+    "content_selector": "main",
+    "model_selector": "h1.product__name",
+    "model_strip_patterns": [
+      "^RO(5|9|15|340) ",
+      " E22-0[56]$"
+    ],
+    "model_lines": [
+      "Boxxer 2 Carbon",
+      "Boxxer 2",
+      "Boxer Alpha",
+      "Boxer",
+      "RO200 S Carbon",
+      "RO200 S",
+      "RO200 Carbon",
+      "RO200",
+      "Bamboo",
+      "Roadster",
+      "Djagger",
+      "Desmo 3 Carbon",
+      "Desmo",
+      "Wisper Carbon",
+      "Wisper",
+      "Alpha Boxer"
+    ],
+    "min_interval_seconds": 8,
+    "enabled": true
+  },
+  {
+    "id": "stormer-fr",
+    "brand": "Stormer",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.stormerhelmets.com/produits/casques/integral",
+      "https://www.stormerhelmets.com/produits/casques/jet",
+      "https://www.stormerhelmets.com/produits/casques/modulable",
+      "https://www.stormerhelmets.com/produits/casques/vintage",
+      "https://www.stormerhelmets.com/produits/casques/kid"
+    ],
+    "product_url_include": "^https://www\\.stormerhelmets\\.com/produits/casques/[a-z]+/[a-z0-9-]+$",
+    "content_selector": "#product",
+    "min_interval_seconds": 8,
+    "enabled": true
+  },
+  {
+    "id": "marushin-de",
+    "brand": "Marushin",
+    "market": "EU",
+    "sitemaps": [
+      "https://marushin.de/page-sitemap.xml"
+    ],
+    "product_url_include": "^https://marushin\\.de/de-2/sortiment/(basic|premium)-line[a-z0-9-]*/marushin-",
+    "min_interval_seconds": 8,
+    "enabled": true,
+    "model_strip_patterns": [
+      "\\s*(?:\\+|mit)\\s*Blinc\\b.*$",
+      "\\s+–\\s+Spirit of the Samurai$"
+    ]
+  },
+  {
+    "id": "bogotto-eu",
+    "brand": "Bogotto",
+    "market": "EU",
+    "sitemaps": [
+      "https://bogotto.eu/sitemap_products_1.xml?from=8033755988273&to=11780012179796"
+    ],
+    "product_url_include": "^https://bogotto\\.eu/products/bogotto-[a-z0-9-]*helmet$",
+    "product_url_exclude": "visor|pinlock|lining|liner|pad|bluetooth-kit|intercom",
+    "min_interval_seconds": 8,
+    "enabled": true
+  },
+  {
+    "id": "ruroc-uk",
+    "brand": "Ruroc",
+    "market": "UK",
+    "sitemaps": [
+      "https://www.ruroc.com/media/sitemap/en_gb_sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.ruroc\\.com/en_gb/(motorcycle/motorcycle-helmets/(atlas|eox)[a-z0-9-]*|atlas-4-[a-z0-9-]+)$",
+    "product_url_exclude": "range|spare|series|collection|headliner|bung|safe-motorcycle|comparison|reviews|visor|bag|goggle|shockwave|ratings|^$",
+    "model_strip_patterns": [
+      "^AT4\\.0 ",
+      " Helmet$"
+    ],
+    "min_interval_seconds": 8,
+    "enabled": true
+  },
+  {
+    "id": "viper-uk",
+    "brand": "Viper",
+    "market": "UK",
+    "listing_pages": [
+      "https://viperhelmets.com/full-face-helmets",
+      "https://viperhelmets.com/flip-up-helmets",
+      "https://viperhelmets.com/open-face-helmets",
+      "https://viperhelmets.com/reverse-flip-helmets",
+      "https://viperhelmets.com/motocross-enduro-helmets"
+    ],
+    "product_url_include": "^https://viperhelmets\\.com/[a-z0-9-]+-(full-face|open-face|flip-up|modular|reverse-flip|motocross|enduro)-helmet$",
+    "model_selector": "h2",
+    "model_strip_patterns": [
+      "\\s+premium.*$",
+      "\\s+(full face|flip up|open face|reverse flip|enduro|motocross).*$"
+    ],
+    "min_interval_seconds": 8,
+    "enabled": true
+  },
+  {
+    "id": "ixs-eu",
+    "brand": "iXS",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.ixs.com/en/sitemap_products_1.xml?from=8682269278450&to=8682387046642",
+      "https://www.ixs.com/en/sitemap_products_2.xml?from=8682387079410&to=8986048233714"
+    ],
+    "product_url_include": "^https://www\\.ixs\\.com/en/products/[a-z0-9-]*(klapphelm|integral-?helm|jethelm|motocross-?helm)",
+    "product_url_exclude": "futter|lining|pinlock|scheibe|dach|visier|visor|patch|polster|backen|cheek",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 on product pages during testing; sampled pages that loaded were ECE 22.06 but the site stopped answering."
+  },
+  {
+    "id": "oneal-eu",
+    "brand": "O'Neal",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.oneal.eu/en/collections/motorcycle-helmets",
+      "https://www.oneal.eu/en/collections/motorcycle-helmets?page=2",
+      "https://www.oneal.eu/en/collections/motorcycle-helmets?page=3"
+    ],
+    "product_url_include": "^https://www\\.oneal\\.eu/en/products/oneal-[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|goggle|peak|pad|liner|lining|mtb|bike|bicycle|backpack|bag|spare|strap|part",
+    "url_group_pattern": "/products/oneal-([a-z0-9]+-?[a-z0-9]*-helmet)",
+    "url_group_limit": 2,
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 on the collection page during testing; not retried."
+  },
+  {
+    "id": "spada-uk",
+    "brand": "Spada",
+    "market": "UK",
+    "listing_pages": [
+      "https://spadaclothing.com/collections/motorcycle-helmets",
+      "https://spadaclothing.com/collections/motorcycle-helmets?page=2",
+      "https://spadaclothing.com/collections/motorcycle-helmets?page=3"
+    ],
+    "product_url_include": "^https://spadaclothing\\.com/products/",
+    "product_url_exclude": "visor|pad|liner|lining|screw|plate|bundle|pinlock|bag|cover|glove|boot|jacket|hood|trouser|vest|shoei|mtb|bike-helmet|gift|intercom|bluetooth-kit|spare|peak|strap",
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 on the collection page during testing; not retried."
+  },
+  {
+    "id": "astone-fr",
+    "brand": "Astone",
+    "market": "EU",
+    "listing_pages": [
+      "https://astone-helmets.com/en/helmets/casques-moto-cross-enduro/"
+    ],
+    "product_url_include": "^https://astone-helmets\\.com/en/produit/\\?reference=",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "BLOCKED: site answered HTTP 503 'Shop Currently Unavailable'; not retried."
+  },
+  {
+    "id": "duchinni-uk",
+    "brand": "Duchinni",
+    "market": "UK",
+    "sitemaps": [
+      "https://duchinni.com/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://duchinni\\.com/product/(d[0-9]{3,4}|yukon-2-0|grid|flare|cobra|atlas|imola|cruiser|switch|thrill|trail|patrol)/?$",
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "NO CERT STATED on sampled product pages (Atlas, Cruiser, Grid, Patrol, Switch, Trail, Yukon 2.0); the sitemap is mostly apparel. Search results show D-number helmets (e.g. D606, ECE 22.05) but their URL here returned 404."
+  },
+  {
+    "id": "lazer-eu",
+    "brand": "Lazer",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.lazerhelmets.com/products.php?markets=world&cid=1",
+      "https://www.lazerhelmets.com/products.php?markets=world&cid=2"
+    ],
+    "product_url_include": "^https://www\\.lazerhelmets\\.com/product\\.php\\?pid=",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "BLOCKED: repeated Cloudflare 'error code: 1016' answers from lazerhelmets.com; not retried."
+  },
+  {
+    "id": "cassida-eu",
+    "brand": "Cassida",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.cassida.eu/"
+    ],
+    "product_url_include": "^https://www\\.cassida\\.eu/",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "BLOCKED: cassida.com answered with a Cloudflare bot challenge; cassida.eu not retried."
+  },
+  {
+    "id": "naxa-cz",
+    "brand": "NAXA",
+    "market": "EU",
+    "listing_pages": [
+      "https://naxa.cz/"
+    ],
+    "product_url_include": "^https://naxa\\.cz/",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "BLOCKED: naxa.cz answered with a 'Please wait...' bot challenge."
+  },
+  {
+    "id": "studds-in",
+    "brand": "Studds",
+    "market": "IN",
+    "sitemaps": [
+      "https://www.studds.com/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.studds\\.com/product/",
+    "product_url_exclude": "visor|-box|box-|guard|goggles|gloves|jacket|rain-suit|top-case|shield-only|sticker|bag",
+    "model_lines": [
+      "Chrome Eco",
+      "Chrome Elite",
+      "Crest Eco",
+      "Cub",
+      "Drifter",
+      "Femm Super 540",
+      "Helios",
+      "Jade",
+      "Jetstar Classic",
+      "Marshall Kids",
+      "Marshall",
+      "Motocross",
+      "Ninja Elite Super",
+      "Raider Street",
+      "Raider",
+      "Ray Super",
+      "Ray",
+      "Thunder",
+      "Trooper",
+      "Urban Dame",
+      "Urban Super",
+      "Urban",
+      "Vogue Eco",
+      "Vogue"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": true,
+    "note": "Product pages state ISI (IS 4151) and some DOT; kids and decor variants included."
+  },
+  {
+    "id": "ignyte-in",
+    "brand": "Ignyte",
+    "market": "IN",
+    "listing_pages": [
+      "https://www.ignyte.black/model/ign-7",
+      "https://www.ignyte.black/model/ign-8",
+      "https://www.ignyte.black/model/ign-10",
+      "https://www.ignyte.black/model/ign-16",
+      "https://www.ignyte.black/model/ign-58",
+      "https://www.ignyte.black/model/ai-10",
+      "https://www.ignyte.black/model/ai-14"
+    ],
+    "product_url_include": "^https://www\\.ignyte\\.black/product/",
+    "url_group_pattern": "^https://www\\.ignyte\\.black/product/((?:ign|ai)-\\d+)",
+    "url_group_limit": 2,
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav"
+    ],
+    "model_selector": "h2",
+    "model_lines": [
+      "IGN-7",
+      "IGN-8",
+      "IGN-10",
+      "IGN-14",
+      "IGN-16",
+      "IGN-58",
+      "IGN-4",
+      "AI-10",
+      "AI-14"
+    ],
+    "min_interval_seconds": 8,
+    "enabled": true,
+    "note": "ISI/DOT/ECE sentence repeats on several pages; check for shared description copy before trusting per-model claims."
+  },
+  {
+    "id": "steelbird-in",
+    "brand": "Steelbird",
+    "market": "IN",
+    "listing_pages": [
+      "https://steelbirdhelmet.com/productlisting/?category=helmets&subcategory=full-face-1",
+      "https://steelbirdhelmet.com/productlisting/?category=helmets&subcategory=flip-up",
+      "https://steelbirdhelmet.com/productlisting/?category=helmets&subcategory=motocross-1",
+      "https://steelbirdhelmet.com/productlisting/?category=helmets&subcategory=open-face-1"
+    ],
+    "product_url_include": "^https://steelbirdhelmet\\.com/productlisting/details/\\?slug=",
+    "content_selector": "body",
+    "exclude_selectors": [
+      "header",
+      "footer",
+      "nav"
+    ],
+    "render": true,
+    "min_interval_seconds": 8,
+    "model_strip_patterns": [
+      "\\s+(GLOSSY|MATT|MATTE)\\b.*$",
+      "\\s+\\((?:DV|SV|DS)\\).*$"
+    ],
+    "enabled": true,
+    "note": "Most sampled product pages state no certification; only some (e.g. SBH-61 SXE AFS) carry BIS IS 4151:2015 / DOT FMVSS 218 text. Listing pages are rendered with JavaScript."
+  },
+  {
+    "id": "smk-in",
+    "brand": "SMK",
+    "market": "IN",
+    "sitemaps": [
+      "https://smkhelmets.com/product-sitemap.xml"
+    ],
+    "product_url_include": "^https://smkhelmets\\.com/helmet/(full-face-helmets|open-face-helmets|modular-helmets|off-road-helmets|dual-sport|half-helmets)/",
+    "url_group_pattern": "^https://smkhelmets\\.com/helmet/[^/]+/([^/]+)/",
+    "url_group_limit": 3,
+    "model_lines": [
+      "Allterra Youth",
+      "Allterra",
+      "Retro Jet",
+      "Gullwing",
+      "Agnar",
+      "Typhoon",
+      "Stellar Sport",
+      "Stellar",
+      "Bionic Adult",
+      "Bionic Youth",
+      "Nova",
+      "Ares",
+      "Laminar",
+      "GTJ",
+      "Patriot"
+    ],
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "BLOCKED: smkhelmets.com answered with a Sucuri bot challenge (JavaScript redirect page) on product pages. Not touched further."
+  },
+  {
+    "id": "vega-in",
+    "brand": "Vega",
+    "market": "IN",
+    "sitemaps": [
+      "https://vegaauto.com/sitemap.xml"
+    ],
+    "sitemap_child_include": ".*sitemap_products",
+    "product_url_include": "^https://vegaauto\\.com/products/",
+    "product_url_exclude": "vent|balaclava|headset|inflator|cover|cleaner|lock|-peak$|peak$|assembled-jaw|-copy(-\\d+)?$",
+    "exclude_selectors": [
+      ".section-collapsible-tabs"
+    ],
+    "model_strip_patterns": [
+      "\\s+(Full Face|Open Face|Flip[- ]Up)?\\s*Helmet$",
+      "\\s+Helmet\\b.*$"
+    ],
+    "model_lines": [
+      "Aster DX",
+      "Aster",
+      "Atom",
+      "Blaze DX",
+      "Blaze",
+      "Bolt",
+      "Buds Junior",
+      "Junior Buds",
+      "Chap",
+      "Clark",
+      "Cliff",
+      "Cruiser",
+      "Crux DX",
+      "Crux",
+      "Dirt X",
+      "Edge",
+      "Evo",
+      "Flutter DV",
+      "Jet",
+      "Lark",
+      "Off Road",
+      "Orion",
+      "Punch",
+      "Ranger",
+      "Ryker",
+      "Sonic",
+      "Spike",
+      "Turbo",
+      "Verve",
+      "Voyager",
+      "Zap",
+      "Breeze",
+      "Sniper Flip Up"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: vegaauto.com returned HTTP 429 on product pages; stopped. No product page with a certification was obtained."
+  },
+  {
+    "id": "axor-in",
+    "brand": "Axor",
+    "market": "IN",
+    "sitemaps": [
+      "https://axorhelmets.com/sitemap.xml"
+    ],
+    "sitemap_child_include": ".*sitemap_products",
+    "product_url_include": "^https://axorhelmets\\.com/products/[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|vent-set|vent|spoiler-(clear|smoke|white|neon)|copy|goggle|bag|jacket|glove|pant|boot|intercom|guard|cover|mask|sticker|mechanism|backpack|wallet|rain|film|insert",
+    "exclude_selectors": [
+      ".section-collapsible-tabs"
+    ],
+    "model_strip_patterns": [
+      "\\s+(Full Face|Open Face|Flip[- ]Up|Dual Visor)?\\s*Helmet\\b.*$"
+    ],
+    "model_lines": [
+      "Apex",
+      "Retro Jet",
+      "Hunter",
+      "Brutale",
+      "Saber",
+      "Street",
+      "X-Cross",
+      "Kylo",
+      "Agera",
+      "MX Carbon",
+      "Jet Carbon",
+      "Axor Jet",
+      "Jet"
+    ],
+    "min_interval_seconds": 10,
+    "note": "BLOCKED: axorhelmets.com throttled (HTTP 429) after about 10 requests. One Apex page states ECE R-22.06, DOT FMVSS 218 and ISI. Retest later at a slow rate.",
+    "enabled": false
+  },
+  {
+    "id": "tvs-in",
+    "brand": "TVS Racing",
+    "market": "IN",
+    "sitemaps": [
+      "https://shop.tvsmotor.com/sitemap.xml"
+    ],
+    "sitemap_child_include": ".*sitemap_products",
+    "product_url_include": "^https://shop\\.tvsmotor\\.com/products/[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|videotest|cover|lock|bag|bicycle|cycle-helmet|shield|spare|cleaner|bluetooth-headset",
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "Product page titles are generic marketing strings (e.g. 'TVS Full Face Motorbike Helmet ISI Certified - Durable Protection for Riders'); no clean model name. Needs a model mapping before enabling."
+  },
+  {
+    "id": "royalenfield-in",
+    "brand": "Royal Enfield",
+    "market": "IN",
+    "sitemaps": [
+      "https://store.royalenfield.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://store\\.royalenfield\\.com/en/[^?#]*helmet|^https://store\\.royalenfield\\.com/en/(jet|spirit|650-twin|lwing|mod-adroit|mettle|optimus)",
+    "product_url_exclude": "jacket|glove|boot|pant|rain|tshirt|t-shirt|cap|bag|jersey|visor|lock|cover|shirt|hoodie|sticker|goggle",
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "BLOCKED by robots.txt: store.royalenfield.com disallows /sitemap.xml and product pages for this client. Official store; ISI (IS 4151) and DOT claims seen only in store listings."
+  },
+  {
+    "id": "tiivra-in",
+    "brand": "Tiivra",
+    "market": "IN",
+    "sitemaps": [
+      "https://tiivra.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://tiivra\\.com/products/",
+    "product_url_exclude": "visor|cover|bag|glove|jacket|pant|pinlock|spare|tshirt|t-shirt|cap|sticker|jersey|kit|gift|combo",
+    "min_interval_seconds": 8,
+    "sitemap_child_include": ".*sitemap_products",
+    "enabled": false,
+    "note": "Official site tiivra.com (confirmed by search); FAQ states ISI and DOT certification. Product-page fetch stalled (no response); not tested. Retest product pages slowly."
+  },
+  {
+    "id": "torq-bd",
+    "brand": "TORQ",
+    "market": "BD",
+    "enabled": false,
+    "product_url_include": "^https://speedoz\\.com\\.bd/product/",
+    "sitemaps": [
+      "https://speedoz.com.bd/product-sitemap.xml"
+    ],
+    "note": "Speedoz Limited distributes TORQ (Bangladesh); speedoz.com.bd is live and sells TORQ helmets, but its product sitemap and TORQ category URL return 404 and the homepage shows no certification text. No product URL pattern found yet."
+  },
+  {
+    "id": "rynox-in",
+    "brand": "Rynox",
+    "market": "IN",
+    "enabled": false,
+    "sitemaps": [
+      "https://rynoxgear.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://rynoxgear\\.com/products/[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|cover|bag|glove|jacket|pant|pinlock|spare|sticker|kit|combo",
+    "note": "Official domain rynoxgear.com (confirmed by search). Sitemap gave 0 helmet product URLs under /products/ with helmet in the slug; Rynox helmets are mainly sold by resellers. Not usable as configured."
+  },
+  {
+    "id": "fox-racing-us",
+    "brand": "Fox Racing",
+    "market": "US",
+    "sitemaps": [
+      "https://www.foxracing.com/sitemap_0.xml"
+    ],
+    "product_url_include": "^https://www\\.foxracing\\.com/product/(youth-)?v[0-9][a-z0-9-]*helmet",
+    "product_url_exclude": "visor|liner|pad|goggle|screw|kit|strap|shield|bag|mouth|peak",
+    "url_group_pattern": "/product/([a-z0-9-]+)/",
+    "url_group_limit": 1,
+    "model_lines": [
+      "Youth V1",
+      "Youth V3",
+      "V1",
+      "V3 RS",
+      "V3",
+      "V4"
+    ],
+    "model_strip_patterns": [
+      " Helmet$"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": true
+  },
+  {
+    "id": "answer-racing-us",
+    "brand": "Answer Racing",
+    "market": "US",
+    "sitemaps": [
+      "https://answerracing.com/xmlsitemap.php?type=products&page=1"
+    ],
+    "product_url_include": "^https://answerracing\\.com/[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|liner|cheek|pad|screw|shield|kit|strap|goggle|bag",
+    "content_selector": "article.productView-description",
+    "model_selector": "h1.productView-title",
+    "model_strip_patterns": [
+      "^Answer\\s+",
+      "\\s*Helmets?\\b"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": true,
+    "model_lines": [
+      "AR1"
+    ]
+  },
+  {
+    "id": "gmax-us",
+    "brand": "GMAX",
+    "market": "US",
+    "sitemaps": [
+      "https://gmaxhelmetsusa.com/xmlsitemap.php?type=products&page=1"
+    ],
+    "product_url_include": "^https://gmaxhelmetsusa\\.com/products/[a-z0-9-]*helmet/$",
+    "product_url_exclude": "universal|bubble|shield|visor|liner|pad",
+    "model_lines": [
+      "FF-98",
+      "FF-49",
+      "FF-18",
+      "MD-74",
+      "MD-04",
+      "GM-11",
+      "GM-49Y",
+      "GM-32",
+      "HH-65",
+      "HH-75",
+      "HH-45",
+      "OF-17",
+      "OF-2",
+      "OF-87",
+      "MX-46Y",
+      "MX-46",
+      "MX-96"
+    ],
+    "model_strip_patterns": [
+      " Helmet$",
+      "^Youth\\s+"
+    ],
+    "min_interval_seconds": 6,
+    "enabled": true
+  },
+  {
+    "id": "sedici-us",
+    "brand": "Sedici",
+    "market": "US",
+    "listing_pages": [
+      "https://thesedici.com/sedici-helmets/"
+    ],
+    "product_url_include": "^https://thesedici\\.com/(?:[a-z0-9-]*helmet[a-z0-9-]*|[a-z0-9-]*-modular[a-z0-9-]*|[a-z0-9-]*-full-face[a-z0-9-]*|strada[a-z0-9-]*)/$",
+    "product_url_exclude": "visor|liner|pad|screw|strap|shield|kit|bag|glove|jacket|boot|sedici-helmets|cart|checkout|account",
+    "model_strip_patterns": [
+      ":.*$",
+      " Helmets?$"
+    ],
+    "min_interval_seconds": 8,
+    "enabled": true
+  },
+  {
+    "id": "daytona-us",
+    "brand": "Daytona Helmets",
+    "market": "US",
+    "sitemaps": [
+      "https://daytonahelmets.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://daytonahelmets\\.com/sitemap_products_",
+    "product_url_include": "^https://daytonahelmets\\.com/products/(?:d-o-t-|dot-)",
+    "product_url_exclude": "shield|visor|spoiler|screw|kit|strap|goggle|bag|pad|liner|vent",
+    "url_group_pattern": "/products/(?:d-o-t-|dot-)(?:ece-)?(?:daytona-)?(skull-cap|cruiser|glide|retro-jet|retro|detour|viper|c6|spyder-jet|rogue|legacy|german|hawk|big-german)",
+    "url_group_limit": 2,
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "PARTIAL, DISABLED: product fetches stalled after one page. The one saved page (D.O.T. Daytona Cruiser) states 'Meets And Exceeds D.O.T. FMVSS 218'. Re-run site_test with a few pages before enabling; the snow helmet Fahrenheit is matched by the product regex and should be excluded."
+  },
+  {
+    "id": "6d-us",
+    "brand": "6D Helmets",
+    "market": "US",
+    "sitemaps": [
+      "https://www.6dhelmets.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://[^/]+/sitemap_products_",
+    "product_url_include": "^https://www\\.6dhelmets\\.com/products/(atr|ats|alterra)",
+    "product_url_exclude": "liner|pad|visor|strap|kit|screw|mouth|bag|shield|sheild|lens|tear|cuff|curtain|box|retention|retenion|trim|pinlock|copy",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 from the site during discovery and product fetches. Stopped touching the site. Saved pages (ATR-2 Fusion, ATR-2Y Torque) state DOT and ECE 22-06, so re-enable when the block lifts."
+  },
+  {
+    "id": "klim-us",
+    "brand": "Klim",
+    "market": "US",
+    "sitemaps": [
+      "https://www.klim.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://[^/]+/sitemap_products_",
+    "product_url_include": "^https://www\\.klim\\.com/products/[a-z0-9-]*helmet",
+    "product_url_exclude": "liner|pad|visor|shield|vent|screw|curtain|strap|lens|bag|mount|plate|glove|bike|freeride",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 during product fetches. Stopped touching the site. Saved pages (F3 Carbon Pro, F3, Krios Pro) state ECE 22.05/22.06 and DOT, so re-enable when the block lifts."
+  },
+  {
+    "id": "torc-us",
+    "brand": "Torc",
+    "market": "US",
+    "sitemaps": [
+      "https://www.torchelmets.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://[^/]+/sitemap_products_",
+    "product_url_include": "^https://www\\.torchelmets\\.com/products/(del-mar|pomona|baja|newport|t-15|t-28|folsom|clovis|costa-mesa|malibu|oxnard|pico|t-1|t-2|t-3|t-4)",
+    "product_url_exclude": "kit|goggle|glove|module|sunglass|replacement|visor|pivot|shield|snap|bluetooth-[0-9]",
+    "url_group_pattern": "/products/((?:t-\\d+(?:-bluetooth)?)|[a-z]+(?:-[a-z]+)?)",
+    "url_group_limit": 1,
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 during product fetches. Stopped touching the site. Saved pages (Baja, Clovis) state DOT in the product text, so re-enable when the block lifts."
+  },
+  {
+    "id": "ilm-us",
+    "brand": "ILM",
+    "market": "US",
+    "sitemaps": [
+      "https://ilmotor.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://[^/]+/sitemap_products_",
+    "product_url_include": "^https://ilmotor\\.com/products/(?:ilm-|902-pro|.*helmet)",
+    "product_url_exclude": "pads?(?:-|$)|visor|shield|backpack|accessories|bike|bicycle|e3-10l|z102|heated|bluetooth-headset|intercom|glove|jacket|pant|boot|lens|replacement|mask|neck|goggle|case|bag",
+    "min_interval_seconds": 8,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 on most product fetches; no product page saved, so no certification evidence. Stopped touching the site."
+  },
+  {
+    "id": "troy-lee-designs-us",
+    "brand": "Troy Lee Designs",
+    "market": "US",
+    "sitemaps": [
+      "https://troyleedesigns.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://troyleedesigns\\.com/sitemap_products_",
+    "product_url_include": "^https://troyleedesigns\\.com/products/(?:[a-z]{2}\\d\\d-)?(?:tld-[a-z]+-)?(?:rb-[a-z]+-)?(?:youth-)?(?:se5-(?:carbon|composite|comp|polycarbonate)|gp-pro)-helmet",
+    "product_url_exclude": "visor|liner|pad|shield|screw|strap|jersey|pant|glove",
+    "url_group_pattern": "/products/(?:[a-z]{2}\\d\\d-)?(?:tld-[a-z]+-)?((?:youth-)?(?:se5-[a-z]+|gp-pro))-helmet",
+    "url_group_limit": 2,
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 during product fetches. Stopped touching the site. The sampled product page states no certification in its text (only a footer link to a Product Certifications page)."
+  },
+  {
+    "id": "fly-racing-us",
+    "brand": "Fly Racing",
+    "market": "US",
+    "sitemaps": [
+      "https://www.flyracing.com/xmlsitemap.php?type=products&page=1"
+    ],
+    "product_url_include": "^https://www\\.flyracing\\.com/[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|liner|cheek|pad|spoiler|vent|screw|deflector|shield|accessor|breath|nose|peak|goggle|bag|cover|kit|mouth|strap|sticker|chin|bracket|lens",
+    "min_interval_seconds": 5,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 403 for the scraper (bot block) on the site. Stopped touching the site."
+  },
+  {
+    "id": "highway21-us",
+    "brand": "Highway 21",
+    "market": "US",
+    "sitemaps": [
+      "https://www.highway21.com/xmlsitemap.php?type=products&page=1"
+    ],
+    "product_url_include": "^https://www\\.highway21\\.com/products/[a-z0-9-]*helmet",
+    "product_url_exclude": "visor|liner|shield|pad|screw|strap|goggle|bag|glove|jacket|pant|mask|cover|vent|kit|sticker|apparel|shirt|boot",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 403 on the product sitemap during this run (an earlier run had fetched it). Stopped touching the site. The site's helmet pages advertise DOT and ECE 22.05, but this was not verified on product pages."
+  },
+  {
+    "id": "z1r-us",
+    "brand": "Z1R",
+    "market": "US",
+    "listing_pages": [
+      "https://www.z1r.com/category/15388",
+      "https://www.z1r.com/category/15318",
+      "https://www.z1r.com/category/15390"
+    ],
+    "product_url_include": "^https://www\\.z1r\\.com/product/",
+    "render": true,
+    "product_url_exclude": "visor|liner|shield|pad|screw|strap|goggle|bag|glove|jacket|pant|boot|shirt|kit|lens|mask|cover|sunglass",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "NO CERT STATED: the site is a JavaScript single-page app; listing pages render no links without JavaScript, and the rendered sampled product page (/product/461001) has no DOT or ECE text (only a footer link 'Conformity Certifications')."
+  },
+  {
+    "id": "speed-strength-us",
+    "brand": "Speed and Strength",
+    "market": "US",
+    "listing_pages": [
+      "https://ssgear.com/safety/helmets-and-accessories/"
+    ],
+    "product_url_include": "^https://ssgear\\.com/[a-z0-9-]*helmets?/?$",
+    "product_url_exclude": "visor|shield|liner|pad|screw|strap|goggle|bag|glove|jacket|pant|boot|shirt|kit|lens|mask|cover|cheek|ratchet",
+    "model_selector": "h1.productView-title",
+    "model_lines": [
+      "SS900"
+    ],
+    "model_strip_patterns": [
+      " Helmets?$"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "NO CERT STATED: the only helmet found on ssgear.com (SS900) says 'Meets or exceeds D.O.T. and E.C.E.' only inside the page meta description, not visible text. speed-and-strength.com homepage shows no visible DOT or ECE text."
+  },
+  {
+    "id": "zamp-us",
+    "brand": "Zamp",
+    "market": "US",
+    "listing_pages": [
+      "https://www.zamp-racing.com/dot-ece"
+    ],
+    "product_url_include": "^https://www\\.zamp-racing\\.com/f[a-z]{1,2}[0-9]+[a-z]*$",
+    "product_url_exclude": "visor|liner|shield|pad|screw|strap|goggle|bag",
+    "min_interval_seconds": 6,
+    "enabled": false,
+    "note": "DISABLED: discovery only finds the FS-10 kart/moto helmet pages (DOT and Snell); the site-wide menu repeats DOT and Snell names on every page, so claims would be boilerplate. Motorcycle FL-4, FX-4 and FR-4 pages were not discovered."
+  },
+  {
+    "id": "thor-us",
+    "brand": "Thor",
+    "market": "US",
+    "listing_pages": [
+      "https://www.thormx.com/product/673255/productGroup/491138"
+    ],
+    "product_url_include": "^https://www\\.thormx\\.com/product/[0-9]+/productGroup/[0-9]+",
+    "render": true,
+    "product_url_exclude": "visor|liner|pad|screw|strap|goggle|glove|jersey|pant|goggles|bag|sock",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "DISABLED: product pages need JavaScript rendering and the catalog has no static listing. The rendered Sector 2 page (productGroup 491138) states 'DOT and ECE 22.06 approved'. Needs a rendered listing or sitemap URL before enabling."
+  },
+  {
+    "id": "afx-us",
+    "brand": "AFX",
+    "market": "US",
+    "listing_pages": [
+      "https://afxhelmets.com/catalog.html"
+    ],
+    "product_url_include": "^https://afxhelmets\\.com/.*helmet",
+    "product_url_exclude": "visor|liner|pad|screw|strap|goggle|bag|shield|about|contact",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "NO SITE: afxhelmets.com has an expired TLS certificate, the catalog was last updated around 2015/2016, and AFX says it sells through distributors. Not usable."
+  },
+  {
+    "id": "biltwell-us",
+    "brand": "Biltwell",
+    "market": "US",
+    "listing_pages": [
+      "https://www.biltwellinc.com/collections/helmets"
+    ],
+    "product_url_include": "^https://www\\.biltwellinc\\.com/products/",
+    "product_url_exclude": "visor|liner|pad|screw|strap|goggle|bag|shield|glove|jacket|pant|sticker",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 429 on the collections page during an earlier run. Stopped touching the site."
+  },
+  {
+    "id": "simpson-us",
+    "brand": "Simpson",
+    "market": "US",
+    "sitemaps": [
+      "https://www.simpsonmotorcyclehelmets.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://www\\.simpsonmotorcyclehelmets\\.com/products/helmets/",
+    "product_url_exclude": "visor|liner|pad|screw|strap|goggle|bag|shield|glove|jacket",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "BLOCKED: HTTP 403 on robots.txt for the scraper. Stopped touching the site. Official site per search: simpsonmotorcyclehelmets.com; FAQ lists DOT and ECE."
+  },
+  {
+    "id": "shift-us",
+    "brand": "Shift",
+    "market": "US",
+    "listing_pages": [
+      "https://www.foxracing.com/shift/"
+    ],
+    "product_url_include": "^https://www\\.foxracing\\.com/product/",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "NO SITE: the Shift page on foxracing.com/shift lists only helmets/moto and helmets/mtb category links, with no Shift helmet product pages. shiftracing.com was not used further."
+  },
+  {
+    "id": "acerbis-eu",
+    "brand": "Acerbis",
+    "market": "EU",
+    "product_url_include": "^https://www[.]acerbis[.]com/eu/motorsport/helmets/(?:full-face|jet|modular|kid|offroad)/[0-9]+$",
+    "min_interval_seconds": 10,
+    "listing_pages": [
+      "https://www.acerbis.com/eu/motorsport/helmets/full-face",
+      "https://www.acerbis.com/eu/motorsport/helmets/jet",
+      "https://www.acerbis.com/eu/motorsport/helmets/modular",
+      "https://www.acerbis.com/eu/motorsport/helmets/kid",
+      "https://www.acerbis.com/eu/motorsport/helmets/offroad"
+    ],
+    "model_strip_patterns": [
+      "\\s+Helmet$",
+      "\\s+22-06$",
+      "\\s+Graphic$",
+      "^Jet\\s+",
+      "\\s+Metallic$",
+      "\\s+Solid$",
+      "\\s+22-0[56]\\b.*$"
+    ],
+    "enabled": true,
+    "note": "5 of 8 sampled pages stated ECE 22-06 (the rest state nothing); 37 URLs discovered"
+  },
+  {
+    "id": "cgm-it",
+    "brand": "CGM",
+    "market": "EU",
+    "sitemaps": [
+      "https://cgmitalia.net/wp-sitemap-posts-product-1.xml"
+    ],
+    "product_url_include": "^https://cgmitalia[.]net/product/",
+    "product_url_exclude": "/product/[a-z][0-9]{2}-",
+    "min_interval_seconds": 10,
+    "enabled": true,
+    "note": "5 of 8 sampled pages stated ECE-R 22.06; the 3 others are accessories (nets, mudguards) with no cert"
+  },
+  {
+    "id": "cms-helmets-pt",
+    "brand": "CMS Helmets",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.cms-helmets.com/en/collection/sport",
+      "https://www.cms-helmets.com/en/collection/touring",
+      "https://www.cms-helmets.com/en/collection/dual-sport",
+      "https://www.cms-helmets.com/en/collection/urban",
+      "https://www.cms-helmets.com/en/collection/vintage"
+    ],
+    "product_url_include": "^https://www[.]cms-helmets[.]com/en/",
+    "product_url_exclude": "/en/(?:collection|colecoes|news|noticias|support|contacts?|contactos|privacy|politica|termos|cms-helmets|cms-gtrs|cms-helmets-reforca)",
+    "model_selector": ".ProdutoDetalhe__nomes > p",
+    "min_interval_seconds": 10,
+    "enabled": true,
+    "note": "model name read from the family line above the colourway heading (GP2 R, D-JET, GTRS...); 13 URLs incl. colour pages, same model repeats"
+  },
+  {
+    "id": "nzi-es",
+    "brand": "NZI",
+    "market": "EU",
+    "listing_pages": [
+      "https://nzi.es/categoria-producto/cascos/cascos-integrales/",
+      "https://nzi.es/categoria-producto/cascos/cascos-jet/",
+      "https://nzi.es/categoria-producto/cascos/cascos-abatibles/",
+      "https://nzi.es/categoria-producto/cascos/off-road/",
+      "https://nzi.es/categoria-producto/cascos/cascos-infantil/"
+    ],
+    "product_url_include": "^https://nzi[.]es/producto/",
+    "product_url_exclude": "(?:almohadilla|interior|visera|pantalla|mecanismo|guante|chaqueta|camiseta|sudadera|gorra)",
+    "model_strip_patterns": [
+      "^Casco\\s+(?:Integral\\s+)?",
+      "\\s+Duo$"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": true,
+    "note": "8 of 8 sampled pages stated ECE 22.05 or 22.06; Spanish store; the Lastmile is a junior helmet"
+  },
+  {
+    "id": "nos-it",
+    "brand": "NOS",
+    "market": "EU",
+    "listing_pages": [
+      "https://shop.nos-helmets.com/en/product-category/helmets/",
+      "https://shop.nos-helmets.com/en/product-category/helmets/page/2/",
+      "https://shop.nos-helmets.com/en/product-category/helmets/page/3/"
+    ],
+    "product_url_include": "^https://shop[.]nos-helmets[.]com/en/prodotto/casco-nos-",
+    "product_url_exclude": "(?:visor|visiera|pinlock|bag|gloves|guanti|jacket|cap|accessor|spare|ricambi|pads|cheek|padding)",
+    "exclude_selectors": [
+      ".related",
+      ".upsells",
+      ".hongo-page-navigation-link-wrap"
+    ],
+    "model_strip_patterns": [
+      "^Casco\\s+",
+      "^NOS\\s+",
+      "\\s+ECE\\s?22-?05.*$"
+    ],
+    "model_lines": [
+      "NS-1F",
+      "NS-1",
+      "NS-2",
+      "NS-3",
+      "NS-8",
+      "NS-10",
+      "NS-11F",
+      "NS-14",
+      "NS-15F",
+      "NS-J",
+      "NS-11C Carbon",
+      "NS-15C Carbon",
+      "NS-1C Carbon",
+      "NS-6"
+    ],
+    "min_interval_seconds": 10,
+    "enabled": true,
+    "note": "ECE 22.05 is stated in the product title only on ECE variants (e.g. NS-2 ECE22-05 White); non-ECE variants state nothing; related-product carousels excluded"
+  },
+  {
+    "id": "kappa-it",
+    "brand": "Kappa",
+    "market": "EU",
+    "listing_pages": [
+      "http://www.kappamoto.com/helmets/"
+    ],
+    "product_url_include": "^https?://www[.]kappamoto[.]com/helmets/[^/]+/[^/]+",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "No certification stated in visible text on sampled helmet pages"
+  },
+  {
+    "id": "givi-it",
+    "brand": "Givi",
+    "market": "EU",
+    "listing_pages": [
+      "https://www.givi.it/givi-products/helmets-for-motorcycles-and-scooters/flip-up-helmets/x27-dimension"
+    ],
+    "product_url_include": "^https://www[.]givi[.]it/givi-products/helmets-for-motorcycles-and-scooters/(?:flip-up-helmets|full-face-helmets|jet-helmets)/[a-z0-9-]+$",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "No certification stated in visible text on sampled helmet pages (several discovered URLs are 404s or category pages)"
+  },
+  {
+    "id": "suomy-eu",
+    "brand": "Suomy",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.suomy.com/page-sitemap.xml"
+    ],
+    "product_url_include": "^https://www[.]suomy[.]com/en/[a-z0-9-]+/$",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "No certification stated on sampled helmet pages; no ECE/DOT text found in the pages fetched"
+  },
+  {
+    "id": "mt-helmets-eu",
+    "brand": "MT",
+    "market": "EU",
+    "sitemaps": [
+      "https://mthelmets.com/en/sitemap_products_1.xml?from=10446956921159&to=11428584882503"
+    ],
+    "product_url_include": "^https://mthelmets[.]com/en/products/",
+    "product_url_exclude": "(?:jacket|chaqueta|glove|guante|boot|trouser|pack|visor|inner|lining|mt-set|cap|gorra|bag|sock|sweat|shirt|pants|rain|cover|screw|cushion|liner|neck|protector|knee|elbow|-sd|tornillo|pantalon|camiseta|sudadera|sun|pantalla|fogoff|interior|sync|lamina|lens|insert|dks-|mt-visor)",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "ECE 22.06 appears only in schema.org JSON-LD (Certificacion), not in visible text, so the scraper finds nothing; 3 pages checked; a later request stalled and was stopped; rate-limit once earlier"
+  },
+  {
+    "id": "origine-it",
+    "brand": "Origine",
+    "market": "EU",
+    "sitemaps": [
+      "https://origine-helmets.it/sitemap.xml"
+    ],
+    "product_url_include": "^https://origine-helmets[.]it/products/",
+    "product_url_exclude": "(?:visor|visiera|pinlock|sacca|borsa|guanti|gloves|jacket|giacca|tshirt|t-shirt|cap|berretto|accessor|ricambi|spare)",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "HTTP 429 from origine-helmets.it after 3 product pages; origine-alpha page states no certification in visible text; padding accessories say 22-06 in their names only"
+  },
+  {
+    "id": "momo-design-eu",
+    "brand": "Momo Design",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.momodesign.com/sitemap.xml"
+    ],
+    "sitemap_child_include": ".*sitemap_products",
+    "product_url_include": "^https://www[.]momodesign[.]com/(?:[a-z]{2}/)?products/",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "HTTP 429 from momodesign.com on product pages; blocked. Store also sells bags and apparel"
+  },
+  {
+    "id": "just1-eu",
+    "brand": "Just1",
+    "market": "EU",
+    "sitemaps": [
+      "https://just1racing.com/sitemap.xml"
+    ],
+    "sitemap_child_include": ".*sitemap_products",
+    "product_url_include": "^https://just1racing[.]com/products/.*(?:helmet|casco)",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "HTTP 429 from just1racing.com; blocked. The one page saved (J-HERO) gave a false ECE 22.05 claim from a related-product carousel, so exclude_selectors are needed before any use"
+  },
+  {
+    "id": "beon-eu",
+    "brand": "Beon",
+    "market": "EU",
+    "sitemaps": [
+      "https://www.beoneurope.com/sitemap.xml"
+    ],
+    "product_url_include": "^https://www[.]beoneurope[.]com/products/",
+    "product_url_exclude": "(?:visor|visiera|pinlock|bag|gloves|guanti|jacket|cap|accessor|spare|ricambi|pads|cheek|padding)",
+    "min_interval_seconds": 10,
+    "enabled": false,
+    "note": "HTTP 429 from beoneurope.com on product pages after discovery of 45 URLs; blocked. European store of Beon (ECE 22.06 per a search snippet, not checked on a page)"
+  },
+  {
+    "id": "hebo-eu",
+    "brand": "Hebo",
+    "market": "EU",
+    "sitemaps": [
+      "https://hebo.com/sitemap.xml"
+    ],
+    "sitemap_child_include": "^https://hebo[.]com/sitemap_products",
+    "product_url_include": "^https://hebo[.]com/products/casco-",
+    "min_interval_seconds": 10,
+    "product_url_exclude": "(?:visera|pantalla|acolchado|tornillo|screw|interior|mecanismo|ventilacion)",
+    "model_strip_patterns": [
+      "\\s+Helmet$",
+      "(?:\\s+(?:Matte|Matt|Glossy|Gloss|Shiny|Black|White|Blue|Red|Grey|Gray|Green|Yellow|Orange|Silver|Pink|Fluor|Neon|Titanium))+$"
+    ],
+    "enabled": false,
+    "note": "HTTP 429 from hebo.com; blocked (55 URLs discovered)"
+  }
+]

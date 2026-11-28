@@ -1,0 +1,67 @@
+[
+  {
+    "brand": "Airoh",
+    "model": "GP800",
+    "aliases": [
+      "GP 800 FIM RACING #1",
+      "GP800 FIM RACING #2"
+    ],
+    "reason": "names differ only by a label such as FIM Racing #N",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "model": "S-R10",
+    "aliases": [
+      "S-R10 FIM RACING #2"
+    ],
+    "reason": "names differ only by a label such as FIM Racing #N",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "model": "RX-7V",
+    "aliases": [
+      "RX-7V FIM Racing#2"
+    ],
+    "reason": "names differ only by a label such as FIM Racing #N",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "model": "RX-7X",
+    "aliases": [
+      "RX-7X FIM Racing #1",
+      "RX-7X FIM Racing#2"
+    ],
+    "reason": "names differ only by a label such as FIM Racing #N",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "model": "AERON GP FIM RACING#2",
+    "aliases": [
+      "AERON GP FIM Racing #1",
+      "Aeron GP"
+    ],
+    "reason": "names differ only by a label such as FIM Racing #N",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "model": "S-M10",
+    "aliases": [
+      "S-M10 FIM RACING #2"
+    ],
+    "reason": "checked on FIM page: two label versions (2 and 3) of the same helmet",
+    "auto": false
+  },
+  {
+    "brand": "Roof",
+    "model": "Boxer Alpha",
+    "aliases": [
+      "Alpha Boxer"
+    ],
+    "reason": "same helmet; the shop writes the name both ways"
+  }
+]

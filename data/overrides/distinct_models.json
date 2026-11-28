@@ -1,0 +1,2468 @@
+[
+  {
+    "brand": "6D",
+    "models": [
+      "ATS-1",
+      "ATS-1R"
+    ],
+    "reason": "model codes differ (r)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "PISTA GP R",
+      "PISTA GP R3"
+    ],
+    "reason": "model codes differ (3)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "PISTA GP RR (Standard Version ECE 22-05)",
+      "PISTA GP RR (Standard Version ECE 22-06)"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (05, 06)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M10 FIM RACING #2",
+      "S-R10 FIM RACING #2"
+    ],
+    "reason": "model codes differ (m, r)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "CK-6",
+      "CK-6K"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "CK-6",
+      "CK-6S"
+    ],
+    "reason": "model codes differ (s)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "CORSAIR-X",
+      "CORSAIR-X RC"
+    ],
+    "reason": "maker-arai-us has a separate page for each; listed as separate entries on the same snell list page; model codes differ (rc)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "Chaser",
+      "Chaser X"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (x)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "MX-V FIM Racing#2",
+      "RX-7V FIM Racing#2"
+    ],
+    "reason": "model codes differ (7, mx, rx)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "MX-V FIM Racing#2",
+      "RX-7X FIM Racing#2"
+    ],
+    "reason": "model codes differ (7, mx, rx, v, x)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "QUANTUM-J",
+      "QUANTUM-X"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (j, x)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "QUANTUM-X",
+      "QUANTUM-X2"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "RX-7V FIM Racing#2",
+      "RX-7X FIM Racing#2"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (v, x)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "RX-7V Racing",
+      "RX-7X Racing"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (v, x)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "SIGNET-X",
+      "SIGNET-X2"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Arai",
+    "models": [
+      "XD-5",
+      "XD-5P"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (p)",
+    "auto": true
+  },
+  {
+    "brand": "BMW",
+    "models": [
+      "System 5",
+      "System 6"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (5, 6)",
+    "auto": true
+  },
+  {
+    "brand": "Caberg",
+    "models": [
+      "V2R",
+      "V2RR"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (r, rr)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "CS-12",
+      "CS-12N"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "IS MAX",
+      "IS MAX 2"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "R-PHA 10",
+      "RPHA 1"
+    ],
+    "reason": "model codes differ (1, 10, r)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 01R",
+      "RPHA 1"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (01, 1, r)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 11"
+    ],
+    "reason": "model codes differ (1, 11)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 12"
+    ],
+    "reason": "model codes differ (1, 12)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 1N"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 71"
+    ],
+    "reason": "model codes differ (1, 71)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1 CARBON",
+      "RPHA 1 V2 CARBON"
+    ],
+    "reason": "model codes differ (2, v)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1 CARBON",
+      "RPHA 1N V2 CARBON"
+    ],
+    "reason": "model codes differ (2, n, v)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1 CARBON",
+      "RPHA 1X CARBON"
+    ],
+    "reason": "model codes differ (x)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1 V2 CARBON",
+      "RPHA 1N V2 CARBON"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1 V2 CARBON",
+      "RPHA 1X CARBON"
+    ],
+    "reason": "model codes differ (2, v, x)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 11",
+      "RPHA 12"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (11, 12)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 11",
+      "RPHA 1N"
+    ],
+    "reason": "model codes differ (1, 11, n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 11",
+      "RPHA 71"
+    ],
+    "reason": "model codes differ (11, 71)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 12",
+      "RPHA 1N"
+    ],
+    "reason": "model codes differ (1, 12, n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 12",
+      "RPHA 71"
+    ],
+    "reason": "model codes differ (12, 71)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 12",
+      "RPHA 72"
+    ],
+    "reason": "model codes differ (12, 72)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1N",
+      "RPHA 71"
+    ],
+    "reason": "model codes differ (1, 71, n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 70",
+      "RPHA 71"
+    ],
+    "reason": "model codes differ (70, 71)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 70",
+      "RPHA 72"
+    ],
+    "reason": "model codes differ (70, 72)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 71",
+      "RPHA 72"
+    ],
+    "reason": "certimoov has a separate page for each; model codes differ (71, 72)",
+    "auto": true
+  },
+  {
+    "brand": "Kabuto",
+    "models": [
+      "F-17V RACING Mips",
+      "F-17V RACING-E Mips"
+    ],
+    "reason": "listed as separate entries on the same fim list page; model codes differ (e)",
+    "auto": true
+  },
+  {
+    "brand": "LS2",
+    "models": [
+      "FF320 Stream",
+      "FF320 Stream Evo"
+    ],
+    "reason": "sharp has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "LS2",
+    "models": [
+      "STREAM-II-M",
+      "STREAM-II-XL"
+    ],
+    "reason": "certimoov has a separate page for each; model codes differ (m, xl)",
+    "auto": true
+  },
+  {
+    "brand": "MT",
+    "models": [
+      "Thunder",
+      "Thunder 3"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (3)",
+    "auto": true
+  },
+  {
+    "brand": "Marushin",
+    "models": [
+      "RS1 Carbon",
+      "RS2 Carbon"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (1, 2)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 1200 Air",
+      "EXO 710 Air"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (1200, 710)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 1200 Air",
+      "EXO 900 Air"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (1200, 900)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 3000 Air",
+      "EXO 900 Air"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (3000, 900)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 400",
+      "EXO 450"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (400, 450)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 400",
+      "EXO 490"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (400, 490)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 450",
+      "EXO 490"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (450, 490)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 450",
+      "EXO 750"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (450, 750)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO 490",
+      "EXO 920"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (490, 920)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R420",
+      "EXO-R430"
+    ],
+    "reason": "model codes differ (420, 430)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "Exo 410",
+      "Exo 491"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (410, 491)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "Exo 500 Air",
+      "Exo 510 Air"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (500, 510)",
+    "auto": true
+  },
+  {
+    "brand": "Sedici",
+    "models": [
+      "PRIMO STRADA",
+      "PRIMO STRADA 3"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (3)",
+    "auto": true
+  },
+  {
+    "brand": "Sedici",
+    "models": [
+      "PRIMO STRADA 3 CARBON, FF813-3",
+      "PRIMO STRADA II CARBON, FF801-3"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (3, 801, 813, ii)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "models": [
+      "Evo-One",
+      "Evo-One 2"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "models": [
+      "Evoline",
+      "Evoline 3"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (3)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "models": [
+      "RSI Carbon",
+      "RSR2 Carbon"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "models": [
+      "Ridill",
+      "Ridill 2"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "models": [
+      "Spartan Carbon",
+      "Spartan GT Carbon"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (gt)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "GT Air",
+      "GT Air3"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (3)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "J-Cruise 3",
+      "J-Cruise II"
+    ],
+    "reason": "maker-shoei-us has a separate page for each; model codes differ (3, ii)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "Neotec",
+      "Neotec 2"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "Neotec",
+      "Neotec 3"
+    ],
+    "reason": "certimoov has a separate page for each; sharp has a separate page for each; model codes differ (3)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "Neotec 2",
+      "Neotec 3"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (2, 3)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1100",
+      "RF-1200"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (1100, 1200)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1100",
+      "RF-1400"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (1100, 1400)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1100",
+      "RF-1500"
+    ],
+    "reason": "model codes differ (1100, 1500)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1100",
+      "XR-1100"
+    ],
+    "reason": "model codes differ (rf, xr)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1200",
+      "RF-1400"
+    ],
+    "reason": "listed as separate entries on the same snell list page; model codes differ (1200, 1400)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1200",
+      "RF-1500"
+    ],
+    "reason": "model codes differ (1200, 1500)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-1400",
+      "RF-1500"
+    ],
+    "reason": "maker-shoei-us has a separate page for each; listed as separate entries on the same snell list page; model codes differ (1400, 1500)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "RF-SR",
+      "RF-SR2"
+    ],
+    "reason": "maker-shoei-us has a separate page for each; listed as separate entries on the same snell list page; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "X-Fifteen",
+      "X-Fifteen 02"
+    ],
+    "reason": "model codes differ (02)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "X-SPR Pro",
+      "X-SPR Pro 02"
+    ],
+    "reason": "model codes differ (02)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "XR-1000",
+      "XR-1100"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (1000, 1100)",
+    "auto": true
+  },
+  {
+    "brand": "Viper",
+    "models": [
+      "RS V111",
+      "RS V121"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (111, 121)",
+    "auto": true
+  },
+  {
+    "brand": "Viper",
+    "models": [
+      "RS V111",
+      "RS V131"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (111, 131)",
+    "auto": true
+  },
+  {
+    "brand": "Viper",
+    "models": [
+      "RS V121",
+      "RS V131"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (121, 131)",
+    "auto": true
+  },
+  {
+    "brand": "Viper",
+    "models": [
+      "RSV 151",
+      "RSV 171"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (151, 171)",
+    "auto": true
+  },
+  {
+    "brand": "LS2",
+    "models": [
+      "FF320 Stream Evo",
+      "FF902 Scope"
+    ],
+    "reason": "checked online: fixed full-face vs modular flip-up",
+    "auto": false
+  },
+  {
+    "brand": "MT",
+    "models": [
+      "Blade 2",
+      "KRE SV"
+    ],
+    "reason": "checked online: different shell material and sizes",
+    "auto": false
+  },
+  {
+    "brand": "Ruroc",
+    "models": [
+      "Atlas 2.0",
+      "Atlas 3.0"
+    ],
+    "reason": "checked online: Atlas 3.0 is the redesigned successor",
+    "auto": false
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "Glamster",
+      "Glamster 06"
+    ],
+    "reason": "checked online: ECE 22.05 version vs ECE 22.06 version",
+    "auto": false
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "ETERES AGV E2206 - LEVANTO BLACK/SILVER/BLUE",
+      "ETERES AGV E2206 - LEVANTO BLACK/SILVER/RED"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "ETERES MONO MATERIA WHITE",
+      "IRIDES MONO MATERIA WHITE"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "ETERES MONO MATT BLACK",
+      "IRIDES MONO MATT BLACK"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "ETERES ROSSI WINTER TEST 2019",
+      "K3 ROSSI WINTER TEST 2019"
+    ],
+    "reason": "maker-agv-gb has a separate page for each; model codes differ (3, k)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S - BEZZECCHI 2023",
+      "K6 S BEZZECCHI 2024"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (1, 2023, 2024, 6)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S - MATT BLACK",
+      "K3 - MATT BLACK"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (1, 3, s)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S - MATT BLACK",
+      "K6 S MATT BLACK"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (1, 6)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S - ROSSI WINTER TEST 2017",
+      "K1 S ROSSI WINTER TEST 2020"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (2017, 2020)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S - ROSSI WINTER TEST 2017",
+      "K3 - ROSSI WINTER TEST 2018"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (1, 2017, 2018, 3, s)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S - ROSSI WINTER TEST 2017",
+      "K3 - ROSSI WINTER TEST 2019"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (1, 2017, 2019, 3, s)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S BLACK",
+      "K6 S BLACK"
+    ],
+    "reason": "maker-agv-gb has a separate page for each; model codes differ (1, 6)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S FASTLAP BLACK/GREY/RED",
+      "K1 S FASTLAP BLACK/RED/BLUE"
+    ],
+    "reason": "maker-agv-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S LAP MATT BLACK/GREY/RED",
+      "K1 S LYZARD MATT BLACK/GREY/RED"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S LAP MATT BLACK/GREY/RED",
+      "K6 S KARVE MATT BLACK/GREY/RED"
+    ],
+    "reason": "maker-agv-gb has a separate page for each; model codes differ (1, 6)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S LYZARD MATT BLACK/GREY/RED",
+      "K6 S KARVE MATT BLACK/GREY/RED"
+    ],
+    "reason": "maker-agv-gb has a separate page for each; model codes differ (1, 6)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S SOLELUNA 2017",
+      "K1 S SOLELUNA 2018"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (2017, 2018)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K1 S WHITE",
+      "K6 S WHITE"
+    ],
+    "reason": "maker-agv-gb has a separate page for each; model codes differ (1, 6)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K3 - ROSSI WINTER TEST 2018",
+      "K3 - ROSSI WINTER TEST 2019"
+    ],
+    "reason": "maker-agv-us has a separate page for each; model codes differ (2018, 2019)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K3 MATT BLACK",
+      "K6 S MATT BLACK"
+    ],
+    "reason": "maker-agv-gb has a separate page for each; model codes differ (3, 6, s)",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K5 ASTRALIX MATT BLACK/RED",
+      "K5 ASTRALIX MATT BLACK/WHITE"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K6 S KARVE MATT BLACK/GREY/RED",
+      "K6 S KARVE MATT BLACK/WHITE/RED"
+    ],
+    "reason": "maker-agv-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K6 S SLASHCUT BLACK/BLUE/RED",
+      "K6 S SLASHCUT BLACK/GREY/RED"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K7 MPLK GLIMPSE MATT BLACK/RED",
+      "K7 MPLK GLIMPSE MATT BLACK/WHITE"
+    ],
+    "reason": "maker-agv-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "K7 MPLK MONO BLACK",
+      "K7 MPLK MONO MATT BLACK"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "PISTA GP RR PERFORMANTE CARBON/LIME",
+      "PISTA GP RR PERFORMANTE CARBON/RED"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "STREETMODULAR LEDRO BLACK/RED",
+      "STREETMODULAR LEDRO MATT BLACK/GREY"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "STREETMODULAR LEDRO MATT BLACK/GREY",
+      "STREETMODULAR LEDRO MATT BLACK/POWDER BLUE"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "TOURMODULAR - BLACK",
+      "TOURMODULAR - MATT BLACK"
+    ],
+    "reason": "maker-agv-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "TOURMODULAR E2206 - PERCEPTION BLACK/RED",
+      "TOURMODULAR E2206 - PERCEPTION MATT BLACK/SILVER"
+    ],
+    "reason": "maker-agv-gb has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "AVIATOR ACE 2 CARBON",
+      "AVIATOR ACE 2 GROUND"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "AVIATOR ACE 2 CARBON",
+      "AVIATOR ACE 2 IRON"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "AVIATOR ACE 2 GROUND",
+      "AVIATOR ACE 2 IRON"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "AVIATOR ACE 2 GROUND",
+      "AVIATOR ACE 2 PROUD"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "AVIATOR ACE 2 IRON",
+      "AVIATOR ACE 2 PROUD"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "MATRYX RIDER",
+      "MATRYX WIDE"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Airoh",
+    "models": [
+      "WRAAAP GEAR",
+      "WRAAAP TYGER"
+    ],
+    "reason": "maker-airoh-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bell",
+    "models": [
+      "Moto-10 MIPS",
+      "Moto-9 MIPS"
+    ],
+    "reason": "model codes differ (10, 9)",
+    "auto": true
+  },
+  {
+    "brand": "Icon",
+    "models": [
+      "Airform Manik'RR",
+      "Airform Manik'RR Dark"
+    ],
+    "reason": "maker-icon-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "LS2",
+    "models": [
+      "ADVANT",
+      "ADVANT X"
+    ],
+    "reason": "maker-ls2-global has a separate page for each; model codes differ (x)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 AIR SOLID",
+      "EXO-530 AIR SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (1500, 530)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR HYDRO",
+      "EXO-1500 CARBON AIR ZITY"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR HYDRO",
+      "EXO-1500 ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR MUNDI",
+      "EXO-1500 CARBON AIR ZITY"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR MUNDI",
+      "EXO-1500 ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR SOLID",
+      "EXO-1500 CARBON AIR ZITY"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR SOLID",
+      "EXO-1500 ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR ZITY",
+      "EXO-1500 ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-391 SOLID",
+      "EXO-491 SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (391, 491)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-391 SOLID",
+      "EXO-Z1 SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (1, 391, z)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-491 SOLID",
+      "EXO-Z1 SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (1, 491, z)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON ARKON",
+      "EXO-GT SP AIR CARBON ARTEN"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON ARTEN",
+      "EXO-GT SP AIR CARBON ASPHALT"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON ARTEN",
+      "EXO-GT SP AIR CARBON ATLAS"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON ASPHALT",
+      "EXO-GT SP AIR CARBON ATLAS"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON FLEX",
+      "EXO-GT SP AIR CARBON NOBLE"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON FLEX",
+      "EXO-GT SP AIR CARBON SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT SP AIR CARBON NOBLE",
+      "EXO-GT SP AIR CARBON SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-GT930 TRANSFORMER MORPH",
+      "EXO-GT930 TRANSFORMER SOLID"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 AIR CARBON",
+      "EXO-R1 AIR ONYX CARBON"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II AIR POULS",
+      "EXO-R1 EVO II AIR SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II AIR POULS",
+      "EXO-R1 EVO II AIR THRUST"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II AIR SOLID",
+      "EXO-R1 EVO II CARBON AIR SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR PROPEL",
+      "EXO-R1 EVO II CARBON AIR SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR PROPEL",
+      "EXO-R1 EVO II CARBON AIR SURGE"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR PROPEL",
+      "EXO-R1 EVO II ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR SOLID",
+      "EXO-R1 EVO II CARBON AIR SURGE"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR SOLID",
+      "EXO-R1 EVO II ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II ONYX CARBON AIR",
+      "EXO-R1 EVO ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R330 SOLID",
+      "EXO-R430 SOLID"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each; model codes differ (330, 430)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R330 SOLID",
+      "EXO-T530 SOLID"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each; model codes differ (330, 530, r, t)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R430 SOLID",
+      "EXO-T530 SOLID"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each; model codes differ (430, 530, r, t)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-RACE AIR CARBON FURY",
+      "EXO-RACE AIR CARBON KOBRA"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-T520 NAMA-SHIMI",
+      "EXO-T520 NAMA-SUSHI"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-T520 SOLID",
+      "EXO-T530 SOLID"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each; model codes differ (520, 530)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-TECH EVO CARBON SOLID",
+      "EXO-TECH II CARBON SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-TECH II CARBON SOLID",
+      "EXO-TECH II ONYX CARBON"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-TECH II SOLID",
+      "EXO-TECH II VOID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-TECH II SOLID",
+      "EXO-TECH LITE SOLID"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "BELFAST II CARBON",
+      "BELFAST II ONYX CARBON"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 AIR",
+      "EXO-530 AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (1500, 530)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-1500 CARBON AIR",
+      "EXO-1500 ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-391",
+      "EXO-491"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; sharp has a separate page for each; model codes differ (391, 491)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-530 AIR",
+      "EXO-530i AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (i)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR",
+      "EXO-R1 EVO II ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R1 EVO II CARBON AIR",
+      "EXO-R1 EVO ONYX CARBON AIR"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-R330",
+      "EXO-R430"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each; model codes differ (330, 430)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-T520",
+      "EXO-T530"
+    ],
+    "reason": "maker-scorpion-na has a separate page for each; model codes differ (520, 530)",
+    "auto": true
+  },
+  {
+    "brand": "Scorpion",
+    "models": [
+      "EXO-TECH II CARBON",
+      "EXO-TECH II ONYX CARBON"
+    ],
+    "reason": "maker-scorpion-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "AGV",
+    "models": [
+      "PISTA GP R",
+      "PISTA GP RR"
+    ],
+    "reason": "model codes differ (r, rr)",
+    "auto": true
+  },
+  {
+    "brand": "Acerbis",
+    "models": [
+      "TARMAK",
+      "TARMAK-X"
+    ],
+    "reason": "maker-acerbis-eu has a separate page for each; model codes differ (x)",
+    "auto": true
+  },
+  {
+    "brand": "Bilmola",
+    "models": [
+      "RAPID RS",
+      "RAPID RSLT"
+    ],
+    "reason": "maker-bilmola-th has a separate page for each; model codes differ (rs)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "CA310L",
+      "CA310XL"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (l, xl)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "Demon Slayer: Kimetsu no Yaiba 1",
+      "Demon Slayer: Kimetsu no Yaiba 2"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (1, 2)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "Demon Slayer: Kimetsu no Yaiba 1",
+      "Demon Slayer: Kimetsu no Yaiba 3"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (1, 3)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "Demon Slayer: Kimetsu no Yaiba 2",
+      "Demon Slayer: Kimetsu no Yaiba 3"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (2, 3)",
+    "auto": true
+  },
+  {
+    "brand": "Fox Racing",
+    "models": [
+      "Youth V1",
+      "Youth V3"
+    ],
+    "reason": "maker-fox-racing-us has a separate page for each; model codes differ (1, 3)",
+    "auto": true
+  },
+  {
+    "brand": "GMAX",
+    "models": [
+      "MX-46",
+      "MX-46Y"
+    ],
+    "reason": "maker-gmax-us has a separate page for each; model codes differ (y)",
+    "auto": true
+  },
+  {
+    "brand": "Ignyte",
+    "models": [
+      "IGN-58",
+      "IGN-8"
+    ],
+    "reason": "maker-ignyte-in has a separate page for each; model codes differ (58, 8)",
+    "auto": true
+  },
+  {
+    "brand": "NOS",
+    "models": [
+      "NS-1",
+      "NS-10"
+    ],
+    "reason": "maker-nos-it has a separate page for each; model codes differ (1, 10)",
+    "auto": true
+  },
+  {
+    "brand": "NOS",
+    "models": [
+      "NS-11C Carbon",
+      "NS-15C Carbon"
+    ],
+    "reason": "maker-nos-it has a separate page for each; model codes differ (11, 15)",
+    "auto": true
+  },
+  {
+    "brand": "NZI",
+    "models": [
+      "Combi 2",
+      "Combi 3"
+    ],
+    "reason": "maker-nzi-es has a separate page for each; model codes differ (2, 3)",
+    "auto": true
+  },
+  {
+    "brand": "NZI",
+    "models": [
+      "Ringway",
+      "Ringway 2"
+    ],
+    "reason": "maker-nzi-es has a separate page for each; model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "Roof",
+    "models": [
+      "RO200 Carbon",
+      "RO200 S Carbon"
+    ],
+    "reason": "maker-roof-fr has a separate page for each; model codes differ (s)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M103",
+      "M103K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M139",
+      "M39"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (139, 39)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M139 Design",
+      "M179 Design"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (139, 179)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M139 Design",
+      "M399K Design"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (139, 399, k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M162",
+      "M162K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M179",
+      "M79"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (179, 79)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M189",
+      "M189K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M189K",
+      "M89K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (189, 89)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M20K",
+      "M20KA"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k, ka)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M239",
+      "M29"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (239, 29)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M239",
+      "M39"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (239, 39)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M269",
+      "M29"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (269, 29)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M269",
+      "M69"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (269, 69)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M29",
+      "M298"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (29, 298)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M29",
+      "M299"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (29, 299)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M298",
+      "M298K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M339",
+      "M39"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (339, 39)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M366 2 Kính",
+      "M369 2 Kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (366, 369)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M368",
+      "M38"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (368, 38)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M379",
+      "M379A"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (a)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M379",
+      "M379B"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (b)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M379",
+      "M39"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (379, 39)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M379",
+      "M79"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (379, 79)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M66 2 kính",
+      "M68 2 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (66, 68)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M68 1 kính",
+      "M68 2 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (1, 2)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M68 1 kính",
+      "M778 1 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (68, 778)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M68 2 kính",
+      "M778 2 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (68, 778)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M777 2 kính",
+      "M777K 1 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (1, 2, k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M777 2 kính",
+      "M778 2 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (777, 778)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M777K 1 kính",
+      "M778 1 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (777, 778, k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M778 1 kính",
+      "M778 2 kính"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (1, 2)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "OL20",
+      "OL20K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "SOL",
+    "models": [
+      "SF-2",
+      "SF-2M"
+    ],
+    "reason": "maker-sol-tw has a separate page for each; model codes differ (m)",
+    "auto": true
+  },
+  {
+    "brand": "SOL",
+    "models": [
+      "SO-7",
+      "SO-7E"
+    ],
+    "reason": "maker-sol-tw has a separate page for each; model codes differ (e)",
+    "auto": true
+  },
+  {
+    "brand": "Sedici",
+    "models": [
+      "Strada 2",
+      "Strada 3"
+    ],
+    "reason": "maker-sedici-us has a separate page for each; model codes differ (2, 3)",
+    "auto": true
+  },
+  {
+    "brand": "NOS",
+    "models": [
+      "NS-11C Carbon",
+      "NS-1C Carbon"
+    ],
+    "reason": "maker-nos-it has a separate page for each; model codes differ (1, 11)",
+    "auto": true
+  },
+  {
+    "brand": "NOS",
+    "models": [
+      "NS-15C Carbon",
+      "NS-1C Carbon"
+    ],
+    "reason": "maker-nos-it has a separate page for each; model codes differ (1, 15)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M266",
+      "M66"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (266, 66)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M268",
+      "M68"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (268, 68)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M366",
+      "M66"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (366, 66)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M368",
+      "M368K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M368",
+      "M68"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (368, 68)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M369",
+      "M39"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (369, 39)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M369",
+      "M69"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (369, 69)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M568",
+      "M68"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (568, 68)",
+    "auto": true
+  },
+  {
+    "brand": "Royal",
+    "models": [
+      "M777",
+      "M777K"
+    ],
+    "reason": "maker-royal-vn has a separate page for each; model codes differ (k)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Blaster Helmet ECE06/DOT",
+      "S-M7 Cast Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Blaster Helmet ECE06/DOT",
+      "S-M7 Dasher Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Cast Helmet ECE06/DOT",
+      "S-M7 Core Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Cast Helmet ECE06/DOT",
+      "S-M7 Dasher Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Core Helmet ECE06/DOT",
+      "S-M7 Dasher Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Core Helmet ECE06/DOT",
+      "S-M7 Deed Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Core Helmet ECE06/DOT",
+      "S-R7 A-Core Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (a, m, r)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Dasher Helmet ECE06/DOT",
+      "S-M7 Deed Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Solid Helmet ECE06/DOT",
+      "S-R7 Solid Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (m, r)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-M7 Solid Helmet ECE06/DOT",
+      "SM3 Solid Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (3, 7, m, s, sm)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-R7 Solid Helmet ECE06/DOT",
+      "S-R7 Zeal Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "S-R7 Solid Helmet ECE06/DOT",
+      "SM3 Solid Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (3, 7, r, s, sm)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "SM3 Falcon Helmet ECE06/DOT",
+      "SM3 Youth Falcon Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "SM3 Jettson Helmet ECE06/DOT",
+      "SM3 Youth Jettson Helmet ECE/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (06)",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "SM3 Radium Helmet ECE06/DOT",
+      "SM3 Youth Radium Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "SM3 Solid Helmet ECE06/DOT",
+      "SM3 Youth Solid Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "SM3 Youth Falcon Helmet ECE06/DOT",
+      "SM3 Youth Fray Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "SM3 Youth Solid Helmet ECE06/DOT",
+      "SM3 Youth Wurx Helmet ECE06/DOT"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "Supertech M10 Era Helmet",
+      "Supertech M10 Fame Helmet"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "Supertech M10 Fame Helmet",
+      "Supertech M10 Flood Helmet"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "models": [
+      "Supertech M10 Solid Helmet",
+      "Supertech R10 Solid Helmet"
+    ],
+    "reason": "maker-alpinestars-us has a separate page for each; model codes differ (m, r)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "FF980 Caferacer Cross Helmet",
+      "FF980 EX-R Caferacer Cross Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (ex, r)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "H128 Solid Helmet",
+      "H151 Solid Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (128, 151)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "H153 BT Bluetooth Helmet",
+      "H153 BT SPN Bluetooth Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "H153 BT Bluetooth Helmet",
+      "H271 BT Bluetooth Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (153, 271)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "H331 BT Bluetooth Enduro Helmet",
+      "H331 BT Tour EVO Bluetooth Enduro Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "H541 Solid Jet Helmet",
+      "H589 Solid Jet Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (541, 589)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "H595 SPN Jet Helmet",
+      "H595-1 SPN Jet Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (1)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "Phantom Carbon Helmet",
+      "Phantom Combo Carbon Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "Phantom Codex Fiberglass Helmet",
+      "Phantom Fiberglass Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "Radic 22.06 Helmet",
+      "Radic Camo 22.06 Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "Radic 22.06 Helmet",
+      "Radic Onix 22.06 Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "Radic Camo 22.06 Helmet",
+      "Radic Camo Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (06, 22)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "Radic Skulash 22.06 Helmet",
+      "Radic Skulash Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (06, 22)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "V321 Solid Motocross Helmet",
+      "V337 Solid Motocross Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each; model codes differ (321, 337)",
+    "auto": true
+  },
+  {
+    "brand": "Bogotto",
+    "models": [
+      "V586 BT Bluetooth Jet Helmet",
+      "V586 Detri BT Bluetooth Jet Helmet"
+    ],
+    "reason": "maker-bogotto-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "models": [
+      "RS JET Blank Black",
+      "SKWAL JET Blank Black"
+    ],
+    "reason": "maker-shark-eu has a separate page for each; model codes differ (rs)",
+    "auto": true
+  }
+]

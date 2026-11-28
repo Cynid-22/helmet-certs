@@ -1,0 +1,19 @@
+[
+  {
+    "brand": "Shark",
+    "models": [
+      "RS JET Blank Black",
+      "SKWAL JET Blank Black"
+    ],
+    "helmet_ids": [
+      "shark-rs-jet-blank-black-eu",
+      "shark-skwal-jet-blank-black-eu"
+    ],
+    "score": 87.2,
+    "verdict": "distinct",
+    "reasons": [
+      "maker-shark-eu has a separate page for each",
+      "model codes differ (rs)"
+    ]
+  }
+]
