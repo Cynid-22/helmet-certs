@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "id": "nexx-x-rally-fim-racing-2-eu",
+    "conflicts": [
+      {
+        "field": "helmet_type",
+        "values": [
+          "adventure",
+          "off-road"
+        ]
+      }
+    ]
+  }
+]

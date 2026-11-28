@@ -25,6 +25,7 @@ discover -> fetch -> snapshots/ -> extract -> data/claims/*.jsonl -> build -> da
 | `snell` | smf.org | Snell M2025D/R, M2020D/R, CMR2016, CMS2016 with certified sizes | Six static list pages |
 | `certimoov` | certimoov.com | Certimoov score out of 5, type, test year | List pagination, one page per helmet |
 | `maker-*` | Manufacturer sites in `config/manufacturers.json` | Manufacturer-claimed certifications, features, weight, shell, retention | Generic bot, see below |
+| `research` | Single product pages on official brand sites, listed in `data/research/leads.jsonl` | The same fields, checked page by page | Leads found by search, see below |
 
 FIM homologation is taken only from the three FIM lists. Manufacturer pages that mention FRHPhe-01 or FRHPhe-02 still produce claims in `data/claims/`, but the build ignores them, because the lists name the discipline and only list helmets that are actually homologated. FIM entry names often carry a version note (`PISTA GP RR (Standard Version ECE 22-06)`, `X-Fifteen 02`); these are matched to the maker's helmet in `data/overrides/model_aliases.json`, and a row known only from a list shows the alias's main name.
 
@@ -69,6 +70,29 @@ Some shops publish one page per colour, so the heading is `AX9 STEPPA MATT CARBO
 The extract step also warns (`WARNING possible boilerplate`) when the same long quote is used as the evidence for a certification on many pages, which usually means a site-wide notice or menu (like a US-law banner) is being read as a product statement. Exclude it with `exclude_selectors`.
 
 To add a brand: find its sitemap (usually listed in `/robots.txt`) or a page that links to every helmet, write the entry, then run `helmet-scraper run --source maker-<id>` and read the SKIPPED lines to tune the include pattern and selectors.
+
+## Research leads
+
+Some brands have no sitemap the bot can use, block crawling, or are only known from SHARP, Snell or the FIM lists. For these, single product pages can be added as leads: a URL on an official brand site plus the values someone (a person or a search agent) read there. A lead is never trusted on its own. The `research` source fetches the page like any other and keeps a value only when the page itself shows it:
+
+- The page's title or main heading must name the model.
+- Header, footer, navigation and sidebars are ignored.
+- Each value must be found again by the same parsers the bot uses: certifications anywhere in the page text, weight, shell material and retention next to their label, helmet type in the heading. A quote given with the lead is used to find the value when the label is not in English, but the quote must be on the page and must contain the value.
+- What passes becomes `manufacturer-claimed` claims under the brand site's source id (`maker-<site id>`), with the snippet, snapshot hash and date, so it merges with the bot's claims. What does not pass is listed in `data/review/research_unverified.json`.
+
+Official sites are the entries in `config/manufacturers.json` plus `config/research_sites.json` (`id`, `brand`, `market`, `domains`, and optionally `render`, `min_interval_seconds`, and `heading_selector` for a site whose `h1` is its logo rather than the product name, for example `"title"`). A lead on any other host is refused.
+
+A lead may carry only a URL and a model name; the source then reads the page with the same parsers as the manufacturer bot and keeps what it finds. `helmet-scraper research probe URL ...` prints a page's heading, title and the values the parsers find without saving anything, `--links` adds the page's links on the same site, and a sitemap URL lists its pages. Search agents use it to read pages the same way the pipeline will.
+
+```
+helmet-scraper research tasks            # batches of helmets with missing fields, as JSON task files
+helmet-scraper research targets FILE     # match a list of models ([{brand, model}]) to the database: rows per market,
+                                         # their stored values and missing fields, as task files
+helmet-scraper research add FILE ...     # check findings files and save them as leads
+helmet-scraper run --source research     # fetch, verify, build and export the site data
+```
+
+A findings file has `sites` (proposed official sites: `brand`, `market`, `domains`) and `leads` (`url`, `brand`, `model`, `market` or a `helmet_id` from a task, and any of `certifications`, `weight_grams`, `shell_material`, `retention`, `helmet_type`, `features`, `quotes`). A proposed site is added only when its domain contains the brand name; others are printed for a person to check and add by hand. Racing homologation is never taken from a lead. A findings file may also carry `disputes`: a stored value that an official page contradicts, with the page's own wording. They are not applied; `research add` writes them to a file (`--disputes`) for a person to check.
 
 ## Regions and market versions
 

@@ -5,6 +5,373 @@
 **Needs review:** removals below.
 
 ### Added
+- 6d-atr-2-eu
+- 6d-atr-3-us
+- 6d-ats-1r-us
+- axor-apex-in
+- axor-retro-jet-in
+- axor-retro-moto-x-in
+- axor-street-in
+- axor-x-cross-x1-in
+- bell-broozer-eu
+- bell-bullitt-us
+- bell-custom-500-eu
+- bell-mag-9-us
+- bell-moto-9s-flex-eu
+- bell-mx-10-mips-eu
+- bell-mx-9-mips-eu
+- bell-pro-star-eu
+- bell-race-star-dlx-flex-strike-eu
+- beon-b120
+- beon-b203
+- beon-b507
+- beon-b707
+- beon-b709
+- beon-b711
+- biltwell-395-us
+- biltwell-bonanza-us
+- biltwell-gringo-s-us
+- biltwell-gringo-sv-us
+- biltwell-gringo-us
+- biltwell-lane-splitter-us
+- biltwell-tahoe-us
+- cargloss-cfh-hijab-id
+- cargloss-cfm-2-id
+- cargloss-cfm-id
+- cargloss-cfs-chips-id
+- cargloss-m-one-id
+- cargloss-nfs-id
+- cargloss-ns1-id
+- cargloss-yrh-hijab-id
+- cargloss-yrj-id
+- cargloss-yrm-id
+- cms-helmets-gp4-eu
+- cms-helmets-gp5f-eu
+- daytona-helmets-c6-pro-us
+- daytona-helmets-cruiser-us
+- daytona-helmets-glide-us
+- daytona-helmets-legacy-us
+- daytona-helmets-retro-us
+- daytona-helmets-skull-cap-us
+- daytona-helmets-tactic-us
+- fox-racing-v3-rs-carbon-us
+- fox-racing-v3-rs-eu
+- givi-50-x-eu
+- givi-50-z-eu
+- glx-gx11-us
+- gp-5-233-tw
+- gp-5-235-tw
+- gp-5-615-r-tw
+- gp-5-673-tw
+- gp-5-682-tw
+- gp-5-683-tw
+- gp-5-721-tw
+- gp-5-723-tw
+- gp-5-725-tw
+- gp-5-726-tw
+- gp-5-728-tw
+- gp-5-757-tw
+- gp-5-768-tw
+- grs-a-801
+- grs-a102
+- grs-a106
+- grs-a116
+- grs-a27
+- grs-a360
+- grs-a361
+- grs-a368
+- grs-a390
+- grs-a391
+- grs-a398
+- grs-a399
+- grs-a649
+- grs-a719
+- grs-a780
+- grs-a908
+- grs-e8
+- grs-ga-303
+- grs-ga-332
+- grs-ga608
+- grs-gp-808
+- grs-gp656
+- grs-grs-760a
+- grs-hk-766-6
+- grs-k077
+- grs-m139
+- hjc-c10-us
+- hjc-c20-us
+- hjc-c50-eu
+- hjc-c50-us
+- hjc-c71-eu
+- hjc-c71-us
+- hjc-c80-us
+- hjc-c92-eu
+- hjc-f100-us
+- hjc-f31-eu
+- hjc-f31-us
+- hjc-f70-us
+- hjc-f71-eu
+- hjc-f71-us
+- hjc-f72-eu
+- hjc-i100-us
+- hjc-i101-eu
+- hjc-i20-us
+- hjc-i20n-eu
+- hjc-i20n-us
+- hjc-i30-us
+- hjc-i31-eu
+- hjc-i31-us
+- hjc-i41-eu
+- hjc-i50-us
+- hjc-i71-us
+- hjc-i80-us
+- hjc-i90-us
+- hjc-i91-eu
+- hjc-i91-us
+- hjc-rpha-1-us
+- hjc-rpha-1-v2-carbon-eu
+- hjc-rpha-1-v2-us
+- hjc-rpha-11-pro-us
+- hjc-rpha-11-us
+- hjc-rpha-12-us
+- hjc-rpha-12n-us
+- hjc-rpha-31-eu
+- hjc-rpha-31-us
+- hjc-rpha-60-us
+- hjc-rpha-70-us
+- hjc-rpha-71-us
+- hjc-rpha-72-us
+- hjc-rpha-90s-us
+- hjc-rpha-91-eu
+- hjc-rpha-91-us
+- hjc-rpha60-eu
+- hjc-v10-us
+- hjc-v31-eu
+- hjc-v31-us
+- hjc-v60-us
+- hjc-y10-us
+- hjc-y50-eu
+- ilm-ilm-l13-us
+- ilm-jk313-us
+- ixs-ixs868-sv-eu
+- ixs-ixs912-sv-1-0-eu
+- ixs-venture-1-0-eu
+- jpx-forces-id
+- jpx-fox3-id
+- jpx-mx-726-r-id
+- jpx-mx7-id
+- jpx-rokr-id
+- just1-j-gp-r-eu
+- just1-j18-eu
+- kabuto-f-17-gp-mips-us
+- kenny-miles-eu
+- kenny-performance-eu
+- kenny-pull-in-master-eu
+- kenny-targa-eu
+- kenny-titanium-eu
+- kenny-trial-up-eu
+- klim-f5-us
+- klim-krios-pro-us
+- leatt-moto-9-5-us
+- ls2-advant-x-carbon-us
+- ls2-ff805-thunder-carbon
+- ls2-ff908-strobe-ii
+- momo-design-momo-design-fgtr-baby-red-eu
+- mt-atom-2-sv-eu
+- mt-thunder-4-sv-eu
+- mt-viale-sv-s-eu
+- nexx-x-rally-fim-racing-2-eu
+- norisk-city-br
+- norisk-downtown-ii-br
+- norisk-flow-br
+- norisk-rock-tactical-br
+- norisk-v8-br
+- omp-kj8-us
+- real-atlas-r1-dual-th
+- real-atlas-stratus-th
+- real-atlas-th
+- real-eurega-th
+- real-falcon-cyberwave-th
+- real-falcon-extreme-th
+- real-falcon-robotech-2-th
+- real-falcon-th
+- real-falcon-valor-th
+- real-finnix-th
+- real-havana-impact-th
+- real-havana-th
+- real-hurricane-th
+- real-oslo-magma-th
+- real-oslo-th
+- real-storm-th
+- real-venger-plus-impact-th
+- real-venger-plus-th
+- scorpion-exo-1400-evo-ii-eu
+- sedici-duale-us
+- sena-cavalry-2-us
+- sena-outrush-r-eu
+- sena-outrush-r-us
+- shaft-sh-212-co
+- shaft-sh-226-gt-co
+- shaft-sh-226-sp-co
+- shaft-sh-227-trial-co
+- shaft-sh-236-roma-co
+- shaft-sh-237-rt-co
+- shaft-sh-239-jp-co
+- shaft-sh-246-sp-co
+- shaft-sh-3540-dv-co
+- shaft-sh-3610-dv-co
+- shaft-sh-3820-sp-co
+- shaft-sh-502-sp-co
+- shaft-sh-504-dv-co
+- shaft-sh-522-sp-co
+- shaft-sh-526-sp-evo-co
+- shaft-sh-532-dv-co
+- shaft-sh-549-sp-co
+- shaft-sh-556-taipan-co
+- shaft-sh-558-sp-co
+- shaft-sh-560-evo-co
+- shaft-sh-562-r-co
+- shaft-sh-582-sp-evo-co
+- shaft-sh-584-sp-co
+- shaft-sh-590-sr-co
+- shaft-sh-595-co
+- shaft-sh-mx-360-co
+- shaft-sh-mx-60-co
+- shaft-sh-pro-240-dv-co
+- shaft-sh-pro-4000-dv-evo-co
+- shaft-sh-pro-609-venom-co
+- shaft-sh-pro-610-dv-evo-co
+- shaft-sh-pro-611-rs-co
+- shaft-sh-pro-612-dv-evo-co
+- shaft-sh-pro-614-dv-r-co
+- shaft-sh-pro-618-c-co
+- shaft-sh-pro-mx480-c-co
+- shaft-shpro-343-dv-co
+- shaft-shpro-4160-co
+- shaft-shpro-4180-dv-co
+- shaft-shpro-4200-dv-co
+- shaft-shpro-615-dv-co
+- shaft-shpro-620-carbon-co
+- shaft-shpro-620c-evo-co
+- shaft-shpro-803-sp-c-co
+- shaft-shpro-mx400-dv-co
+- shoei-glamster-06-au
+- shoei-hornet-adv06-au
+- shoei-j-o2-au
+- shoei-neotec-au
+- shoei-x-spr-pro-au
+- stilo-st5-cmr-carbon-us
+- stilo-st5-cmr-us
+- stilo-st5-cmr-vb-us
+- stilo-st6-cmr-lite-us
+- stilo-st6-cmr-zero-us
+- tiivra-demon-in
+- torc-baja-us
+- torc-newport-us
+- torc-pomona-us
+- vcoros-vf618
+- vcoros-vhf04
+- vcoros-vs208
+- vega-blaze-in
+- vega-bolt-in
+- vega-crux-in
+- vega-edge-in
+- vega-jet-in
+- vega-lark-in
+- vega-off-road-in
+- vega-ranger-in
+- vega-sonic-in
+- vega-spike-in
+- vega-turbo-in
+- vega-zap-in
+- zeus-zs-1200e-tw
+- zeus-zs-1200h-tw
+- zeus-zs-202fb-tw
+- zeus-zs-210b-tw
+- zeus-zs-218-tw
+- zeus-zs-219c-tw
+- zeus-zs-3010-tw
+- zeus-zs-3100-tw
+- zeus-zs-3300-tw
+- zeus-zs-3500-tw
+- zeus-zs-609-tw
+- zeus-zs-611e-tw
+- zeus-zs-611f-tw
+- zeus-zs-613a-tw
+- zeus-zs-613b-tw
+- zeus-zs-613h-tw
+- zeus-zs-625-tw
+- zeus-zs-630-tw
+- zeus-zs-806f-tw
+- zeus-zs-821-tw
+- zeus-zs-823a-tw
+- zeus-zs-826-tw
+- zeus-zs-827-tw
+- zeus-zs-828-tw
+- zeus-zs-837b-tw
+
+### Removed
+- 6d-ats-1r
+- bell-pro-star
+- cms-gp4-eu
+- cms-gp5f-eu
+- fox-v3-rs-eu
+- hjc-rpha-1
+- hjc-rpha-1-v2-carbon
+- hjc-rpha91-eu
+- ilm-inc-ilm-l13-us
+- just1-j-gp-r
+- just1-j18
+- kabuto-f-17-gp-mips
+- leatt-moto-9-5
+- ls2-advant-x-carbon
+- momodesign-momo-design-fgtr-baby-red-eu
+- nexx-x-rally-fim-racing-2
+- omp-racing-s-p-a-kj8-us
+- shark-spartan-rs-blank-white-silver-glossy-eu
+- stilo-s-r-l-st5-cmr-carbon-us
+- stilo-s-r-l-st5-cmr-us
+- stilo-s-r-l-st5-cmr-vb-us
+- stilo-s-r-l-st6-cmr-lite-us
+- stilo-s-r-l-st6-cmr-zero-us
+
+### Changed
+- agv-ax9-us: type None -> full-face
+- bell-custom-500-us: type None -> open-face
+- bell-moto-10-spherical-us: type full-face -> off-road
+- bell-moto-9-flex-us: +dot
+- bell-moto-9-mips-us: +dot; type full-face -> off-road
+- bell-moto-9s-flex-us: type full-face -> off-road
+- bell-mx-9-adventure-mips-eu: +ece_22_06; type full-face -> adventure
+- bell-qualifier-dlx-mips-us: type None -> full-face
+- bell-qualifier-us: type None -> full-face
+- bell-srt-us: +dot
+- hjc-i10-us: +dot, +snell_m2020
+- hjc-i100-eu: +ece_22_06
+- hjc-i11-us: +dot
+- hjc-rpha-72-eu: +dot, +ece_22_06
+- ls2-ff811-vector-ii-eu: +ece_22_06
+- ls2-stream-evo-eu: +ece_22_05
+- ls2-valiant-eu: +ece_22_06
+- nexx-x-r3r-eu: +acu_gold, +ccc, +dot, +gb_811, +nbr_7471
+- nexx-x-wed3-eu: +ccc, +dot, +ece_22_06, +gb_811, +nbr_7471; type full-face -> adventure
+- scorpion-adf-9000-air-eu: +dot; type None -> full-face
+- scorpion-exo-at960-us: type None -> modular
+- scorpion-exo-t520-us: type None -> full-face
+- sedici-primo-strada-3-us: +dot
+- sedici-strada-3-us: type None -> full-face
+- sena-phantom-anc-us: +dot
+- sena-phantom-us: +dot, +ece_22_06
+- shark-d-skwal-3-eu: +ece_22_06
+- shoei-neotec-ii-us: type None -> modular
+- zamp-fs-10-us: +dot
+- zamp-fs-9-us: +dot
+
+## 2026-11-28
+
+**Needs review:** removals below.
+
+### Added
 - agv-pista-gp-rr-futuro
 - bell-pro-star
 

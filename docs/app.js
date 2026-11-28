@@ -15,6 +15,7 @@ const KIND_ORDER = ["regulatory", "voluntary", "racing"];
 const KIND_NAMES = { regulatory: "Regulatory", voluntary: "Voluntary", racing: "Racing", "independent-rating": "Independent rating" };
 const TYPE_NAMES = { "full-face": "Full face", modular: "Modular", "open-face": "Open face", "off-road": "Off-road", adventure: "Adventure" };
 const REGION_NAMES = { EU: "Europe", US: "United States", VN: "Vietnam", TW: "Taiwan", IN: "India", TH: "Thailand", CN: "China", ID: "Indonesia" };
+const COUNTRY_NAMES = typeof Intl.DisplayNames === "function" ? new Intl.DisplayNames(["en"], { type: "region" }) : null;
 const FEATURE_NAMES = { pinlock_ready: "Pinlock-ready", eqrs: "E.Q.R.S. cheek-pad release", mips: "MIPS" };
 const RETENTION_NAMES = { micrometric: "Micrometric ratchet", "double-d": "Double D-ring", other: "Other (magnetic or quick release)" };
 const LABEL_NAMES = { "manufacturer-claimed": "Manufacturer claim", "official-listing": "Official list", "independent-rating": "Independent rating" };
@@ -233,7 +234,16 @@ function typeName(value) {
 }
 
 function regionName(value) {
-  return value === NOT_STATED ? "Unstated" : (REGION_NAMES[value] ?? value);
+  if (value === NOT_STATED) return "Unstated";
+  return REGION_NAMES[value] ?? countryName(value);
+}
+
+function countryName(code) {
+  try {
+    return COUNTRY_NAMES?.of(code) ?? code;
+  } catch {
+    return code;
+  }
 }
 
 function keyHtml(facet, value, label, count, title = label) {

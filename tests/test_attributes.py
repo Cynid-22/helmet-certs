@@ -47,3 +47,49 @@ def test_brand_display_uses_alias_after_suffix_removal(tmp_path):
     (tmp_path / "brand_aliases.json").write_text('{"Arai": []}')
     overrides = NameOverrides.load(tmp_path)
     assert overrides.brand_display("Arai Helmet, Ltd.") == "Arai"
+
+
+@pytest.mark.parametrize(
+    ("text", "grams"),
+    [
+        ("น้ำหนัก : 1,600 กรัม ± 50", "1600"), ("重量： 1250 ± 50 g", "1250"), ("Peso: 1.400 gramos", "1400"), ("1350克", "1350"),
+        ("WEIGHT 1700 (±50 g)", "1700"), ("1533g +/- 50g (Size M)", "1533"),
+    ],
+)
+def test_weight_units_in_other_languages(text, grams):
+    assert attributes.weight_grams(text).value == grams
+
+
+@pytest.mark.parametrize(
+    ("text", "material"),
+    [
+        ("calotta in fibra di carbonio", "carbon"),
+        ("Carcasa de fibra de vidrio", "fibreglass"),
+        ("Coque résine thermoplastique", "thermoplastic"),
+        ("Policarbonato Lexan", "polycarbonate"),
+        ("Vỏ mũ làm từ sợi thủy tinh", "fibreglass"),
+    ],
+)
+def test_shell_materials_in_other_languages(text, material):
+    assert material in {match.value for match in attributes.shell_materials(text)}
+
+
+@pytest.mark.parametrize(
+    ("text", "retention"),
+    [("Cierre doble D", "double-d"), ("chiusura doppia D", "double-d"), ("Boucle micrométrique", "micrometric")],
+)
+def test_retention_in_other_languages(text, retention):
+    assert attributes.retention(text).value == retention
+
+
+def test_weight_in_pounds_is_converted():
+    assert attributes.weight_grams("Weight: 3.64 lbs").value == "1651"
+    assert attributes.weight_grams("Load capacity 25 lbs") is None
+
+
+def test_an_intercom_system_is_not_a_modular_helmet():
+    assert attributes.helmet_type("Full-face Helmet with Integrated Communication System").value == "full-face"
+
+
+def test_an_adventure_helmet_named_mx_is_adventure():
+    assert attributes.helmet_type("MX-9 Adventure MIPS").value == "adventure"

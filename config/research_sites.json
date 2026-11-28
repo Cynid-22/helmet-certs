@@ -1,0 +1,501 @@
+[
+  {
+    "id": "6d-eu",
+    "brand": "6D",
+    "market": "EU",
+    "domains": [
+      "eu.6dhelmets.com"
+    ],
+    "note": "6D Helmets Europe store"
+  },
+  {
+    "id": "agv-au",
+    "brand": "AGV",
+    "market": "AU",
+    "domains": [
+      "agvhelmets.com.au"
+    ],
+    "note": "AGV Helmets Australia product pages, brand's own country site"
+  },
+  {
+    "id": "alpinestars-global",
+    "brand": "Alpinestars",
+    "market": "GLOBAL",
+    "domains": [
+      "alpinestars.com"
+    ],
+    "note": "official site, product pages used"
+  },
+  {
+    "id": "arai-jp",
+    "brand": "Arai",
+    "market": "JP",
+    "domains": [
+      "arai.co.jp"
+    ],
+    "note": "Arai Japan official site; ASTRO-GX spec tab lists no weight; many pages return 403 to WebFetch"
+  },
+  {
+    "id": "arai-us-web",
+    "brand": "Arai",
+    "market": "US",
+    "domains": [
+      "parts.araiamericas.com"
+    ],
+    "note": "Arai Americas parts and helmet pages, subdomain of araiamericas.com"
+  },
+  {
+    "id": "bell-ie",
+    "brand": "Bell",
+    "market": "IE",
+    "domains": [
+      "ie.bellhelmets.com"
+    ],
+    "note": "official Bell Ireland site, MX-9 Adventure Mips product page"
+  },
+  {
+    "id": "bell-uk",
+    "brand": "Bell",
+    "market": "UK",
+    "domains": [
+      "uk.bellhelmets.com"
+    ],
+    "note": "Bell UK country site, product page for Pro Star ECE"
+  },
+  {
+    "id": "bell-us-web",
+    "brand": "Bell",
+    "market": "US",
+    "domains": [
+      "bellracing.com"
+    ],
+    "note": "Bell Racing US official site, car and karting helmets; probed, no matching weight page found"
+  },
+  {
+    "id": "beon-global",
+    "brand": "Beon",
+    "market": "GLOBAL",
+    "domains": [
+      "beonhelmets.com"
+    ],
+    "note": "official site, header BEON Helmets; footer address Meizhou City, Meixian District (Guangdong, China); company BEON Helmet Co., Ltd., established 2005"
+  },
+  {
+    "id": "cargloss-id",
+    "brand": "Cargloss",
+    "market": "ID",
+    "domains": [
+      "cargloss.co.id"
+    ],
+    "note": "official Cargloss Group site, lists Helmet category; footer names Cargloss Group"
+  },
+  {
+    "id": "cargloss-id-web",
+    "brand": "Cargloss",
+    "market": "ID",
+    "domains": [
+      "carglosshelmet.com"
+    ],
+    "note": "Cargloss Helmet webstore linked from cargloss.co.id"
+  },
+  {
+    "id": "dririder-au",
+    "brand": "DriRider",
+    "market": "AU",
+    "domains": [
+      "dririder.com.au"
+    ],
+    "note": "official AU site; homepage has no helmet product links and no AS/NZS 1698 or ECE text; footer links CE certificates page"
+  },
+  {
+    "id": "fox-racing-eu",
+    "brand": "Fox Racing",
+    "market": "EU",
+    "domains": [
+      "foxracing.ie"
+    ],
+    "note": "Fox Racing Irish store on the brand domain, product page shows the V3 RS Optical with DOT and ECE22.06 standards"
+  },
+  {
+    "id": "g-force-us",
+    "brand": "G-Force",
+    "market": "US",
+    "domains": [
+      "gforce.com"
+    ],
+    "note": "official G-Force Racing Gear site, product pages list Junior CMR weight"
+  },
+  {
+    "id": "givi-it-web",
+    "brand": "Givi",
+    "market": "IT",
+    "domains": [
+      "givi.it"
+    ],
+    "heading_selector": "title",
+    "note": "official Italian site, states GIVI has no e-commerce; product pages under /prodotti-givi/; jet and modular pages have a generic h1, the model is in the page title"
+  },
+  {
+    "id": "glx-us",
+    "brand": "GLX",
+    "market": "US",
+    "domains": [
+      "glxhelmets.com"
+    ],
+    "note": "Shopify store of GLX Helmets, prices in USD; market inferred from store, not stated on page"
+  },
+  {
+    "id": "gp-5-tw",
+    "brand": "GP-5",
+    "market": "TW",
+    "domains": [
+      "gp-5.com.tw"
+    ],
+    "heading_selector": "title",
+    "note": "GP-5 helmets, operated by 坤成實業廠股份有限公司 (Kun Cheng Industrial, Tainan); h1 is the site name, the model is in the page title"
+  },
+  {
+    "id": "grs-global",
+    "brand": "GRS",
+    "market": "GLOBAL",
+    "domains": [
+      "grshelmets.com"
+    ],
+    "note": "GRS brand site (us path), operated by 鼎立興實業 Dinglixing Industrial, Taiwan; products exported"
+  },
+  {
+    "id": "held-de",
+    "brand": "Held",
+    "market": "DE",
+    "domains": [
+      "held.de"
+    ],
+    "note": "official site (title 'Held | Motorradbekleidung'); homepage lists apparel categories only, no helmet product pages found"
+  },
+  {
+    "id": "hjc-global",
+    "brand": "HJC",
+    "market": "GLOBAL",
+    "domains": [
+      "hjchelmets.com"
+    ],
+    "note": "HJC global site, title 'HJC #1 IN THE WORLD'; probe found no product links or headings"
+  },
+  {
+    "id": "hjc-kr",
+    "brand": "HJC",
+    "market": "KR",
+    "domains": [
+      "hjchelmets.kr"
+    ],
+    "note": "page titled HJC HELMETS KOREA OFFICIAL WEBSITE, linked from HJC global pages, run with distributor ROUTE6"
+  },
+  {
+    "id": "jpx-id",
+    "brand": "JPX",
+    "market": "ID",
+    "domains": [
+      "jpxhelmet.com"
+    ],
+    "note": "official JPX Helmet site, footer names JPX Helmet Partner, Indonesian local brand"
+  },
+  {
+    "id": "kabuto-us",
+    "brand": "Kabuto",
+    "market": "US",
+    "domains": [
+      "kabutoamericas.com"
+    ],
+    "note": "Kabuto Americas product pages, footer and copy name OGK Kabuto"
+  },
+  {
+    "id": "kenny-eu",
+    "brand": "Kenny",
+    "market": "EU",
+    "domains": [
+      "kenny-racing.com"
+    ],
+    "note": "official brand site, French version at /fr/ lists moto helmets (casques); EU-wide multi-language site"
+  },
+  {
+    "id": "kyt-global",
+    "brand": "KYT",
+    "market": "GLOBAL",
+    "domains": [
+      "kytasia.com"
+    ],
+    "note": "KYT Asia official site, owner PT Tara Citra Kusuma (Indonesia); names Suomy as KYT distributor for Europe"
+  },
+  {
+    "id": "ls2-us",
+    "brand": "LS2",
+    "market": "US",
+    "domains": [
+      "ls2usa.com"
+    ],
+    "note": "official US site, product page ADVANT X CARBON"
+  },
+  {
+    "id": "motodry-au",
+    "brand": "Motodry",
+    "market": "AU",
+    "domains": [
+      "motodry.com.au"
+    ],
+    "note": "official AU site; home page categories list no helmets and no certification text"
+  },
+  {
+    "id": "mt-es",
+    "brand": "MT",
+    "market": "ES",
+    "domains": [
+      "mthelmets.com"
+    ],
+    "note": "MT Helmets official site, Spain"
+  },
+  {
+    "id": "nikko-tw",
+    "brand": "NIKKO",
+    "market": "TW",
+    "domains": [
+      "nikkohelmet.com"
+    ],
+    "heading_selector": "title",
+    "note": "NIKKO HELMETS, operated by 東億兆實業有限公司 (Guiren, Tainan); h1 is the site name, the model is in the page title"
+  },
+  {
+    "id": "nitro-au",
+    "brand": "Nitro",
+    "market": "AU",
+    "domains": [
+      "nitrorider.com.au"
+    ],
+    "note": "official Australian site, product pages MX780 DVS"
+  },
+  {
+    "id": "nitro-global",
+    "brand": "Nitro",
+    "market": "GLOBAL",
+    "domains": [
+      "nitrorider.com"
+    ],
+    "note": "official global site, product pages MX780 DVS"
+  },
+  {
+    "id": "norisk-br",
+    "brand": "Norisk",
+    "market": "BR",
+    "domains": [
+      "norisk.com.br"
+    ],
+    "note": "official site, footer NORISK CAPACETES copyright"
+  },
+  {
+    "id": "origine-it-web",
+    "brand": "Origine",
+    "market": "IT",
+    "domains": [
+      "origine-helmets.it"
+    ],
+    "note": "official site, footer names H&H Sports Protection srl; origine-helmets.com redirects here"
+  },
+  {
+    "id": "peels-br",
+    "brand": "Peels",
+    "market": "BR",
+    "domains": [
+      "peels.com.br"
+    ],
+    "note": "official online store, Peels Capacetes"
+  },
+  {
+    "id": "premier-eu",
+    "brand": "Premier",
+    "market": "EU",
+    "domains": [
+      "premier.it"
+    ],
+    "note": "official Premier Helmets site (Premier Helmets P.M.R. S.R.L., Lucca), found in search results; product pages for Evoluzione RR 2 only, no EVOLUZIONE RACE page read"
+  },
+  {
+    "id": "pro-tork-br",
+    "brand": "Pro Tork",
+    "market": "BR",
+    "domains": [
+      "protork.com.br"
+    ],
+    "note": "official site, Pro Tork Racing Development; product pages not located"
+  },
+  {
+    "id": "real-th",
+    "brand": "Real",
+    "market": "TH",
+    "domains": [
+      "real-helmets.com"
+    ],
+    "note": "Real Helmets site, Thai-language manufacturer and distributor page; footer copyright names A Perfect Ride Co., Ltd.; product pages under www.real-helmets.com/product/"
+  },
+  {
+    "id": "rjays-au",
+    "brand": "Rjays",
+    "market": "AU",
+    "domains": [
+      "rjays.com.au"
+    ],
+    "note": "official AU site; homepage and About page name helmets but list no helmet product pages or certification text in fetched content"
+  },
+  {
+    "id": "scorpionexo-global",
+    "brand": "ScorpionEXO",
+    "market": "GLOBAL",
+    "domains": [
+      "scorpionexo.com"
+    ],
+    "note": "official site with /na/ and /eu/ regional product pages"
+  },
+  {
+    "id": "sena-eu",
+    "brand": "SENA",
+    "market": "EU",
+    "domains": [
+      "store-eu.sena.com"
+    ],
+    "note": "official SENA EU store, same Phantom product pages as US store"
+  },
+  {
+    "id": "sena-us",
+    "brand": "SENA",
+    "market": "US",
+    "domains": [
+      "store-us.sena.com"
+    ],
+    "note": "official SENA US store, product pages list PHANTOM models"
+  },
+  {
+    "id": "sena-us-web",
+    "brand": "Sena",
+    "market": "US",
+    "domains": [
+      "sena.com"
+    ],
+    "note": "main Sena site, en-us product page for Outrush R; its h1 is empty so no values taken from it"
+  },
+  {
+    "id": "shaft-co",
+    "brand": "Shaft",
+    "market": "CO",
+    "domains": [
+      "shafthelmets.com"
+    ],
+    "note": "Brand site; homepage title 'Cascos SHAFT: Marca Colombiana de Cascos para Moto', Spanish, Colombian distributor section"
+  },
+  {
+    "id": "shoei-au",
+    "brand": "Shoei",
+    "market": "AU",
+    "domains": [
+      "shoei.com.au"
+    ],
+    "note": "authorised Australian retailer of Shoei; product pages state no AS/NZS 1698; Hornet ADV06 title states ECE 22.06 only"
+  },
+  {
+    "id": "shoei-global",
+    "brand": "Shoei",
+    "market": "GLOBAL",
+    "domains": [
+      "shoei.com"
+    ],
+    "note": "official Shoei worldwide site, product page shoei.com/worldwide/en/helmet/fullface/gt-air_ii/ has no h1 heading"
+  },
+  {
+    "id": "simpson-us-web",
+    "brand": "Simpson",
+    "market": "US",
+    "domains": [
+      "simpsonraceproducts.com"
+    ],
+    "note": "Simpson Race Products official site, lists Stilo ST5 CMR; blocked by robots for the probe and WebFetch"
+  },
+  {
+    "id": "sparco-eu",
+    "brand": "Sparco",
+    "market": "EU",
+    "domains": [
+      "sparco-official.com"
+    ],
+    "note": "Sparco official site (en and it), Stealth KF/CMR helmet pages; no weight stated"
+  },
+  {
+    "id": "stilo-global",
+    "brand": "Stilo",
+    "market": "GLOBAL",
+    "domains": [
+      "stilohelmets.com"
+    ],
+    "note": "official Stilo site, karting helmet product pages with CMR 2016 and weight claims"
+  },
+  {
+    "id": "stilo-it",
+    "brand": "Stilo",
+    "market": "IT",
+    "domains": [
+      "stilo.it"
+    ],
+    "note": "Stilo official Italian site, CMR Carbon product page"
+  },
+  {
+    "id": "suomy-it",
+    "brand": "Suomy",
+    "market": "IT",
+    "domains": [
+      "suomy.com"
+    ],
+    "note": "official site, footer names SUOMY Motosport s.r.l. in Lurago d'Erba, Italy; multi-language with /en/ product pages"
+  },
+  {
+    "id": "taurus-br",
+    "brand": "Taurus",
+    "market": "BR",
+    "domains": [
+      "taurushelmets.com"
+    ],
+    "note": "title 'Site oficial de Capacetes Taurus', footer lists CNPJ"
+  },
+  {
+    "id": "wins-jp",
+    "brand": "WINS",
+    "market": "JP",
+    "domains": [
+      "wins-japan.com"
+    ],
+    "note": "official site of WINS JAPAN (Kanazawa), copyright notice on page, helmet section at /helmet/"
+  },
+  {
+    "id": "woljay-global",
+    "brand": "Woljay",
+    "market": "GLOBAL",
+    "domains": [
+      "woljay.com"
+    ],
+    "note": "official site; no K2 product page reachable from homepage links or sitemap"
+  },
+  {
+    "id": "x-lite-it",
+    "brand": "X-Lite",
+    "market": "IT",
+    "domains": [
+      "xlite.it"
+    ],
+    "note": "official X-Lite site, Italian storefront, footer names Nolan Helmets; no X-803 product page found"
+  },
+  {
+    "id": "zeus-tw",
+    "brand": "Zeus",
+    "market": "TW",
+    "domains": [
+      "zeus-helmets.tw"
+    ],
+    "heading_selector": "title",
+    "note": "official ZEUS Helmets Taiwan site (瑞獅安全帽), product pages in Chinese; h1 is the site name, the model is in the page title"
+  }
+]

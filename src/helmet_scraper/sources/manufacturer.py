@@ -28,9 +28,18 @@ ACCESSORY_WORDS = re.compile(
     r"stickers?|parts?|accessor(?:y|ies)|breath[\s-]guards?|chin[\s-]curtains?|gift[\s-]cards?|apparel)\b",
     re.IGNORECASE,
 )
-WEIGHT_KEYWORD = re.compile(r"weigh", re.IGNORECASE)
-SHELL_KEYWORD = re.compile(r"shell", re.IGNORECASE)
-RETENTION_KEYWORD = re.compile(r"retention|chin\s*strap|buckle|fastener", re.IGNORECASE)
+WEIGHT_KEYWORD = re.compile(
+    r"weigh|\bpeso\b|\bpoids\b|gewicht|\bvikt\b|\bvægt\b|\bpaino\b|\bwaga\b|trọng\s+lượng|khối\s+lượng|น้ำหนัก|重量|\bberat\b|\bbobot\b",
+    re.IGNORECASE,
+)
+SHELL_KEYWORD = re.compile(
+    r"shell|calott|guscio|carcasa|\bcoque\b|\bschale\b|\bcasque\s+en\b|vỏ\s+(?:mũ|nón)|เปลือก|外壳|外殼|\bcangkang\b|\bskorupa\b",
+    re.IGNORECASE,
+)
+RETENTION_KEYWORD = re.compile(
+    r"retention|chin\s*strap|buckle|fastener|chiusura|cierre|fermeture|verschluss|jugulaire|cinturino|\bkhóa\b|สายรัดคาง",
+    re.IGNORECASE,
+)
 
 
 class ManufacturerSite(BaseModel):

@@ -182,5 +182,66 @@
     ],
     "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
     "auto": false
+  },
+  {
+    "brand": "Shoei",
+    "model": "Neotec II",
+    "aliases": [
+      "Neotec 2"
+    ],
+    "reason": "same helmet written with a Roman or Arabic numeral"
+  },
+  {
+    "brand": "Shoei",
+    "model": "X-Spirit III",
+    "aliases": [
+      "X Spirit lll",
+      "X Spirit III"
+    ],
+    "reason": "same helmet written with a Roman or Arabic numeral"
+  },
+  {
+    "brand": "Shoei",
+    "model": "J-Cruise 3",
+    "aliases": [
+      "J-Cruise III"
+    ],
+    "reason": "same helmet written with a Roman or Arabic numeral"
+  },
+  {
+    "brand": "HJC",
+    "model": "RPHA 1 V2",
+    "aliases": [
+      "RPHA 1 V2 CARBON"
+    ],
+    "reason": "same product page (hjchelmets.eu/pages/rpha-1-v2-carbon)",
+    "auto": true
+  },
+  {
+    "brand": "Norisk",
+    "model": "ROCK",
+    "aliases": [
+      "Rock Tactical"
+    ],
+    "reason": "same product page (norisk.com.br/capacete-norisk-rock-tactical-verde-fosco/p)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "model": "SHPRO-620",
+    "aliases": [
+      "SHPRO-620 CARBON"
+    ],
+    "reason": "same product page (shafthelmets.com/producto/casco-integral-sh-pro-620-carbon)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "model": "SPARTAN RS",
+    "aliases": [
+      "SPARTAN RS Blank White Silver Glossy"
+    ],
+    "reason": "same product page (shark-helmets.com/en/products/spartan-rs-blank-he8100ew01)",
+    "auto": true
   }
 ]

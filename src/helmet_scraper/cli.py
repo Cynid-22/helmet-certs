@@ -1,17 +1,23 @@
 import argparse
+import json
 import os
 import sys
+import tempfile
 import threading
 import time
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime
+from pathlib import Path
 
 import truststore
 
 from helmet_scraper.build import build
 from helmet_scraper.fetching import Fetcher, PolitenessPolicy
+from helmet_scraper.fileio import write_text_atomic
 from helmet_scraper.paths import ProjectPaths
 from helmet_scraper.pipeline import extract_source, fetch_source
+from helmet_scraper.research import add_findings, probe_page, write_gap_tasks, write_target_tasks
+from helmet_scraper.sources.research import load_research_sites
 from helmet_scraper.site_data import export_site_data
 from helmet_scraper.snapshots import SnapshotStore
 from helmet_scraper.sources import ALL_SOURCES
@@ -129,6 +135,11 @@ def run_extract(sources, store: SnapshotStore, paths: ProjectPaths) -> bool:
         _print_limited("WARNING possible boilerplate", report.repeated_evidence)
         _print_limited("WARNING not in model_lines (new model, or a colour variant?)", report.unmatched_models)
         _print_limited("ERROR", report.errors)
+        unverified = getattr(source, "unverified", None)
+        if unverified:
+            _print_limited("UNVERIFIED", unverified)
+            _write_unverified(paths, unverified)
+            unverified.clear()
         ok &= report.written
     return ok
 
@@ -152,6 +163,42 @@ def run_build(paths: ProjectPaths, apply_review: bool = False) -> bool:
     return not change_set.needs_review
 
 
+def _write_unverified(paths: ProjectPaths, lines: list[str]) -> None:
+    write_text_atomic(paths.review / "research_unverified.json", json.dumps(sorted(lines), indent=1, ensure_ascii=False) + "\n")
+
+
+def run_research(args: argparse.Namespace, paths: ProjectPaths) -> bool:
+    if args.action == "probe":
+        render_hosts = frozenset(domain for site in load_research_sites(paths) if site.render for domain in site.domains)
+        with tempfile.TemporaryDirectory() as scratch, Fetcher(SnapshotStore(Path(scratch))) as fetcher:
+            for url in args.urls:
+                for line in probe_page(fetcher, url, args.links, render_hosts):
+                    print(line, flush=True)
+        return True
+    if args.action == "targets":
+        written, stats = write_target_tasks(paths, Path(args.file), Path(args.out), args.per_task)
+        _log(
+            f"[research] {stats['targets']} target(s): {stats['not_in_database']} not in the database, "
+            f"{stats['rows_complete']} of {stats['rows']} market row(s) complete; {len(written)} task file(s) in {args.out}"
+        )
+        return True
+    if args.action == "tasks":
+        written = write_gap_tasks(paths, Path(args.out), args.per_task)
+        _log(f"[research] {len(written)} gap task file(s) in {args.out}")
+        return True
+    report = add_findings(paths, [Path(name) for name in args.files])
+    _log(f"[research] {report.files} file(s): {report.leads_added} lead(s) added, {report.leads_updated} updated")
+    _print_limited("SITE ADDED", report.sites_added)
+    _print_limited("SITE NEEDS REVIEW (add to config/research_sites.json by hand)", report.sites_to_review)
+    _print_limited("REJECTED", report.rejected)
+    if report.disputes:
+        disputes_path = Path(args.disputes)
+        write_text_atomic(disputes_path, json.dumps(report.disputes, indent=1, ensure_ascii=False) + "\n")
+        _log(f"  {len(report.disputes)} reported disagreement(s) with stored values written to {disputes_path}")
+    _log("  next: helmet-scraper run --source research")
+    return True
+
+
 def run_models(sources, store: SnapshotStore, paths: ProjectPaths) -> bool:
     from helmet_scraper.models import describe_models
 
@@ -173,6 +220,8 @@ def _run(args: argparse.Namespace) -> int:
     build_ok = True
     if args.command == "models":
         run_models(sources, store, paths)
+    if args.command == "research":
+        run_research(args, paths)
     if args.command in ("fetch", "run"):
         sources_ok &= run_fetch(
             sources, store, paths, getattr(args, "workers", None), getattr(args, "missing_only", False)
@@ -210,12 +259,29 @@ def main(argv: list[str] | None = None) -> int:
     subcommands.add_parser("site", help="write docs/data/helmets.json for the website from data/helmets.json")
     models_command = subcommands.add_parser("models", help="show model names per manufacturer site and suggest model_lines")
     models_command.add_argument("--source", action="append", dest="sources", help="source id; repeatable")
+    research_command = subcommands.add_parser("research", help="gap tasks for research agents, and adding their findings as leads")
+    research_actions = research_command.add_subparsers(dest="action", required=True)
+    tasks_command = research_actions.add_parser("tasks", help="write batches of helmets with missing fields")
+    tasks_command.add_argument("--out", default="private/ai-notes/research/tasks", help="folder for the task files")
+    tasks_command.add_argument("--per-task", type=int, default=20, help="helmets per task file")
+    probe_command = research_actions.add_parser("probe", help="fetch pages and print their heading and the values the parsers find")
+    probe_command.add_argument("urls", nargs="+", help="page or sitemap URLs")
+    probe_command.add_argument("--links", action="store_true", help="also list the page's links on the same site")
+    targets_command = research_actions.add_parser("targets", help="match a list of models to the database and write task files")
+    targets_command.add_argument("file", help="JSON list of {brand, model, type}")
+    targets_command.add_argument("--out", default="private/ai-notes/research/top", help="folder for the task files")
+    targets_command.add_argument("--per-task", type=int, default=6, help="models per task file")
+    add_command = research_actions.add_parser("add", help="check findings files and save them as leads to verify")
+    add_command.add_argument("files", nargs="+", help="findings JSON files")
+    add_command.add_argument(
+        "--disputes", default="private/ai-notes/research/disputes.json", help="where to write reported disagreements"
+    )
     review_command = subcommands.add_parser("review", help="classify similar model names and rebuild")
     review_command.add_argument("--apply", action="store_true", help="save the automatic decisions to data/overrides")
     args = parser.parse_args(argv)
     for stream in (sys.stdout, sys.stderr):
         if hasattr(stream, "reconfigure"):
-            stream.reconfigure(errors="replace")
+            stream.reconfigure(encoding="utf-8", errors="replace")
 
     try:
         return _run(args)

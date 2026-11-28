@@ -1,9 +1,12 @@
 import json
+import threading
 from collections import Counter, defaultdict
 from collections.abc import Callable
+from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict, dataclass, field
 from datetime import datetime
 from pathlib import Path
+from urllib.parse import urlsplit
 
 from helmet_scraper.certifications import CERTIFICATIONS_BY_ID
 from helmet_scraper.claims import Claim, ClaimField, read_claims, split_rating_value, write_claims
@@ -19,6 +22,7 @@ BOILERPLATE_MIN_PAGES = 5
 BOILERPLATE_MIN_SHARE = 0.5
 BOILERPLATE_MIN_SNIPPET_LENGTH = 40
 DISCOVERY_DIRECTORY_NAME = "discovery"
+MAX_PARALLEL_HOSTS = 8
 
 
 @dataclass
@@ -92,6 +96,9 @@ def fetch_source(
         return report
     save_discovered_targets(paths, source.source_id, targets)
     report.discovered = len(targets)
+    if getattr(source, "fetch_hosts_in_parallel", False):
+        _fetch_hosts_in_parallel(source, fetcher, targets, report, progress, should_stop, is_already_saved)
+        return report
     for index, target in enumerate(targets, start=1):
         if should_stop is not None and should_stop():
             report.stopped = True
@@ -103,6 +110,42 @@ def fetch_source(
         if progress:
             progress(source.source_id, index, len(targets))
     return report
+
+
+def _fetch_hosts_in_parallel(source, fetcher, targets, report, progress, should_stop, is_already_saved) -> None:
+    targets_by_host: dict[str, list[FetchTarget]] = defaultdict(list)
+    for target in targets:
+        targets_by_host[urlsplit(target.url).netloc].append(target)
+    lock = threading.Lock()
+    done = 0
+
+    def fetch_host(host_targets: list[FetchTarget]) -> None:
+        nonlocal done
+        with Fetcher(fetcher.store, fetcher.politeness) as host_fetcher:
+            for target in host_targets:
+                if should_stop is not None and should_stop():
+                    report.stopped = True
+                    return
+                if is_already_saved is not None and is_already_saved(target.url):
+                    with lock:
+                        report.already_saved += 1
+                else:
+                    host_report = FetchReport(source.source_id)
+                    _fetch_target(host_fetcher, target, host_report)
+                    with lock:
+                        report.fetched += host_report.fetched
+                        report.errors.extend(host_report.errors)
+                with lock:
+                    done += 1
+                    if progress:
+                        progress(source.source_id, done, len(targets))
+
+    plain = [group for group in targets_by_host.values() if not any(target.render for target in group)]
+    rendered = [group for group in targets_by_host.values() if any(target.render for target in group)]
+    with ThreadPoolExecutor(max_workers=max(1, min(MAX_PARALLEL_HOSTS, len(plain)))) as pool:
+        list(pool.map(fetch_host, plain))
+    for group in rendered:
+        fetch_host(group)
 
 
 def _fetch_target(fetcher: Fetcher, target: FetchTarget, report: FetchReport) -> None:
@@ -127,6 +170,24 @@ def find_repeated_evidence(claims: list[Claim]) -> list[str]:
         if count >= BOILERPLATE_MIN_PAGES and count / totals[key] >= BOILERPLATE_MIN_SHARE:
             findings.append(f"{key[1]} on {count} of {totals[key]} pages quotes the same text: {snippet[:100]!r}")
     return findings
+
+
+def repeated_certification_snippets(claims: list[Claim]) -> set[tuple[str, str, str]]:
+    snippets_by_value: dict[tuple[str, str], Counter[str]] = defaultdict(Counter)
+    for claim in claims:
+        if claim.field == ClaimField.CERTIFICATION:
+            snippets_by_value[(claim.source_id, claim.value)][claim.snippet] += 1
+    repeated = set()
+    for (source_id, value), counter in snippets_by_value.items():
+        total = sum(counter.values())
+        for snippet, count in counter.items():
+            if len(snippet) >= BOILERPLATE_MIN_SNIPPET_LENGTH and count >= BOILERPLATE_MIN_PAGES and count / total >= BOILERPLATE_MIN_SHARE:
+                repeated.add((source_id, value, snippet))
+    return repeated
+
+
+def _is_repeated(claim: Claim, repeated: set[tuple[str, str, str]]) -> bool:
+    return claim.field == ClaimField.CERTIFICATION and (claim.source_id, claim.value, claim.snippet) in repeated
 
 
 def _is_known_value(claim: Claim) -> bool:
@@ -178,6 +239,10 @@ def extract_source(source: Source, store: SnapshotStore, paths: ProjectPaths) ->
     carried_forward = [claim for claim in previous_claims if claim.source_url in failed_urls]
     report.carried_forward_claims = len(carried_forward)
     report.repeated_evidence = find_repeated_evidence(claims)
+    if getattr(source, "drops_repeated_evidence", False):
+        repeated = repeated_certification_snippets(claims)
+        report.rejected_claims.extend((claim, "same text on many pages of this site") for claim in claims if _is_repeated(claim, repeated))
+        claims = [claim for claim in claims if not _is_repeated(claim, repeated)]
     unmatched_models = getattr(source, "unmatched_models", None)
     if unmatched_models is not None:
         report.unmatched_models = unmatched_models({claim.model for claim in claims})

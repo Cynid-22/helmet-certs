@@ -2455,5 +2455,329 @@
     ],
     "reason": "listed as separate entries on the same fim list page; model codes differ (gp)",
     "auto": true
+  },
+  {
+    "brand": "Biltwell",
+    "models": [
+      "Gringo",
+      "Gringo S"
+    ],
+    "reason": "maker-biltwell-us has a separate page for each; model codes differ (s)",
+    "auto": true
+  },
+  {
+    "brand": "Biltwell",
+    "models": [
+      "Gringo S",
+      "Gringo SV"
+    ],
+    "reason": "maker-biltwell-us has a separate page for each; model codes differ (s, sv)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 12N"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (1, 12, n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 31"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (1, 31)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 1",
+      "RPHA 91"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (1, 91)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 11",
+      "RPHA 31"
+    ],
+    "reason": "model codes differ (11, 31)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 11",
+      "RPHA 91"
+    ],
+    "reason": "sharp has a separate page for each; model codes differ (11, 91)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 12",
+      "RPHA 12N"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (n)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 12",
+      "RPHA 31"
+    ],
+    "reason": "maker-hjc-eu has a separate page for each; model codes differ (12, 31)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 12",
+      "RPHA 91"
+    ],
+    "reason": "maker-hjc-eu has a separate page for each; sharp has a separate page for each; model codes differ (12, 91)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 31",
+      "RPHA 71"
+    ],
+    "reason": "model codes differ (31, 71)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 31",
+      "RPHA 91"
+    ],
+    "reason": "maker-hjc-eu has a separate page for each; model codes differ (31, 91)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 60",
+      "RPHA 70"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (60, 70)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "RPHA 71",
+      "RPHA 91"
+    ],
+    "reason": "certimoov has a separate page for each; model codes differ (71, 91)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "i10",
+      "i100"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (10, 100)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "models": [
+      "i20",
+      "i20N"
+    ],
+    "reason": "maker-hjc-us has a separate page for each; model codes differ (n)",
+    "auto": true
+  },
+  {
+    "brand": "MT",
+    "models": [
+      "Atom 2 SV",
+      "Atom SV"
+    ],
+    "reason": "model codes differ (2)",
+    "auto": true
+  },
+  {
+    "brand": "MT",
+    "models": [
+      "Thunder 4 SV",
+      "Thunder 4S"
+    ],
+    "reason": "model codes differ (s, sv)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH PRO 4000 DV EVO",
+      "SH PRO 610 DV EVO"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (4000, 610)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH PRO 610 DV EVO",
+      "SH PRO 612 DV EVO"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (610, 612)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH-226 SP",
+      "SH-246 SP"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (226, 246)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH-226 SP",
+      "SH-522 SP"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (226, 522)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH-502 SP",
+      "SH-522 SP"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (502, 522)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH-526 SP EVO",
+      "SH-582 SP EVO"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (526, 582)",
+    "auto": true
+  },
+  {
+    "brand": "Shaft",
+    "models": [
+      "SH-549 SP",
+      "SH-584 SP"
+    ],
+    "reason": "maker-shaft-co has a separate page for each; model codes differ (549, 584)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-1200E",
+      "ZS-1200H"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (e, h)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3010",
+      "ZS-3100"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3010, 3100)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3010",
+      "ZS-3300"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3010, 3300)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3010",
+      "ZS-3500"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3010, 3500)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3100",
+      "ZS-3300"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3100, 3300)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3100",
+      "ZS-3500"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3100, 3500)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3300",
+      "ZS-3500"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3300, 3500)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-611E",
+      "ZS-611F"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (e, f)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-613A",
+      "ZS-613B"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (a, b)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-613A",
+      "ZS-613H"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (a, h)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-613B",
+      "ZS-613H"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (b, h)",
+    "auto": true
   }
 ]

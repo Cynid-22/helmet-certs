@@ -6,6 +6,7 @@ from urllib.parse import urlparse
 from helmet_scraper.certifications import CERTIFICATIONS
 from helmet_scraper.fileio import write_text_atomic
 from helmet_scraper.paths import ProjectPaths
+from helmet_scraper.sources.research import load_research_sites
 
 SNAPSHOT_HASH_LENGTH = 12
 MAKER_SOURCE_PREFIX = "maker-"
@@ -93,6 +94,8 @@ def _compact_helmet(helmet: dict, table: EvidenceTable) -> dict:
 
 def _source_names(paths: ProjectPaths) -> dict[str, str]:
     names = dict(RATING_SOURCE_NAMES)
+    for site in load_research_sites(paths):
+        names.setdefault(site.source_id, f"{site.brand} {site.market} website")
     for site in json.loads(paths.manufacturers_config.read_text(encoding="utf-8")):
         names[f"maker-{site['id']}"] = f"{site['brand']} {site['market']} website"
     return names

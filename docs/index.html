@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Familjen+Grotesk:wght@500;600&family=IBM+Plex+Sans:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="app.css?v=2">
 <script>document.documentElement.classList.add("js");try{const root=document.documentElement;const allowed={mode:["dark","light"],text:["large","larger"],contrast:["high"],motion:["reduce"],links:["underline"]};for(const [name,values] of Object.entries(allowed)){const value=localStorage.getItem(name);if(values.includes(value))root.dataset[name]=value;}}catch(error){}</script>
 <script type="module" src="app.js"></script>
 </head>
@@ -150,7 +150,82 @@
 
   <section class="view container" id="view-standards" data-view-panel="standards" aria-labelledby="standards-title" hidden>
     <div class="view__head">
-      <h2 id="standards-title" tabindex="-1">Standards the scraper reads for</h2>
+      <h2 id="standards-title" tabindex="-1">Which marks to trust</h2>
+      <p>The higher a mark sits in this list, the tougher the tests a helmet had to pass to carry it. Even the toughest mark won't protect you if the helmet doesn't fit.</p>
+    </div>
+    <table class="table-plain compare">
+      <caption class="visually-hidden">Helmet standards grouped from most to least demanding, with who tests them and whether they test angled impacts</caption>
+      <thead>
+        <tr><th scope="col" class="compare__col-mark">Mark</th><th scope="col" class="compare__col-who">Who tests it</th><th scope="col" class="compare__col-rot">Rotational test</th><th scope="col">What it tells you</th></tr>
+      </thead>
+      <tbody>
+        <tr class="compare__tier"><th colspan="4" scope="colgroup">Race grade <span class="verdict verdict--top">Hardest to pass</span></th></tr>
+        <tr>
+          <td><span class="compare__mark">FIM FRHPhe-02</span> <span class="compare__variants"><a href="?cert=fim_frhphe_02_circuit" data-filter-cert="fim_frhphe_02_circuit">Circuit</a> <a href="?cert=fim_frhphe_02_offroad" data-filter-cert="fim_frhphe_02_offroad">Off-road</a></span></td>
+          <td data-label="Who tests it">An FIM lab</td>
+          <td data-label="Rotational test" class="compare__yes">Yes</td>
+          <td data-label="What it tells you" class="compare__means">Required in FIM world championships from 2026. Harder impacts than phase 1, on more anvil shapes.</td>
+        </tr>
+        <tr>
+          <td><a class="compare__mark" href="?cert=fim_frhphe_01" data-filter-cert="fim_frhphe_01">FIM FRHPhe-01</a></td>
+          <td data-label="Who tests it">An FIM lab</td>
+          <td data-label="Rotational test" class="compare__yes">Yes</td>
+          <td data-label="What it tells you" class="compare__means">Phase 1, now being replaced. Tested on top of a road approval the helmet must already hold.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr class="compare__tier"><th colspan="4" scope="colgroup">Current road approvals <span class="verdict verdict--good">Worth looking for</span></th></tr>
+        <tr>
+          <td><span class="compare__mark">Snell M2025</span> <span class="compare__variants"><a href="?cert=snell_m2025d" data-filter-cert="snell_m2025d">M2025D</a> <a href="?cert=snell_m2025r" data-filter-cert="snell_m2025r">M2025R</a></span></td>
+          <td data-label="Who tests it">Snell, which also retests helmets bought from shops</td>
+          <td data-label="Rotational test" class="compare__yes">Yes</td>
+          <td data-label="What it tells you" class="compare__means">Voluntary. Harder straight-on impacts than ECE or DOT, now with an angled test. D pairs with DOT, R with ECE.</td>
+        </tr>
+        <tr>
+          <td><a class="compare__mark" href="?cert=ece_22_06" data-filter-cert="ece_22_06">ECE 22.06</a></td>
+          <td data-label="Who tests it">An approved lab, plus batch tests of production</td>
+          <td data-label="Rotational test" class="compare__yes">Yes</td>
+          <td data-label="What it tells you" class="compare__means">Required in Europe and many other countries. 18 impact points at three speeds, and the visor is shot at.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr class="compare__tier"><th colspan="4" scope="colgroup">Older approvals <span class="verdict verdict--dated">A real test, now dated</span></th></tr>
+        <tr>
+          <td><span class="compare__mark">Snell M2020</span> <span class="compare__variants"><a href="?cert=snell_m2020d" data-filter-cert="snell_m2020d">M2020D</a> <a href="?cert=snell_m2020r" data-filter-cert="snell_m2020r">M2020R</a></span></td>
+          <td data-label="Who tests it">Snell, which also retests helmets bought from shops</td>
+          <td data-label="Rotational test" class="compare__no">No</td>
+          <td data-label="What it tells you" class="compare__means">Hard straight-on impacts but no angled test. Replaced by M2025; new labels stopped in 2025.</td>
+        </tr>
+        <tr>
+          <td><a class="compare__mark" href="?cert=ece_22_05" data-filter-cert="ece_22_05">ECE 22.05</a></td>
+          <td data-label="Who tests it">An approved lab, plus batch tests of production</td>
+          <td data-label="Rotational test" class="compare__no">No</td>
+          <td data-label="What it tells you" class="compare__means">Replaced by 22.06. Six impact points at one speed, and phased out of most European shops.</td>
+        </tr>
+      </tbody>
+      <tbody>
+        <tr class="compare__tier"><th colspan="4" scope="colgroup">Legal minimum <span class="verdict verdict--floor">Lets it be sold, little more</span></th></tr>
+        <tr>
+          <td><a class="compare__mark" href="?cert=dot" data-filter-cert="dot">DOT (FMVSS 218)</a></td>
+          <td data-label="Who tests it">The maker itself</td>
+          <td data-label="Rotational test" class="compare__no">No</td>
+          <td data-label="What it tells you" class="compare__means">The US legal floor. Nobody checks before sale; the government spot-tests some helmets afterwards.</td>
+        </tr>
+        <tr>
+          <td><span class="compare__mark">National sale approvals</span> <span class="compare__variants"><a href="?cert=is_4151" data-filter-cert="is_4151">IS 4151</a> <a href="?cert=gb_811" data-filter-cert="gb_811">GB 811</a> <a href="?cert=ccc" data-filter-cert="ccc">CCC</a> <a href="?cert=cns_2396" data-filter-cert="cns_2396">CNS 2396</a> <a href="?cert=qcvn_2_2021" data-filter-cert="qcvn_2_2021">QCVN 2</a> <a href="?cert=sni_1811" data-filter-cert="sni_1811">SNI 1811</a> <a href="?cert=tis_369" data-filter-cert="tis_369">TIS 369</a> <a href="?cert=nbr_7471" data-filter-cert="nbr_7471">NBR 7471</a></span></td>
+          <td data-label="Who tests it">Varies by country</td>
+          <td data-label="Rotational test" class="compare__no">Varies</td>
+          <td data-label="What it tells you" class="compare__means">Needed to sell a helmet in one country. Treat it as the floor and look for a mark above as well.</td>
+        </tr>
+      </tbody>
+    </table>
+    <dl class="terms compare__notes">
+      <div><dt>SHARP, Certimoov and CRASH</dt><dd>Ratings, not approvals. They score helmets that already passed one, so use them to compare helmets with the same mark.</dd></div>
+      <div><dt>ACU Gold</dt><dd>A UK racing stamp. It shows the helmet holds an approval the ACU accepts; it is not a separate impact test.</dd></div>
+    </dl>
+
+    <div class="view__head">
+      <h2 id="standards-list-title">Every standard in the data</h2>
       <p>Each mark is matched by its exact wording on the source page. Standards no helmet lists yet are hidden; each section can show them.</p>
     </div>
     <div id="standards-body"></div>
@@ -169,10 +244,6 @@
       <h2 id="method-title" tabindex="-1">How a claim gets in</h2>
     </div>
     <div class="method">
-      <div class="method__part">
-        <h3>Read, save, match</h3>
-        <p>A scraper reads each maker&rsquo;s product pages and the published lists from SHARP, Snell, FIM and Certimoov. Every page is saved as a snapshot, then searched for the exact wording of each standard. A match keeps the sentence it was found in, the page address, the date and the snapshot&rsquo;s hash.</p>
-      </div>
       <div class="method__part">
         <h3>What the labels mean</h3>
         <dl class="terms">
