@@ -317,6 +317,7 @@
 .compare__means { color: var(--color-ink-2); line-height: 1.5; }
 .compare__notes { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--gap-columns); padding-block: var(--space-xl) var(--space-2xl); }
 .compare__notes dd { max-width: 55ch; }
+.faq { padding-top: 0; }
 .verdict { display: inline-flex; align-items: center; min-height: var(--chip-h); padding: 0 var(--space-xs); border: var(--rule-hair) solid transparent; border-radius: 4px; font: 500 var(--text-sm)/1 var(--font-display); white-space: nowrap; }
 .verdict--top { background: var(--color-accent); color: var(--color-accent-ink); }
 .verdict--good { background: var(--color-accent-wash); border-color: var(--color-accent); color: var(--color-ink); }

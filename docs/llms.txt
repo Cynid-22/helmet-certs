@@ -1,0 +1,31 @@
+# Helmet certs
+
+> A searchable database of motorcycle helmets and the safety certifications their makers and test bodies list for them (ECE 22.05 and 22.06, DOT, Snell, FIM and national approvals), plus SHARP ratings, weights, shell materials and helmet types. Every value links to the page it was read from.
+
+The data is collected by a scraper that reads manufacturers' product pages and the published lists of Snell, FIM, SHARP and Certimoov. A missing certification means no source read for the current run named it, not that the helmet lacks it. Regional versions of a helmet are listed separately because they can carry different approvals.
+
+## Which helmet certifications are toughest
+
+From hardest to pass to the legal minimum:
+
+1. Race grade: FIM FRHPhe-02 (Circuit and Off-road), then FIM FRHPhe-01. Tested by FIM labs, including angled impacts.
+2. Current road approvals: Snell M2025 (M2025D and M2025R) and ECE 22.06. Both test angled impacts that rotate the head.
+3. Older approvals: Snell M2020 and ECE 22.05. Real third-party tests, but no angled impact test.
+4. Legal minimum: DOT (FMVSS 218), which the maker certifies itself with no test before sale, and national sale approvals such as IS 4151, GB 811, CCC, CNS 2396, QCVN 2, SNI 1811, TIS 369 and NBR 7471.
+
+SHARP, Certimoov and CRASH are ratings of helmets that already hold an approval, not approvals themselves. ACU Gold is a UK racing stamp, not a separate impact test.
+
+## Data
+
+- [Full dataset (JSON)](https://cynid-22.github.io/helmet-certs/data/helmets.json): every helmet with its certifications, ratings, weights and the quoted evidence for each value, plus the list of standards and sources
+
+## Pages
+
+- [Helmets](https://cynid-22.github.io/helmet-certs/): search and filter helmets by certification, SHARP rating, type, market, weight and brand
+- [Standards](https://cynid-22.github.io/helmet-certs/?view=standards): which marks are the hardest to pass, from FIM race grade down to legal minimums, and every standard in the data
+- [Sources](https://cynid-22.github.io/helmet-certs/?view=sources): where each claim was read and when
+- [Method](https://cynid-22.github.io/helmet-certs/?view=method): what the labels mean and what the data cannot tell you
+
+## Source code
+
+- [Repository](https://github.com/Cynid-22/helmet-certs): the scraper, its configuration and the raw claim files

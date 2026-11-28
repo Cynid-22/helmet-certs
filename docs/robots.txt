@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cynid-22.github.io/helmet-certs/sitemap.xml

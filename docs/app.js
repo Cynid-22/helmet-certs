@@ -6,8 +6,14 @@ const SEARCH_DELAY_MS = 150;
 const QUOTES_SHOWN = 3;
 const SHARP_MAX = 5;
 const VIEWS = ["helmets", "standards", "sources", "method", "accessibility"];
-const VIEW_TITLES = { helmets: "Helmets", standards: "Standards", sources: "Sources", method: "Method", accessibility: "Accessibility" };
-const SITE_TITLE = "Helmet certification database";
+const SITE_TITLE = "Helmet Certification List: ECE, DOT, Snell, FIM | Helmet Certs";
+const SITE_URL = "https://cynid-22.github.io/helmet-certs/";
+const VIEW_PAGE_TITLES = {
+  standards: "Helmet Certification Comparison: Which Standard Is Safest | Helmet Certs",
+  sources: "Sources | Helmet Certs",
+  method: "Method | Helmet Certs",
+  accessibility: "Accessibility | Helmet Certs",
+};
 const NEW_TAB_NOTE = '<span class="visually-hidden"> (opens in a new tab)</span>';
 const FORM_TAB_NOTE = NEW_TAB_NOTE;
 const DISPLAY_SETTINGS = { text: "standard", mode: "system", contrast: "standard", motion: "system", links: "standard" };
@@ -637,7 +643,8 @@ function renderFeedbackLinks() {
 
 function renderView() {
   for (const panel of document.querySelectorAll("[data-view-panel]")) panel.hidden = panel.dataset.viewPanel !== state.view;
-  document.title = state.view === "helmets" ? SITE_TITLE : `${VIEW_TITLES[state.view]}, ${SITE_TITLE}`;
+  document.title = VIEW_PAGE_TITLES[state.view] ?? SITE_TITLE;
+  document.querySelector('link[rel="canonical"]')?.setAttribute("href", state.view === "helmets" ? SITE_URL : `${SITE_URL}?view=${state.view}`);
   for (const link of document.querySelectorAll("[data-view]")) {
     if (link.dataset.view === state.view) link.setAttribute("aria-current", "page");
     else link.removeAttribute("aria-current");
