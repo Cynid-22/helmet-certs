@@ -51,10 +51,10 @@ _SHELL_MATERIAL_PATTERNS = _compile({
         r"\bcompuesto\b", r"\bcomposito\b", r"\bcompósito\b", r"\bfaserverbund\b", r"\bmulti[\s-]?ply\s+matrix\b",
         r"\bfib(?:re|er)\s+laminate\b", r"\bHPFC\b", r"\bverbundwerkstoff\w*", r"コンポジット",
     ),
-    "aramid": (r"\baramid[ea]?\b", r"\bkevlar\b"),
+    "aramid": (r"\baramid(?:e|a|ic)?\b", r"\bkevlar\b"),
     "polycarbonate": (r"\bpoly[\s-]?carbonate?\b", r"\bpolicarbonato\b", r"\bpolikarbonat\b", r"\blexan\b", r"PC材質|PC材质|ポリカーボネート"),
     "thermoplastic": (
-        r"\bthermo[\s-]?plastic\b", r"\bthermo[\s-]?poly\b", r"(?<![a-z])ABS(?![a-z])", r"\binjection[\s-]?moulded\b", r"\btermopl[aá]stic[oa]s?\b",
+        r"\bthermo[\s-]?plastic\b", r"\bthermo[\s-]?poly(?:mer)?\b",r"(?-i:(?<![A-Za-z])ABS(?![A-Za-z]))", r"\binjection[\s-]?moulded\b", r"\btermopl[aá]stic[oa]s?\b",
         r"\bthermoplastique\b", r"\bthermoplast\b", r"\bthermoplastisch\w*", r"\btecnopolimero\b",
         r"\bacrylonitrile[\s-]+butadiene[\s-]+styrene\b", r"\bKPA\b", r"\bHPTT\b",
     ),

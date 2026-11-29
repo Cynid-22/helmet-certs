@@ -1,74 +1,5 @@
 [
   {
-    "brand": "Airoh",
-    "model": "GP800",
-    "aliases": [
-      "GP 800 FIM RACING #1",
-      "GP800 FIM RACING #2"
-    ],
-    "reason": "names differ only by a label such as FIM Racing #N",
-    "auto": true
-  },
-  {
-    "brand": "Alpinestars",
-    "model": "Supertech R10",
-    "aliases": [
-      "S-R10 FIM RACING #2",
-      "S-R10"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: S-R10 is Alpinestars' short name",
-    "auto": false
-  },
-  {
-    "brand": "Arai",
-    "model": "RX-7V",
-    "aliases": [
-      "RX-7V FIM Racing#2",
-      "RX-7V Racing"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: Racing is the race-spec version of the same shell",
-    "auto": false
-  },
-  {
-    "brand": "Arai",
-    "model": "RX-7X",
-    "aliases": [
-      "RX-7X FIM Racing #1",
-      "RX-7X FIM Racing#2",
-      "RX-7X Racing"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: Racing is the race-spec version of the same shell",
-    "auto": false
-  },
-  {
-    "brand": "Shark",
-    "model": "AERON GP FIM RACING#2",
-    "aliases": [
-      "AERON GP FIM Racing #1",
-      "Aeron GP"
-    ],
-    "reason": "names differ only by a label such as FIM Racing #N",
-    "auto": true
-  },
-  {
-    "brand": "Alpinestars",
-    "model": "Supertech M10",
-    "aliases": [
-      "S-M10 FIM RACING #2",
-      "S-M10"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: S-M10 is Alpinestars' short name, as in its own product URLs",
-    "auto": false
-  },
-  {
-    "brand": "Roof",
-    "model": "Boxer Alpha",
-    "aliases": [
-      "Alpha Boxer"
-    ],
-    "reason": "same helmet; the shop writes the name both ways"
-  },
-  {
     "brand": "AGV",
     "model": "PISTA GP RR",
     "aliases": [
@@ -99,6 +30,66 @@
     "auto": false
   },
   {
+    "brand": "Airoh",
+    "model": "GP800",
+    "aliases": [
+      "GP 800 FIM RACING #1",
+      "GP800 FIM RACING #2"
+    ],
+    "reason": "names differ only by a label such as FIM Racing #N",
+    "auto": true
+  },
+  {
+    "brand": "Alpinestars",
+    "model": "Supertech M10",
+    "aliases": [
+      "S-M10 FIM RACING #2",
+      "S-M10"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: S-M10 is Alpinestars' short name, as in its own product URLs",
+    "auto": false
+  },
+  {
+    "brand": "Alpinestars",
+    "model": "Supertech R10",
+    "aliases": [
+      "S-R10 FIM RACING #2",
+      "S-R10"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: S-R10 is Alpinestars' short name",
+    "auto": false
+  },
+  {
+    "brand": "Arai",
+    "model": "Quantic",
+    "aliases": [
+      "QUANTIC-wPINLOCK"
+    ],
+    "reason": "QUANTIC-wPINLOCK is Quantic with a fitting note",
+    "auto": false
+  },
+  {
+    "brand": "Arai",
+    "model": "RX-7V",
+    "aliases": [
+      "RX-7V FIM Racing#2",
+      "RX-7V Racing"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: Racing is the race-spec version of the same shell",
+    "auto": false
+  },
+  {
+    "brand": "Arai",
+    "model": "RX-7X",
+    "aliases": [
+      "RX-7X FIM Racing #1",
+      "RX-7X FIM Racing#2",
+      "RX-7X Racing"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: Racing is the race-spec version of the same shell",
+    "auto": false
+  },
+  {
     "brand": "Bell",
     "model": "Pro Star",
     "aliases": [
@@ -107,6 +98,79 @@
       "PRO STAR ECE (02)"
     ],
     "reason": "matched by hand against the FIM homologation lists: one helmet listed per ECE version and FIM phase",
+    "auto": false
+  },
+  {
+    "brand": "HJC",
+    "model": "RPHA 1 V2 CARBON",
+    "aliases": [
+      "RPHA 1 V2"
+    ],
+    "reason": "same product page (hjchelmets.eu/pages/rpha-1-v2-carbon)",
+    "auto": true
+  },
+  {
+    "brand": "HJC",
+    "model": "RPHA 11",
+    "aliases": [
+      "RPHA11-Benspies"
+    ],
+    "reason": "Benspies is a replica graphic of RPHA 11",
+    "auto": false
+  },
+  {
+    "brand": "HJC",
+    "model": "RPHA 70",
+    "aliases": [
+      "RPHA70-Balius"
+    ],
+    "reason": "Balius is a replica graphic of RPHA 70",
+    "auto": false
+  },
+  {
+    "brand": "Just1",
+    "model": "J-GP R",
+    "aliases": [
+      "J-GP R (02)"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: (02) marks the FRHPhe-02 homologation of the same helmet",
+    "auto": false
+  },
+  {
+    "brand": "LS2",
+    "model": "Stream EVO",
+    "aliases": [
+      "FF320 Stream Evo"
+    ],
+    "reason": "FF320 is the maker code for Stream EVO; maker page is titled FF320 STREAM EVO",
+    "auto": false
+  },
+  {
+    "brand": "LS2",
+    "model": "STREAM II",
+    "aliases": [
+      "STREAM-II-M",
+      "STREAM-II-XL"
+    ],
+    "reason": "M and XL are size notes on STREAM II",
+    "auto": false
+  },
+  {
+    "brand": "LS2",
+    "model": "STROBE II",
+    "aliases": [
+      "FF908 Strobe II"
+    ],
+    "reason": "FF908 is the maker code for Strobe II; maker page is titled FF908 STROBE II",
+    "auto": false
+  },
+  {
+    "brand": "LS2",
+    "model": "VECTOR II",
+    "aliases": [
+      "FF811 Vector II"
+    ],
+    "reason": "FF811 is the maker code for Vector II; maker page is titled FF811 VECTOR II",
     "auto": false
   },
   {
@@ -119,12 +183,63 @@
     "auto": false
   },
   {
-    "brand": "Scorpion",
-    "model": "VX-22 AIR",
+    "brand": "Nolan",
+    "model": "N80-8",
     "aliases": [
-      "VX-22 AIR FIM RACING #2"
+      "N80.8-CLASSIC-N-COM"
     ],
-    "reason": "matched by hand against the FIM homologation lists: FIM Racing #2 is a label",
+    "reason": "Classic is Nolan's plain-paint finish and N-Com its intercom-ready label, which every N80-8 carries",
+    "auto": false
+  },
+  {
+    "brand": "Norisk",
+    "model": "ROCK",
+    "aliases": [
+      "Rock Tactical"
+    ],
+    "reason": "same product page (norisk.com.br/capacete-norisk-rock-tactical-verde-fosco/p)",
+    "auto": true
+  },
+  {
+    "brand": "Roof",
+    "model": "Boxer Alpha",
+    "aliases": [
+      "Alpha Boxer"
+    ],
+    "reason": "same helmet; the shop writes the name both ways"
+  },
+  {
+    "brand": "Ruroc",
+    "model": "Atlas 4.0",
+    "aliases": [
+      "ATLAS AT4",
+      "Core",
+      "Fenrir",
+      "Jormungandr",
+      "Liquid Carbon",
+      "The Batman"
+    ],
+    "reason": "paint schemes on Ruroc's atlas-4 pages, which all state SHARP 4* and a magnetic chinstrap, as SHARP's ATLAS AT4 does",
+    "auto": false
+  },
+  {
+    "brand": "Ruroc",
+    "model": "Atlas 4.0 Track",
+    "aliases": [
+      "TRACK",
+      "Titan Gold",
+      "Core Carbon"
+    ],
+    "reason": "paint schemes on Ruroc's atlas-4-track pages (ACU Gold, D-ring chinstrap)",
+    "auto": false
+  },
+  {
+    "brand": "Rymic",
+    "model": "S-GT",
+    "aliases": [
+      "S-GT_22-06"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
     "auto": false
   },
   {
@@ -139,6 +254,105 @@
     "auto": false
   },
   {
+    "brand": "Scorpion",
+    "model": "VX-22 AIR",
+    "aliases": [
+      "VX-22 AIR FIM RACING #2"
+    ],
+    "reason": "matched by hand against the FIM homologation lists: FIM Racing #2 is a label",
+    "auto": false
+  },
+  {
+    "brand": "Shaft",
+    "model": "SHPRO-620 CARBON",
+    "aliases": [
+      "SHPRO-620"
+    ],
+    "reason": "same product page (shafthelmets.com/producto/casco-integral-sh-pro-620-carbon)",
+    "auto": true
+  },
+  {
+    "brand": "Shark",
+    "model": "Aeron GP",
+    "aliases": [
+      "AERON GP FIM RACING#2",
+      "AERON GP FIM Racing #1",
+      "AERON GP Blank Carbon Blue Anthracite"
+    ],
+    "reason": "FIM lists add a FIM Racing #N label; the maker page adds the colour name",
+    "auto": false
+  },
+  {
+    "brand": "Shark",
+    "model": "D-SKWAL 3",
+    "aliases": [
+      "D-SKWAL 3 Blank Black"
+    ],
+    "reason": "D-SKWAL 3 Blank Black is a colourway of D-SKWAL 3",
+    "auto": false
+  },
+  {
+    "brand": "Shark",
+    "model": "Oxo",
+    "aliases": [
+      "OXO Blank Gun Metal",
+      "OXO Dark Shadow Gun Silver",
+      "OXO DASHED White Anthracite Red",
+      "OXO GANG White Anthracite Silver",
+      "OXO MEKARIUM Blue Chrom Orange",
+      "OXO READY Black Blue Red",
+      "OXO Rydger Black White Red",
+      "OXO Sikter Black Chrome Silver",
+      "OXO SPEED-TECH Silver White Black"
+    ],
+    "reason": "Colour or graphic names of OXO (the brief's own example: Oxo Dashed White Anthracite Red is Oxo)",
+    "auto": false
+  },
+  {
+    "brand": "Shark",
+    "model": "Ridill",
+    "aliases": [
+      "Ridill-1-2-Nelum"
+    ],
+    "reason": "Certimoov names the tested model Ridill (Nelum is a graphic), not Ridill 2",
+    "auto": false
+  },
+  {
+    "brand": "Shark",
+    "model": "Skwal 2",
+    "aliases": [
+      "Skwal 2 Blank"
+    ],
+    "reason": "Skwal 2 Blank is a blank colourway of Skwal 2",
+    "auto": false
+  },
+  {
+    "brand": "Shark",
+    "model": "SPARTAN RS",
+    "aliases": [
+      "SPARTAN RS Blank White Silver Glossy"
+    ],
+    "reason": "same product page (shark-helmets.com/en/products/spartan-rs-blank-he8100ew01)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "model": "J-Cruise 3",
+    "aliases": [
+      "J-Cruise III"
+    ],
+    "reason": "same helmet written with a Roman or Arabic numeral"
+  },
+  {
+    "brand": "Shoei",
+    "model": "Neotec II",
+    "aliases": [
+      "Neotec 2",
+      "Neotec-2-Splicer"
+    ],
+    "reason": "same helmet written with a Roman or Arabic numeral"
+  },
+  {
     "brand": "Shoei",
     "model": "X-Fifteen",
     "aliases": [
@@ -146,50 +360,6 @@
     ],
     "reason": "matched by hand against the FIM homologation lists: 02 marks the FRHPhe-02 homologation of the same helmet",
     "auto": false
-  },
-  {
-    "brand": "Shoei",
-    "model": "X-SPR Pro",
-    "aliases": [
-      "X-SPR Pro 02"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: 02 marks the FRHPhe-02 homologation of the same helmet",
-    "auto": false
-  },
-  {
-    "brand": "Just1",
-    "model": "J-GP R",
-    "aliases": [
-      "J-GP R (02)"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: (02) marks the FRHPhe-02 homologation of the same helmet",
-    "auto": false
-  },
-  {
-    "brand": "Rymic",
-    "model": "S-GT",
-    "aliases": [
-      "S-GT_22-06"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
-    "auto": false
-  },
-  {
-    "brand": "Yohe",
-    "model": "FG-101",
-    "aliases": [
-      "FG-101_22-06"
-    ],
-    "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
-    "auto": false
-  },
-  {
-    "brand": "Shoei",
-    "model": "Neotec II",
-    "aliases": [
-      "Neotec 2"
-    ],
-    "reason": "same helmet written with a Roman or Arabic numeral"
   },
   {
     "brand": "Shoei",
@@ -202,46 +372,29 @@
   },
   {
     "brand": "Shoei",
-    "model": "J-Cruise 3",
+    "model": "X-SPR Pro",
     "aliases": [
-      "J-Cruise III"
+      "X-SPR Pro 02"
     ],
-    "reason": "same helmet written with a Roman or Arabic numeral"
+    "reason": "matched by hand against the FIM homologation lists: 02 marks the FRHPhe-02 homologation of the same helmet",
+    "auto": false
   },
   {
-    "brand": "HJC",
-    "model": "RPHA 1 V2",
+    "brand": "Suomy",
+    "model": "S1-XR GP",
     "aliases": [
-      "RPHA 1 V2 CARBON"
+      "S1-XR GP (KX-1 RACE GP)"
     ],
-    "reason": "same product page (hjchelmets.eu/pages/rpha-1-v2-carbon)",
-    "auto": true
+    "reason": "the FIM list adds the name of KYT's twin model in brackets",
+    "auto": false
   },
   {
-    "brand": "Norisk",
-    "model": "ROCK",
+    "brand": "Yohe",
+    "model": "FG-101",
     "aliases": [
-      "Rock Tactical"
+      "FG-101_22-06"
     ],
-    "reason": "same product page (norisk.com.br/capacete-norisk-rock-tactical-verde-fosco/p)",
-    "auto": true
-  },
-  {
-    "brand": "Shaft",
-    "model": "SHPRO-620",
-    "aliases": [
-      "SHPRO-620 CARBON"
-    ],
-    "reason": "same product page (shafthelmets.com/producto/casco-integral-sh-pro-620-carbon)",
-    "auto": true
-  },
-  {
-    "brand": "Shark",
-    "model": "SPARTAN RS",
-    "aliases": [
-      "SPARTAN RS Blank White Silver Glossy"
-    ],
-    "reason": "same product page (shark-helmets.com/en/products/spartan-rs-blank-he8100ew01)",
-    "auto": true
+    "reason": "matched by hand against the FIM homologation lists: the suffix only names the ECE version",
+    "auto": false
   }
 ]

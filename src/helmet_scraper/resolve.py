@@ -172,6 +172,9 @@ def group_claims(claims: list[Claim], overrides: NameOverrides) -> dict[HelmetKe
 
 def _display_model(claims: list[Claim], overrides: NameOverrides, brand: str) -> str:
     model = _most_common([claim.model for claim in claims])
+    canonical = overrides.canonical_model_name(brand, model)
+    if canonical and (named_as_canonical := [claim.model for claim in claims if claim.region and name_key(claim.model) == name_key(canonical)]):
+        model = _most_common(named_as_canonical)
     named_only_by_lists = all(
         claim.source_id in LIST_SOURCES for claim in claims if name_key(claim.model) == name_key(model)
     )

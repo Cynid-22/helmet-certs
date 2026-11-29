@@ -5,6 +5,74 @@
 **Needs review:** removals below.
 
 ### Added
+- ls2-stream-ii-eu
+- ls2-strobe-ii-eu
+- ls2-vector-ii-eu
+- suomy-s1-xr-gp-eu
+- suomy-sr-gp-gp-eu
+
+### Removed
+- arai-quantic-wpinlock-eu
+- hjc-is-max-ii-eu
+- hjc-rpha11-benspies-eu
+- hjc-rpha70-balius-eu
+- ls2-ff320-stream-evo-eu
+- ls2-ff811-vector-ii-eu
+- ls2-ff908-strobe-ii
+- ls2-stream-2-eu
+- ls2-stream-ii
+- ls2-stream-ii-m-eu
+- ls2-stream-ii-xl-eu
+- ls2-strobe-ii
+- ls2-strobe2-eu
+- ls2-vector-2-eu
+- ls2-vector-ii
+- nolan-n80-8-classic-n-com-eu
+- ruroc-core-carbon-eu
+- ruroc-core-eu
+- ruroc-fenrir-eu
+- ruroc-jormungandr-eu
+- ruroc-liquid-carbon-eu
+- ruroc-the-batman-eu
+- ruroc-titan-gold-eu
+- shark-aeron-gp-blank-carbon-blue-anthracite-eu
+- shark-d-skwal-3-blank-black-eu
+- shark-oxo-blank-gun-metal-eu
+- shark-oxo-dark-shadow-gun-silver-eu
+- shark-oxo-dashed-white-anthracite-red-eu
+- shark-oxo-gang-white-anthracite-silver-eu
+- shark-oxo-mekarium-blue-chrom-orange-eu
+- shark-oxo-ready-black-blue-red-eu
+- shark-oxo-rydger-black-white-red-eu
+- shark-oxo-sikter-black-chrome-silver-eu
+- shark-oxo-speed-tech-silver-white-black-eu
+- shark-ridill-1-2-nelum-eu
+- shark-skwal-2-blank-eu
+- shoei-neotec-2-splicer-eu
+- suomy-s1-xr-gp-kx-1-race-gp
+- suomy-sr-gp-gp
+
+### Changed
+- arai-quantic-eu: +certimoov:3
+- hjc-is-max-2-eu: +certimoov:3
+- hjc-rpha-11-eu: +certimoov:3
+- hjc-rpha-70-eu: +certimoov:2.5
+- ls2-stream-evo-eu: +sharp:4
+- nolan-n80-8-eu: +certimoov:3; type None -> full-face
+- real-atlas-stratus-th: type modular -> None
+- real-atlas-th: type modular -> None
+- real-eurega-th: type off-road -> None
+- real-finnix-th: type full-face -> None
+- ruroc-atlas-at4-eu: +dot
+- shark-ridill-eu: +certimoov:2.5
+- shark-skwal-2-eu: +certimoov:3
+- shoei-neotec-2-eu: +certimoov:2.5
+
+## 2026-11-29
+
+**Needs review:** removals below.
+
+### Added
 - asama-a312-vn
 - asama-a317-vn
 - asama-a419-vn

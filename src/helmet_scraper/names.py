@@ -10,6 +10,8 @@ DISTINCT_MODELS_FILENAME = "distinct_models.json"
 EQUIVALENT_MODELS_FILENAME = "equivalent_models.json"
 
 _NON_ALPHANUMERIC = re.compile(r"[^0-9A-Z]+")
+_ROMAN_NUMERAL_WORD = re.compile(r"(?<![0-9A-Z])(IV|III|LLL|II)(?![0-9A-Z])")
+_ROMAN_NUMERAL_VALUES = {"II": "2", "III": "3", "LLL": "3", "IV": "4"}
 _COMPANY_WORDS = re.compile(
     r"\b(?:helmets?|ltd|limited|inc|co|corp|corporation|company|gmbh|llc|s\.?p\.?a|s\.?r\.?l|s\.?a)\b\.?",
     re.IGNORECASE,
@@ -18,7 +20,8 @@ _COMPANY_WORDS = re.compile(
 
 def name_key(name: str) -> str:
     ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
-    return _NON_ALPHANUMERIC.sub("", ascii_name.upper())
+    numbered = _ROMAN_NUMERAL_WORD.sub(lambda match: _ROMAN_NUMERAL_VALUES[match.group(1)], ascii_name.upper())
+    return _NON_ALPHANUMERIC.sub("", numbered)
 
 
 def strip_company_words(name: str) -> str:

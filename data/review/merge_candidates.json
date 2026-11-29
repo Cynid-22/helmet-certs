@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "brand": "LS2",
+    "models": [
+      "FF902 Scope",
+      "Stream EVO"
+    ],
+    "helmet_ids": [
+      "ls2-ff902-scope-eu",
+      "ls2-stream-evo-eu"
+    ],
+    "score": null,
+    "verdict": "needs-review",
+    "reasons": [
+      "conflicting signals",
+      "sharp has a separate page for each",
+      "model codes differ (902, ff)",
+      "same product page (ls2helmets.com/uk)"
+    ]
+  }
+]

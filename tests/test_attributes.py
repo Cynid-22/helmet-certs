@@ -220,7 +220,7 @@ def test_more_helmet_type_wordings(text, helmet_type):
 
 @pytest.mark.parametrize(
     ("text", "materials"),
-    [("Advanced ThermoPoly Shell", {"thermoplastic"}), ("combinación de materiales termoplásticos", {"thermoplastic"})],
+    [("Advanced ThermoPoly Shell", {"thermoplastic"}), ("Advance Thermo Polymer Shell", {"thermoplastic"}), ("combinación de materiales termoplásticos", {"thermoplastic"})],
 )
 def test_more_shell_wordings(text, materials):
     assert {match.value for match in attributes.shell_materials(text)} == materials
@@ -256,7 +256,8 @@ def test_helmet_type_wordings_from_parser_notes(text, helmet_type):
 @pytest.mark.parametrize(
     ("text", "materials"),
     [("帽體材質：抗衝擊性ABS。", {"thermoplastic"}), ("カーボン＆コンポジットファイバー", {"carbon", "composite"}),
-     ("ABSとポリカーボネートの複合素材", {"thermoplastic", "polycarbonate"}), ("high impact absorption", set())],
+     ("ABSとポリカーボネートの複合素材", {"thermoplastic", "polycarbonate"}), ("high impact absorption", set()), ("crucial for the abs\norption of energy", set()),
+     ("TRICOMPOSITE (Carbon, fiberglass, aramidic)", {"carbon", "fibreglass", "aramid"})],
 )
 def test_shell_wordings_next_to_cjk_text(text, materials):
     assert {match.value for match in attributes.shell_materials(text)} == materials

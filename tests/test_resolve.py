@@ -18,6 +18,14 @@ def test_name_key_ignores_case_and_punctuation():
     assert name_key("RX-7V Evo") == name_key("rx 7v EVO") == "RX7VEVO"
 
 
+def test_name_key_reads_roman_numeral_words_as_digits():
+    assert name_key("IS Max II") == name_key("IS MAX 2")
+    assert name_key("X Spirit lll") == name_key("X-Spirit III") == name_key("X Spirit 3")
+    assert name_key("J-Force IV") == "JFORCE4"
+    assert name_key("Profile V") == "PROFILEV"
+    assert name_key("Viii") == "VIII"
+
+
 def test_brand_aliases_merge_spellings_from_different_sources(tmp_path):
     overrides = overrides_with(tmp_path, {"Scorpion": ["SCORPION EXO"]})
     claims = [
@@ -57,6 +65,19 @@ def test_maker_name_wins_over_the_alias_main_name(tmp_path):
     claims = [make_claim(source_id="maker-acme-us", region="US", model="Racer Warp", value="dot")]
     [helmet] = resolve_helmets(claims, overrides)
     assert helmet.model == "Racer Warp"
+
+
+def test_alias_main_name_wins_when_a_source_uses_it(tmp_path):
+    overrides = overrides_with(
+        tmp_path, model_aliases=[{"brand": "ACME", "model": "Oxo", "aliases": ["OXO Dashed Red", "OXO Gang Silver"]}]
+    )
+    claims = [
+        make_claim(source_id="maker-acme-eu", region="EU", model="OXO Dashed Red", value="ece_22_06"),
+        make_claim(source_id="maker-acme-eu", region="EU", model="OXO Dashed Red", value="dot", snippet="b"),
+        make_claim(source_id="sharp", region="EU", model="Oxo", value="ece_22_05", snippet="c"),
+    ]
+    [helmet] = resolve_helmets(claims, overrides)
+    assert helmet.model == "Oxo"
 
 
 def test_regions_stay_separate_rows(tmp_path):

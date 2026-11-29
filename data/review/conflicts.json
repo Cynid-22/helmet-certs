@@ -1,5 +1,17 @@
 [
   {
+    "id": "ls2-stream-ii-eu",
+    "conflicts": [
+      {
+        "field": "rating:certimoov",
+        "values": [
+          "2.5",
+          "3.5"
+        ]
+      }
+    ]
+  },
+  {
     "id": "nexx-x-rally-fim-racing-2-eu",
     "conflicts": [
       {
