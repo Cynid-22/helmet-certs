@@ -123,6 +123,18 @@ def _values_with_evidence(claims: list[Claim]) -> list[TypedValue]:
     return [TypedValue(value=value, evidence=_unique_evidence(grouped)) for value, grouped in sorted(claims_by_value.items())]
 
 
+def _outvoted_by_parent_on_own_pages(claims: list[Claim], value: str) -> bool:
+    parent = HELMET_TYPE_PARENT.get(value)
+    if parent is None:
+        return False
+    pages_by_source: dict[str, dict[str, set[str]]] = defaultdict(lambda: defaultdict(set))
+    for claim in claims:
+        pages_by_source[claim.source_id][claim.value].add(claim.source_url)
+    return any(
+        len(pages[parent]) > len(pages[value]) for pages in pages_by_source.values() if pages[value]
+    )
+
+
 def _resolve_helmet_type(claims: list[Claim], conflicts: list[Conflict]) -> TypedValue | None:
     values = {claim.value for claim in claims}
     if not values:
@@ -132,6 +144,8 @@ def _resolve_helmet_type(claims: list[Claim], conflicts: list[Conflict]) -> Type
         value == most_specific[0] or HELMET_TYPE_PARENT.get(most_specific[0]) == value for value in values
     ):
         chosen = most_specific[0]
+        if _outvoted_by_parent_on_own_pages(claims, chosen):
+            chosen = HELMET_TYPE_PARENT[chosen]
         return TypedValue(value=chosen, evidence=_unique_evidence([claim for claim in claims if claim.value == chosen]))
     conflicts.append(Conflict(field=ClaimField.HELMET_TYPE, values=sorted(values)))
     return None

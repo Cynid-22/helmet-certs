@@ -271,3 +271,117 @@ def test_the_page_scan_still_needs_a_weight_label():
     from helmet_scraper.sources.research import scanned_values
 
     assert ClaimField.WEIGHT_GRAMS not in scanned_values("Pure Racing Helmet AIM+ ca. 1.450g 5 Years Warranty", "")
+
+
+def _write_helmets(project_paths, helmets):
+    project_paths.helmets_json.parent.mkdir(parents=True, exist_ok=True)
+    project_paths.helmets_json.write_text(json.dumps({"helmets": helmets}), encoding="utf-8")
+
+
+def test_quote_tasks_list_official_pages_with_unread_fields_and_skip_attempted_rows(research_project, tmp_path):
+    from helmet_scraper.research import AttemptLedger, write_tasks
+
+    _write_helmets(research_project, [
+        _stored_helmet("acme-racer-one-eu", "Racer One", "EU", weight="1450", maker=True),
+        _stored_helmet("acme-tourer-eu", "Tourer", "EU", maker=True),
+        _stored_helmet("acme-glider-eu", "Glider", "EU"),
+    ])
+    ledger = AttemptLedger(tmp_path / "attempted.json", helmets={"acme-tourer-eu"})
+    written = write_tasks(research_project, "quotes", tmp_path / "quotes", ledger)
+    rows = json.loads(written[0].read_text(encoding="utf-8"))["helmets"]
+    assert [row["helmet_id"] for row in rows] == ["acme-racer-one-eu"]
+    assert rows[0]["pages"] == ["https://acme.example/x"]
+    assert rows[0]["missing"] == ["shell_material", "retention", "helmet_type"]
+    assert AttemptLedger.load(tmp_path / "attempted.json").helmets == {"acme-racer-one-eu", "acme-tourer-eu"}
+    assert write_tasks(research_project, "quotes", tmp_path / "quotes", ledger) == []
+
+
+def test_weight_tasks_list_racing_and_snell_helmets_without_a_weight(research_project, tmp_path):
+    from helmet_scraper.research import AttemptLedger, write_tasks
+
+    fim = _stored_helmet("acme-gp-1", "GP 1", None)
+    fim["certifications"] = [{"id": "fim_frhphe_02", "name": "FIM", "kind": "racing", "evidence": []}]
+    weighed = _stored_helmet("acme-gp-2", "GP 2", None, weight="1300")
+    weighed["certifications"] = fim["certifications"]
+    _write_helmets(research_project, [fim, weighed, _stored_helmet("acme-street-eu", "Street", "EU")])
+    written = write_tasks(research_project, "weights", tmp_path / "weights", AttemptLedger(tmp_path / "attempted.json"))
+    assert [row["helmet_id"] for row in json.loads(written[0].read_text(encoding="utf-8"))["helmets"]] == ["acme-gp-1"]
+
+
+def test_catalog_tasks_list_the_models_already_stored_for_each_site(research_project, tmp_path):
+    from helmet_scraper.research import AttemptLedger, write_tasks
+
+    _write_helmets(research_project, [
+        _stored_helmet("acme-racer-one-eu", "Racer One", "EU"),
+        _stored_helmet("acme-gp-1", "GP 1", None),
+        _stored_helmet("acme-tourer-us", "Tourer", "US"),
+    ])
+    ledger = AttemptLedger(tmp_path / "attempted.json")
+    written = write_tasks(research_project, "catalog", tmp_path / "catalog", ledger)
+    site = json.loads(written[0].read_text(encoding="utf-8"))["sites"][0]
+    assert site["site_id"] == "acme-eu"
+    assert site["models_in_database"] == ["GP 1", "Racer One"]
+    assert ledger.sites == {"acme-eu"}
+
+
+def test_discover_tasks_name_the_brands_already_covered(research_project, tmp_path):
+    from helmet_scraper.research import AttemptLedger, write_tasks
+
+    _write_helmets(research_project, [
+        _stored_helmet("acme-racer-one-eu", "Racer One", "EU"),
+        {**_stored_helmet("orbit-o1-eu", "O1", "EU"), "brand": "Orbit"},
+    ])
+    groups = tmp_path / "groups.json"
+    groups.write_text(json.dumps([{"id": "tr", "region": "Turkey", "markets": "TR"}]), encoding="utf-8")
+    ledger = AttemptLedger(tmp_path / "attempted.json")
+    first = write_tasks(research_project, "discover", tmp_path / "discover", ledger, groups_file=groups)
+    second = write_tasks(research_project, "discover", tmp_path / "discover", ledger, groups_file=groups)
+    task = json.loads(first[0].read_text(encoding="utf-8"))
+    assert task["groups"][0]["id"] == "tr"
+    assert task["brands_with_official_site"] == ["ACME"]
+    assert task["brands_in_database_without_official_site"] == ["Orbit"]
+    assert [path.name for path in [*first, *second]] == ["discover-001.json", "discover-002.json"]
+    assert not ledger.path.exists()
+
+
+def _pdf_with_lines(lines: list[str]) -> bytes:
+    text = "BT /F1 12 Tf 72 720 Td 14 TL " + " ".join(f"({line}) Tj T*" for line in lines) + " ET"
+    objects = [
+        b"<< /Type /Catalog /Pages 2 0 R >>",
+        b"<< /Type /Pages /Kids [3 0 R] /Count 1 >>",
+        b"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>",
+        b"<< /Length %d >>\nstream\n%s\nendstream" % (len(text), text.encode("latin-1")),
+        b"<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>",
+    ]
+    body = b"%PDF-1.4\n"
+    offsets = []
+    for number, content in enumerate(objects, start=1):
+        offsets.append(len(body))
+        body += b"%d 0 obj\n%s\nendobj\n" % (number, content)
+    xref = len(body)
+    body += b"xref\n0 %d\n0000000000 65535 f \n" % (len(objects) + 1)
+    body += b"".join(b"%010d 00000 n \n" % offset for offset in offsets)
+    return body + b"trailer\n<< /Size %d /Root 1 0 R >>\nstartxref\n%d\n%%%%EOF\n" % (len(objects) + 1, xref)
+
+
+def test_a_pdf_spec_sheet_on_the_brand_site_is_read_like_a_page(research_project, tmp_path, snapshot_store):
+    from datetime import datetime, timezone
+
+    pdf_url = "https://www.acmehelmets.example/docs/racer-one.pdf"
+    body = _pdf_with_lines(["ACME Racer One", "Technical data sheet", "Full face helmet", "Homologation: ECE 22.06", "Weight: 1450 g"])
+    snapshot = snapshot_store.save(
+        url=pdf_url, source_id="research", body=body, content_type="application/pdf", fetched_at=datetime.now(timezone.utc)
+    )
+    add_lead(research_project, tmp_path, url=pdf_url)
+    html = snapshot_store.read_text(snapshot)
+    claims = ResearchSource(research_project).extract(snapshot, html)
+    found = {(claim.field, claim.value) for claim in claims}
+    assert {(ClaimField.CERTIFICATION, "ece_22_06"), (ClaimField.WEIGHT_GRAMS, "1450"), (ClaimField.HELMET_TYPE, "full-face")} <= found
+    assert check_snippets(claims, html).rejected == []
+    assert {claim.snapshot_sha256 for claim in claims} == {snapshot.sha256}
+
+
+def test_an_unreadable_pdf_gives_an_empty_page():
+    from helmet_scraper.pdf_text import pdf_as_html
+
+    assert pdf_as_html(b"%PDF-1.4 truncated") == "<html><body></body></html>"

@@ -93,3 +93,132 @@ def test_an_intercom_system_is_not_a_modular_helmet():
 
 def test_an_adventure_helmet_named_mx_is_adventure():
     assert attributes.helmet_type("MX-9 Adventure MIPS").value == "adventure"
+
+
+@pytest.mark.parametrize(
+    ("text", "helmet_type"),
+    [
+        ("Casco Integrale CGM 363", "full-face"),
+        ("Casco Abierto SH-212", "open-face"),
+        ("Mũ bảo hiểm 1/2 không kính", "open-face"),
+        ("หมวกกันน็อคเต็มใบ", "full-face"),
+        ("Klapphelm C-131", "modular"),
+        ("Demi Jet helmet", "open-face"),
+        ("全罩安全帽", "full-face"),
+        ("Casco modulare apribile", "modular"),
+    ],
+)
+def test_helmet_types_in_other_languages(text, helmet_type):
+    assert attributes.helmet_type(text).value == helmet_type
+
+
+def test_a_magnetic_strap_keeper_is_not_a_magnetic_buckle():
+    assert attributes.retention("Exclusive Magnefusion magnetic strap keeper") is None
+    assert attributes.retention("magnetic buckle").value == "other"
+
+
+def test_a_bare_cns_mark_on_a_taiwanese_page_is_cns_2396():
+    from helmet_scraper.certifications import find_certifications
+
+    assert [match.certification_id for match in find_certifications("認證：國家CNS安全認證")] == ["cns_2396"]
+    assert find_certifications("CNS 1234 fabric") == []
+
+
+def test_a_visor_named_cns_is_not_a_certification():
+    from helmet_scraper.certifications import find_certifications
+
+    assert find_certifications("GT-Air 3 Visors CNS-1C Clear") == []
+
+
+@pytest.mark.parametrize(
+    ("text", "materials"),
+    [
+        ("Neu entwickelte Fiberglas-Helmschale", {"fibreglass"}),
+        ("Shell type: Lexan", {"polycarbonate"}),
+        ("Thermoplastische-Helmschale", {"thermoplastic"}),
+        ("Acrylonitrile Butadiene Styrene (ABS.)", {"thermoplastic"}),
+    ],
+)
+def test_shell_materials_in_other_wordings(text, materials):
+    assert {match.value for match in attributes.shell_materials(text)} == materials
+
+
+@pytest.mark.parametrize(
+    ("text", "retention"),
+    [("Verschluss: Micro-Ratschenverschluss", "micrometric"), ("แบบ DD Ring แน่นหนา", "double-d"),
+     ("Retención doble anilla", "double-d"), ("Retención de cierre rápido", "other")],
+)
+def test_retention_in_other_wordings(text, retention):
+    assert attributes.retention(text).value == retention
+
+
+def test_a_half_helmet_weight_is_plausible():
+    assert attributes.weight_grams("重量：380±50克").value == "380"
+    assert attributes.weight_grams("Weight 1250 grms").value == "1250"
+
+
+@pytest.mark.parametrize(
+    ("text", "found"),
+    [("規格 スネル・JIS", ["jis_t_8133"]), ("規格 JIS", ["jis_t_8133"]), ("JIS規格適合", ["jis_t_8133"]),
+     ("JIS T 8147 visor", []), ("JISCO steel", [])],
+)
+def test_a_bare_jis_mark_on_a_japanese_page(text, found):
+    from helmet_scraper.certifications import find_certifications
+
+    assert [match.certification_id for match in find_certifications(text)] == found
+
+
+def test_a_japanese_d_ring_is_double_d():
+    assert attributes.retention("あご紐 Dリング式").value == "double-d"
+
+
+def test_the_japanese_psc_sg_mark_is_a_certification():
+    from helmet_scraper.certifications import find_certifications
+
+    assert [match.certification_id for match in find_certifications("規格 SG規格適合")] == ["jp_psc_sg"]
+
+
+@pytest.mark.parametrize(
+    ("text", "materials"),
+    [("帽体 グラスファイバー", {"fibreglass"}), ("帽體 PC材質", {"polycarbonate"})],
+)
+def test_shell_materials_in_japanese_and_chinese(text, materials):
+    assert {match.value for match in attributes.shell_materials(text)} == materials
+
+
+def test_a_micromatic_buckle_is_micrometric():
+    assert attributes.retention("Micromatic chin strap").value == "micrometric"
+
+
+@pytest.mark.parametrize("text", ["Microlock2 retention", "Micro-Verschluss"])
+def test_branded_micro_buckles_are_micrometric(text):
+    assert attributes.retention(text).value == "micrometric"
+
+
+def test_german_composite_wording():
+    assert {match.value for match in attributes.shell_materials("Schale aus Verbundwerkstoff")} == {"composite"}
+
+
+@pytest.mark.parametrize(
+    ("text", "retention"),
+    [("Fecho com engate Duplo D", "double-d"), ("Double ring closure strap", "double-d"),
+     ("Fitted with a DD chinstrap", "double-d"), ("金屬排齒扣具", "micrometric")],
+)
+def test_more_retention_wordings(text, retention):
+    assert attributes.retention(text).value == retention
+
+
+@pytest.mark.parametrize(
+    ("text", "helmet_type"),
+    [("Capacete fechado", "full-face"), ("オープンフェイスにもフィードバック", "open-face")],
+)
+def test_more_helmet_type_wordings(text, helmet_type):
+    assert attributes.helmet_type(text).value == helmet_type
+
+
+@pytest.mark.parametrize(
+    ("text", "materials"),
+    [("Advanced ThermoPoly Shell", {"thermoplastic"}), ("combinación de materiales termoplásticos", {"thermoplastic"})],
+)
+def test_more_shell_wordings(text, materials):
+    assert {match.value for match in attributes.shell_materials(text)} == materials

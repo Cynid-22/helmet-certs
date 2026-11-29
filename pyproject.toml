@@ -16,6 +16,7 @@ dependencies = [
     "pypinyin>=0.55",
     "pythainlp>=5.0",
     "truststore>=0.10",
+    "pypdf>=5.0",
 ]
 
 [project.optional-dependencies]

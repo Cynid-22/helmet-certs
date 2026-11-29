@@ -82,17 +82,26 @@ Some brands have no sitemap the bot can use, block crawling, or are only known f
 
 Official sites are the entries in `config/manufacturers.json` plus `config/research_sites.json` (`id`, `brand`, `market`, `domains`, and optionally `render`, `min_interval_seconds`, and `heading_selector` for a site whose `h1` is its logo rather than the product name, for example `"title"`). A lead on any other host is refused.
 
-A lead may carry only a URL and a model name; the source then reads the page with the same parsers as the manufacturer bot and keeps what it finds. `helmet-scraper research probe URL ...` prints a page's heading, title and the values the parsers find without saving anything, `--links` adds the page's links on the same site, and a sitemap URL lists its pages. Search agents use it to read pages the same way the pipeline will.
+A lead may carry only a URL and a model name; the source then reads the page with the same parsers as the manufacturer bot and keeps what it finds. `helmet-scraper research probe URL ...` prints a page's heading, title and the values the parsers find without saving anything, `--links` adds the page's links on the same site, `--text` adds the page text that quotes are matched against, and a sitemap URL lists its pages. Search agents use it to read pages the same way the pipeline will.
 
 ```
-helmet-scraper research tasks            # batches of helmets with missing fields, as JSON task files
+helmet-scraper research tasks KIND       # JSON task files for search agents, KIND is one of:
+                                         #   gaps     helmets with no official page and missing fields
+                                         #   quotes   helmets with an official page whose missing fields the parsers did not read
+                                         #   weights  helmets with an FIM or Snell mark and no weight
+                                         #   catalog  official sites on file, with the models already stored for each
+                                         #   discover country groups (--groups FILE), with the brands already covered
 helmet-scraper research targets FILE     # match a list of models ([{brand, model}]) to the database: rows per market,
                                          # their stored values and missing fields, as task files
 helmet-scraper research add FILE ...     # check findings files and save them as leads
 helmet-scraper run --source research     # fetch, verify, build and export the site data
 ```
 
-A findings file has `sites` (proposed official sites: `brand`, `market`, `domains`) and `leads` (`url`, `brand`, `model`, `market` or a `helmet_id` from a task, and any of `certifications`, `weight_grams`, `shell_material`, `retention`, `helmet_type`, `features`, `quotes`). A proposed site is added only when its domain contains the brand name; others are printed for a person to check and add by hand. Racing homologation is never taken from a lead. A findings file may also carry `disputes`: a stored value that an official page contradicts, with the page's own wording. They are not applied; `research add` writes them to a file (`--disputes`) for a person to check.
+A findings file has `sites` (proposed official sites: `brand`, `market`, `domains`) and `leads` (`url`, `brand`, `model`, `market` or a `helmet_id` from a task, and any of `certifications`, `weight_grams`, `shell_material`, `retention`, `helmet_type`, `features`, `quotes`). A proposed site is added only when its domain contains the brand name; others are printed for a person to check and add by hand. Racing homologation is never taken from a lead. A findings file may also carry `disputes`: a stored value that an official page contradicts, with the page's own wording. They are not applied; `research add` writes them to a file (`--disputes`) for a person to check. It may also carry `parser_notes`: wording on a site that names a value the parsers do not recognise yet, written to a file (`--parser-notes`) so the parsers can be extended and every page of that site re-read.
+
+`research tasks` records every helmet and site it hands out in a ledger (`--attempted`), so the next run hands out only new work; `--include-attempted` hands it out again, `--max-per-brand` and `--max-tasks` limit the batch.
+
+PDF files on an official site (spec sheets, technical data sheets) are read like pages: their first lines count as the heading, the rest as the page text, and the evidence keeps the PDF's own hash.
 
 ## Regions and market versions
 

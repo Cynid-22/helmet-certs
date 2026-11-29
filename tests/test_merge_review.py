@@ -72,7 +72,8 @@ def test_rule1_same_helmet_on_two_fim_pages_is_not_distinct_for_that_reason(tmp_
 
 @pytest.mark.parametrize(
     ("first", "second"),
-    [("S-M10 FIM RACING #2", "S-R10 FIM RACING #2"), ("RPHA 1", "RPHA 1N"), ("RPHA 11", "RPHA 12"), ("CK-6", "CK-6K"), ("Chaser", "Chaser X")],
+    [("S-M10 FIM RACING #2", "S-R10 FIM RACING #2"), ("RPHA 1", "RPHA 1N"), ("RPHA 11", "RPHA 12"), ("CK-6", "CK-6K"), ("Chaser", "Chaser X"),
+     ("DEREK Ⅲ", "DEREK Ⅳ"), ("LENNON", "LENNON Ⅱ")],
 )
 def test_rule2_different_model_codes_are_different_helmets(tmp_path, first, second):
     claims = [rating(first, "sharp", "https://sharp/a"), make_claim(brand="HJC", model=second, source_id="certimoov", source_url="https://c/b")]

@@ -85,6 +85,19 @@ def test_off_road_refines_full_face_without_conflict(tmp_path):
     assert helmet.conflicts == []
 
 
+def test_a_makers_own_pages_outvote_one_miscategorised_page(tmp_path):
+    def type_claim(value, page, source_id="maker-acme-us"):
+        return make_claim(field=ClaimField.HELMET_TYPE, value=value, source_id=source_id,
+                          source_url=f"https://acme.example/{page}", snippet=value)
+
+    mostly_full_face = [type_claim("full-face", "plain"), type_claim("full-face", "charge"), type_claim("off-road", "drax")]
+    [helmet] = resolve_helmets(mostly_full_face, overrides_with(tmp_path))
+    assert helmet.helmet_type.value == "full-face"
+    rating_body_says_full_face = [type_claim("full-face", "sharp", source_id="sharp"), type_claim("off-road", "mx")]
+    [helmet] = resolve_helmets(rating_body_says_full_face, overrides_with(tmp_path))
+    assert helmet.helmet_type.value == "off-road"
+
+
 def test_modular_refines_full_face_without_conflict(tmp_path):
     claims = [
         make_claim(field=ClaimField.HELMET_TYPE, value="full-face", snippet="a"),

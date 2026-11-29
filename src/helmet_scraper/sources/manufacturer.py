@@ -14,7 +14,7 @@ from helmet_scraper.names import collapse_whitespace
 from helmet_scraper.regions import region_for_market
 from helmet_scraper.romanize import has_native_script, romanize
 from helmet_scraper.snapshots import Snapshot
-from helmet_scraper.sources.base import ClaimFactory, FetchText, NotAHelmetPage, parse_sitemap
+from helmet_scraper.sources.base import ClaimFactory, FetchText, NotAHelmetPage, breadcrumb_with_type, parse_sitemap
 
 SOURCE_ID_PREFIX = "maker-"
 EXCLUSION_MARKER = ""
@@ -33,11 +33,11 @@ WEIGHT_KEYWORD = re.compile(
     re.IGNORECASE,
 )
 SHELL_KEYWORD = re.compile(
-    r"shell|calott|guscio|carcasa|\bcoque\b|\bschale\b|\bcasque\s+en\b|vỏ\s+(?:mũ|nón)|เปลือก|外壳|外殼|\bcangkang\b|\bskorupa\b",
+    r"shell|calott|guscio|carcasa|\bcoque\b|\bschale\b|\bcasque\s+en\b|vỏ\s+(?:mũ|nón|nhựa)|chất\s+liệu|\bhull\b|\bcoraza\b|helmschale|วัสดุ|材質|材质|เปลือก|外壳|外殼|帽體|帽体|帽殼|\bcangkang\b|\bskorupa\b",
     re.IGNORECASE,
 )
 RETENTION_KEYWORD = re.compile(
-    r"retention|chin\s*strap|buckle|fastener|chiusura|cierre|fermeture|verschluss|jugulaire|cinturino|\bkhóa\b|สายรัดคาง",
+    r"retention|retenci[oó]n|chin\s*strap|buckle|fastener|chiusura|cierre|fermeture|verschluss|jugulaire|cinturino|\bkhóa\b|สายรัดคาง|釦環|扣環|扣环",
     re.IGNORECASE,
 )
 
@@ -222,6 +222,7 @@ class ManufacturerSource:
             raise NotAHelmetPage(f"Accessory: {model}")
         model_native = model if has_native_script(model) else None
         model = romanize(model)
+        breadcrumb = breadcrumb_with_type(soup)
 
         content = soup.select_one(self.site.content_selector) or soup.body or soup
         for invisible in content.select("script, style, noscript, template"):
@@ -267,8 +268,9 @@ class ManufacturerSource:
         if not claims:
             raise NotAHelmetPage(f"No certification stated for {model}")
 
-        if helmet_type_match := attributes.helmet_type(heading):
-            claims.append(claim(ClaimField.HELMET_TYPE, helmet_type_match.value, heading))
+        type_text = heading if attributes.helmet_type(heading) else breadcrumb
+        if type_text and (helmet_type_match := attributes.helmet_type(type_text)):
+            claims.append(claim(ClaimField.HELMET_TYPE, helmet_type_match.value, type_text))
 
         for feature in attributes.features(prose):
             position = prose.find(feature.matched_text)

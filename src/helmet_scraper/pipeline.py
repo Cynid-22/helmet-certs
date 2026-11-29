@@ -242,7 +242,15 @@ def extract_source(source: Source, store: SnapshotStore, paths: ProjectPaths) ->
     if getattr(source, "drops_repeated_evidence", False):
         repeated = repeated_certification_snippets(claims)
         report.rejected_claims.extend((claim, "same text on many pages of this site") for claim in claims if _is_repeated(claim, repeated))
+        dropped_pages = {claim.source_url for claim in claims if _is_repeated(claim, repeated)}
         claims = [claim for claim in claims if not _is_repeated(claim, repeated)]
+        keeps_uncertified_page = getattr(source, "keeps_uncertified_page", lambda url: True)
+        certified_pages = {claim.source_url for claim in claims if claim.field == ClaimField.CERTIFICATION}
+        orphaned_pages = {url for url in dropped_pages - certified_pages if not keeps_uncertified_page(url)}
+        report.rejected_claims.extend(
+            (claim, "new model whose only certification is repeated site text") for claim in claims if claim.source_url in orphaned_pages
+        )
+        claims = [claim for claim in claims if claim.source_url not in orphaned_pages]
     unmatched_models = getattr(source, "unmatched_models", None)
     if unmatched_models is not None:
         report.unmatched_models = unmatched_models({claim.model for claim in claims})

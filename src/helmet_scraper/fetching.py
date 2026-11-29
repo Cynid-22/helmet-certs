@@ -80,9 +80,10 @@ class PolitenessPolicy:
     def _load_robots(self, origin: str) -> urllib.robotparser.RobotFileParser:
         robots = urllib.robotparser.RobotFileParser()
         robots_url = f"{origin}/robots.txt"
-        response = requests.get(
-            robots_url, headers={"User-Agent": user_agent()}, timeout=REQUEST_TIMEOUT_SECONDS
-        )
+        try:
+            response = requests.get(robots_url, headers={"User-Agent": user_agent()}, timeout=REQUEST_TIMEOUT_SECONDS)
+        except requests.RequestException as error:
+            raise FetchFailed(f"{robots_url} unreachable: {type(error).__name__}") from error
         if response.status_code in ROBOTS_ACCESS_DENIED_STATUS_CODES:
             robots.disallow_all = True
         elif response.status_code >= 400:

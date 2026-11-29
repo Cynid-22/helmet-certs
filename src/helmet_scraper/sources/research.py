@@ -18,7 +18,7 @@ from helmet_scraper.paths import ProjectPaths
 from helmet_scraper.regions import region_for_market
 from helmet_scraper.romanize import has_native_script, romanize
 from helmet_scraper.snapshots import Snapshot
-from helmet_scraper.sources.base import ClaimFactory, FetchText, NotAHelmetPage
+from helmet_scraper.sources.base import ClaimFactory, FetchText, NotAHelmetPage, breadcrumb_with_type
 from helmet_scraper.sources.manufacturer import (
     RETENTION_KEYWORD,
     SHELL_KEYWORD,
@@ -39,7 +39,6 @@ FIM_LABEL = re.compile(r"\s*FIM\s+RACING\s*#?\s*\d+\s*$", re.IGNORECASE)
 SIZE_NAMED = re.compile(
     r"(?:\bsize\s*:?\s*|\(\s*(?:size\s*)?)(XXS|XS|SM|S|MD|M|LG|L|XL|XXL|[2-4]XL)\b", re.IGNORECASE
 )
-BREADCRUMB_SELECTORS ="[class*='breadcrumb'], [id*='breadcrumb'], [aria-label*='readcrumb']"
 TITLE_SELECTORS = "h1, title, meta[property='og:title']"
 VERSION_WORD = re.compile(r"[0-9]{1,2}|ii|iii|iv|evo|pro|plus|max")
 MATERIAL_KEYWORD = re.compile(r"shell|material|construction|outer", re.IGNORECASE)
@@ -114,10 +113,13 @@ def _manufacturer_research_sites(paths: ProjectPaths) -> list[ResearchSite]:
     return sites
 
 
-def load_research_sites(paths: ProjectPaths) -> list[ResearchSite]:
+def load_added_research_sites(paths: ProjectPaths) -> list[ResearchSite]:
     path = research_sites_path(paths)
-    added = [ResearchSite.model_validate(entry) for entry in json.loads(path.read_text(encoding="utf-8"))] if path.exists() else []
-    return [*added, *_manufacturer_research_sites(paths)]
+    return [ResearchSite.model_validate(entry) for entry in json.loads(path.read_text(encoding="utf-8"))] if path.exists() else []
+
+
+def load_research_sites(paths: ProjectPaths) -> list[ResearchSite]:
+    return [*load_added_research_sites(paths), *_manufacturer_research_sites(paths)]
 
 
 def load_leads(paths: ProjectPaths) -> list[Lead]:
@@ -232,14 +234,6 @@ def size_detail(snippet: str) -> str:
     return f"size {sizes.pop()}" if len(sizes) == 1 else "size not stated"
 
 
-def _breadcrumb_with_type(soup: BeautifulSoup) -> str | None:
-    for element in soup.select(BREADCRUMB_SELECTORS):
-        text = collapse_whitespace(element.get_text(" "))
-        if len(text) <= MAX_QUOTE_CHARACTERS and attributes.helmet_type(text):
-            return text
-    return None
-
-
 def scanned_values(prose: str, heading: str) -> dict[ClaimField, list[str]]:
     found: dict[ClaimField, list[str]] = {}
     for field in RESEARCHED_FIELDS:
@@ -272,6 +266,9 @@ class ResearchSource:
 
     def _sites(self) -> dict[str, ResearchSite]:
         return {site.id: site for site in load_research_sites(self.paths)}
+
+    def keeps_uncertified_page(self, url: str) -> bool:
+        return any(lead.helmet_id for lead in self._leads_by_url().get(url, []))
 
     def _leads_by_url(self) -> dict[str, list[Lead]]:
         grouped: dict[str, list[Lead]] = defaultdict(list)
@@ -307,7 +304,7 @@ class ResearchSource:
         title_text = " ".join(titles)
         heading_element = soup.select_one(heading_selector) or soup.select_one("title")
         heading = collapse_whitespace(heading_element.get_text(" ")) if heading_element is not None else ""
-        type_text = heading if attributes.helmet_type(heading) else _breadcrumb_with_type(soup) or heading
+        type_text = heading if attributes.helmet_type(heading) else breadcrumb_with_type(soup) or heading
         for chrome in soup.select(PAGE_CHROME_SELECTORS):
             chrome.decompose()
         prose = collapse_whitespace((soup.body or soup).get_text(" "))

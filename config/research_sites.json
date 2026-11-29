@@ -9,6 +9,33 @@
     "note": "6D Helmets Europe store"
   },
   {
+    "id": "aaron-in",
+    "brand": "Aaron",
+    "market": "IN",
+    "domains": [
+      "aaron-helmet.com"
+    ],
+    "note": "official site, footer names Aaron Helmets Pvt. Ltd.; product pages return 404 on probe, catalogue PDF only"
+  },
+  {
+    "id": "adn-es",
+    "brand": "ADN",
+    "market": "ES",
+    "domains": [
+      "adn-helmets.com"
+    ],
+    "note": "official ADN Helmets shop, Spanish version; footer says designed in the Netherlands and distributed in Spain by GM2 Distribucion"
+  },
+  {
+    "id": "aerostar-in",
+    "brand": "Aerostar",
+    "market": "IN",
+    "domains": [
+      "aerostarhelmets.com"
+    ],
+    "note": "official site, product pages state Manufactured & Marketed By AEROSTAR HELMETS & ACCESSORIES, Bhiwadi Rajasthan"
+  },
+  {
     "id": "agv-au",
     "brand": "AGV",
     "market": "AU",
@@ -43,6 +70,15 @@
       "parts.araiamericas.com"
     ],
     "note": "Arai Americas parts and helmet pages, subdomain of araiamericas.com"
+  },
+  {
+    "id": "asama-vn",
+    "brand": "ASAMA",
+    "market": "VN",
+    "domains": [
+      "asamahelmet.vn"
+    ],
+    "note": "official site of ASAMA Helmet, Vietnamese helmet maker and logo printer, own model lines A312, A317, A103 and numbered fullface models"
   },
   {
     "id": "bell-ie",
@@ -81,6 +117,15 @@
     "note": "official site, header BEON Helmets; footer address Meizhou City, Meixian District (Guangdong, China); company BEON Helmet Co., Ltd., established 2005"
   },
   {
+    "id": "bulldog-vn",
+    "brand": "Bulldog",
+    "market": "VN",
+    "domains": [
+      "bulldoghelmet.com"
+    ],
+    "note": "official site, English home names BB International Import Export Company Limited, Ho Chi Minh City"
+  },
+  {
     "id": "cargloss-id",
     "brand": "Cargloss",
     "market": "ID",
@@ -99,6 +144,15 @@
     "note": "Cargloss Helmet webstore linked from cargloss.co.id"
   },
   {
+    "id": "davida-uk",
+    "brand": "Davida",
+    "market": "UK",
+    "domains": [
+      "davida-helmets.com"
+    ],
+    "note": "official site, UK maker in Birkenhead, GBP store, Speedster v4 page says certified to ECE R22-06"
+  },
+  {
     "id": "dririder-au",
     "brand": "DriRider",
     "market": "AU",
@@ -106,6 +160,24 @@
       "dririder.com.au"
     ],
     "note": "official AU site; homepage has no helmet product links and no AS/NZS 1698 or ECE text; footer links CE certificates page"
+  },
+  {
+    "id": "falcon-vn",
+    "brand": "Falcon",
+    "market": "VN",
+    "domains": [
+      "falcon-helmets.com"
+    ],
+    "note": "official brand site, product pages carry FALCON HELMET branding"
+  },
+  {
+    "id": "feture-tw",
+    "brand": "Feture",
+    "market": "TW",
+    "domains": [
+      "feture.com.tw"
+    ],
+    "note": "official site, Feture 飛喬 in page titles; product pages under product_info.asp"
   },
   {
     "id": "fox-racing-eu",
@@ -153,6 +225,24 @@
     ],
     "heading_selector": "title",
     "note": "GP-5 helmets, operated by 坤成實業廠股份有限公司 (Kun Cheng Industrial, Tainan); h1 is the site name, the model is in the page title"
+  },
+  {
+    "id": "gp-kompozit-tr",
+    "brand": "GP Kompozit",
+    "market": "TR",
+    "domains": [
+      "en.gpkompozit.com"
+    ],
+    "note": "Turkish composite maker; search showed a MKS007-NG ECE 22.06 and DOT helmet page there but it now returns 404 and the site answered 429, so no lead was verified; a person should check"
+  },
+  {
+    "id": "gracshaw-my",
+    "brand": "Gracshaw",
+    "market": "MY",
+    "domains": [
+      "gracshaw.com"
+    ],
+    "note": "official site, page titles and menus name Gracshaw; model pages gaizer-ii, gennex-ii, glaive, grandio-ii probed, no certification, weight or shell stated in probe output; the h1 is a site-wide slogan, so no leads"
   },
   {
     "id": "grs-global",
@@ -236,6 +326,15 @@
     "note": "official US site, product page ADVANT X CARBON"
   },
   {
+    "id": "moder-tw",
+    "brand": "MODER",
+    "market": "TW",
+    "domains": [
+      "moder.com.tw"
+    ],
+    "note": "official site, MODER / 摩德安全帽 in page titles; product pages under product_info.asp"
+  },
+  {
     "id": "motodry-au",
     "brand": "Motodry",
     "market": "AU",
@@ -252,6 +351,15 @@
       "mthelmets.com"
     ],
     "note": "MT Helmets official site, Spain"
+  },
+  {
+    "id": "nhk-id-web",
+    "brand": "NHK",
+    "market": "ID",
+    "domains": [
+      "helmnhk.com"
+    ],
+    "note": "official NHK site (title Helm NHK), Indonesian, racing and full face helmets"
   },
   {
     "id": "nikko-tw",
@@ -300,6 +408,15 @@
     "note": "official site, footer names H&H Sports Protection srl; origine-helmets.com redirects here"
   },
   {
+    "id": "oumurs-global",
+    "brand": "Oumurs",
+    "market": "GLOBAL",
+    "domains": [
+      "oumurs.com"
+    ],
+    "note": "official brand site; sells 361S full-face and off-road helmets, sold in over 35 markets per press coverage"
+  },
+  {
     "id": "peels-br",
     "brand": "Peels",
     "market": "BR",
@@ -343,6 +460,15 @@
       "rjays.com.au"
     ],
     "note": "official AU site; homepage and About page name helmets but list no helmet product pages or certification text in fetched content"
+  },
+  {
+    "id": "roof-fr-web",
+    "brand": "Roof",
+    "market": "FR",
+    "domains": [
+      "roof.fr"
+    ],
+    "note": "official Roof site (French helmet brand), English and French pages, helmet product pages with E22.06 data sheets"
   },
   {
     "id": "scorpionexo-global",
@@ -426,6 +552,15 @@
     "note": "Sparco official site (en and it), Stealth KF/CMR helmet pages; no weight stated"
   },
   {
+    "id": "speedpit-jp",
+    "brand": "SPEEDPIT",
+    "market": "JP",
+    "domains": [
+      "speedpit.com"
+    ],
+    "note": "official site of TNK Kogyo (取扱説明書 page names TNK工業株式会社); product pages state no certification and no values"
+  },
+  {
     "id": "stilo-global",
     "brand": "Stilo",
     "market": "GLOBAL",
@@ -462,6 +597,24 @@
     "note": "title 'Site oficial de Capacetes Taurus', footer lists CNPJ"
   },
   {
+    "id": "tucano-urbano-eu",
+    "brand": "Tucano Urbano",
+    "market": "EU",
+    "domains": [
+      "tucanourbano.com"
+    ],
+    "note": "Italian brand site, h1 Tucano Urbano, sells helmets across EU countries; footer and pages name Tucano Urbano and Mandelli Lab"
+  },
+  {
+    "id": "unik-es",
+    "brand": "Unik",
+    "market": "ES",
+    "domains": [
+      "unik.es"
+    ],
+    "note": "official Unik Racing site, based in Espluges de Llobregat (Spain); home page states ECE 22.06 helmets, no product pages in its sitemaps"
+  },
+  {
     "id": "wins-jp",
     "brand": "WINS",
     "market": "JP",
@@ -489,6 +642,24 @@
     "note": "official X-Lite site, Italian storefront, footer names Nolan Helmets; no X-803 product page found"
   },
   {
+    "id": "yamaha-th",
+    "brand": "Yamaha",
+    "market": "TH",
+    "domains": [
+      "yamaha-motor.co.th"
+    ],
+    "note": "Thai Yamaha Motor official site, helmet shop under /parts-accessories/helmet"
+  },
+  {
+    "id": "yohe-global",
+    "brand": "YOHE",
+    "market": "GLOBAL",
+    "domains": [
+      "yohehelmets.com"
+    ],
+    "note": "official site; NHTSA manufacturer filing lists www.yohehelmets.com for Foshan Nanhai Yongheng Helmet Mfg; site has FULL_FACE, FLIP_UP, OFF_ROAD, OPEN_FACE sections whose product pages (PRODUCTS/85-98.html) have h1 only 'YOHE HELMETS' so no lead was possible"
+  },
+  {
     "id": "zeus-tw",
     "brand": "Zeus",
     "market": "TW",
@@ -497,5 +668,14 @@
     ],
     "heading_selector": "title",
     "note": "official ZEUS Helmets Taiwan site (瑞獅安全帽), product pages in Chinese; h1 is the site name, the model is in the page title"
+  },
+  {
+    "id": "zorax-uk",
+    "brand": "Zorax",
+    "market": "UK",
+    "domains": [
+      "zoraxhelmets.co.uk"
+    ],
+    "note": "official UK site names Zorax Motorbike Helmets and states ECE 22.06, but no product pages are linked; sells mainly via Amazon UK"
   }
 ]

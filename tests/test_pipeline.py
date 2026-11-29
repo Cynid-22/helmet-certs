@@ -107,3 +107,33 @@ def test_varied_or_short_quotes_are_not_flagged():
     varied = [make_claim(model=f"M{index}", value="dot", snippet=f"Model {index} meets DOT FMVSS 218 certification today") for index in range(8)]
     logo = [make_claim(model=f"L{index}", value="dot", snippet="Snell DOT Logo") for index in range(8)]
     assert find_repeated_evidence(varied + logo) == []
+
+
+def test_a_new_model_whose_only_certification_is_site_text_is_dropped(snapshot_store, project_paths):
+    from helmet_scraper.claims import ClaimField
+
+    notice = "All our helmets are BIS certified to IS 4151 and DOT certified for your safety."
+    urls = [f"https://acme.test/model-{index}" for index in range(6)]
+
+    class RepeatingSource:
+        source_id = "research"
+        drops_repeated_evidence = True
+
+        def keeps_uncertified_page(self, url):
+            return url == urls[0]
+
+        def extract(self, snapshot, html):
+            model = snapshot.url.rsplit("/", 1)[1]
+            common = dict(source_id="maker-acme", model=model, source_url=snapshot.url, snapshot_sha256=snapshot.sha256)
+            return [
+                make_claim(**common, value="dot", snippet=notice),
+                make_claim(**common, field=ClaimField.WEIGHT_GRAMS, value="1400", snippet="Weight 1400 g"),
+            ]
+
+    save_discovered_targets(project_paths, "research", [FetchTarget(url, "research") for url in urls])
+    for url in urls:
+        snapshot_store.save(url, "research", f"<p>{notice}</p><p>Weight 1400 g</p>".encode(), "text/html", FIXED_FETCH_TIME)
+    report = extract_source(RepeatingSource(), snapshot_store, project_paths)
+    kept = read_claims(claims_path(project_paths, "research"))
+    assert {(claim.model, claim.field) for claim in kept} == {("model-0", ClaimField.WEIGHT_GRAMS)}
+    assert any(reason.startswith("new model") for _, reason in report.rejected_claims)

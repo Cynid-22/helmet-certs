@@ -10,5 +10,17 @@
         ]
       }
     ]
+  },
+  {
+    "id": "nitro-fa1650-dvs-au",
+    "conflicts": [
+      {
+        "field": "helmet_type",
+        "values": [
+          "adventure",
+          "modular"
+        ]
+      }
+    ]
   }
 ]

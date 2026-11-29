@@ -16,7 +16,7 @@ from helmet_scraper.fetching import Fetcher, PolitenessPolicy
 from helmet_scraper.fileio import write_text_atomic
 from helmet_scraper.paths import ProjectPaths
 from helmet_scraper.pipeline import extract_source, fetch_source
-from helmet_scraper.research import add_findings, probe_page, write_gap_tasks, write_target_tasks
+from helmet_scraper.research import TASK_KINDS, AttemptLedger, add_findings, probe_page, write_target_tasks, write_tasks
 from helmet_scraper.sources.research import load_research_sites
 from helmet_scraper.site_data import export_site_data
 from helmet_scraper.snapshots import SnapshotStore
@@ -31,6 +31,8 @@ MAX_LISTED_ISSUES = 15
 PROGRESS_EVERY_PAGES = 10
 TIMESTAMP_FORMAT = "%Y-%m-%d %H:%M:%S"
 WAIT_POLL_SECONDS = 0.25
+DEFAULT_TASKS_DIR = "private/ai-notes/research/tasks"
+DEFAULT_ATTEMPTED_LEDGER = "private/ai-notes/research/attempted.json"
 
 _log_lock = threading.RLock()
 
@@ -172,7 +174,7 @@ def run_research(args: argparse.Namespace, paths: ProjectPaths) -> bool:
         render_hosts = frozenset(domain for site in load_research_sites(paths) if site.render for domain in site.domains)
         with tempfile.TemporaryDirectory() as scratch, Fetcher(SnapshotStore(Path(scratch))) as fetcher:
             for url in args.urls:
-                for line in probe_page(fetcher, url, args.links, render_hosts):
+                for line in probe_page(fetcher, url, args.links, render_hosts, args.text):
                     print(line, flush=True)
         return True
     if args.action == "targets":
@@ -183,8 +185,16 @@ def run_research(args: argparse.Namespace, paths: ProjectPaths) -> bool:
         )
         return True
     if args.action == "tasks":
-        written = write_gap_tasks(paths, Path(args.out), args.per_task)
-        _log(f"[research] {len(written)} gap task file(s) in {args.out}")
+        out_dir = Path(args.out or f"{DEFAULT_TASKS_DIR}/{args.kind}")
+        ledger = AttemptLedger.load(Path(args.attempted))
+        try:
+            written = write_tasks(
+                paths, args.kind, out_dir, ledger, args.per_task, args.max_tasks, args.include_attempted,
+                Path(args.groups) if args.groups else None, args.max_per_brand,
+            )
+        except ValueError as error:
+            sys.exit(str(error))
+        _log(f"[research] {len(written)} {args.kind} task file(s) in {out_dir}")
         return True
     report = add_findings(paths, [Path(name) for name in args.files])
     _log(f"[research] {report.files} file(s): {report.leads_added} lead(s) added, {report.leads_updated} updated")
@@ -195,6 +205,10 @@ def run_research(args: argparse.Namespace, paths: ProjectPaths) -> bool:
         disputes_path = Path(args.disputes)
         write_text_atomic(disputes_path, json.dumps(report.disputes, indent=1, ensure_ascii=False) + "\n")
         _log(f"  {len(report.disputes)} reported disagreement(s) with stored values written to {disputes_path}")
+    if report.parser_notes:
+        notes_path = Path(args.parser_notes)
+        write_text_atomic(notes_path, json.dumps(report.parser_notes, indent=1, ensure_ascii=False) + "\n")
+        _log(f"  {len(report.parser_notes)} note(s) on wording the parsers miss written to {notes_path}")
     _log("  next: helmet-scraper run --source research")
     return True
 
@@ -261,12 +275,28 @@ def main(argv: list[str] | None = None) -> int:
     models_command.add_argument("--source", action="append", dest="sources", help="source id; repeatable")
     research_command = subcommands.add_parser("research", help="gap tasks for research agents, and adding their findings as leads")
     research_actions = research_command.add_subparsers(dest="action", required=True)
-    tasks_command = research_actions.add_parser("tasks", help="write batches of helmets with missing fields")
-    tasks_command.add_argument("--out", default="private/ai-notes/research/tasks", help="folder for the task files")
-    tasks_command.add_argument("--per-task", type=int, default=20, help="helmets per task file")
+    tasks_command = research_actions.add_parser("tasks", help="write task files for research agents")
+    tasks_command.add_argument(
+        "kind",
+        nargs="?",
+        default="gaps",
+        choices=TASK_KINDS,
+        help="gaps: no official page; quotes: official page with fields unread; weights: FIM or Snell mark, no weight; "
+        "catalog: models an official site sells that the database lacks; discover: new brands per country group",
+    )
+    tasks_command.add_argument("--out", help=f"folder for the task files (default: {DEFAULT_TASKS_DIR}/<kind>)")
+    tasks_command.add_argument("--per-task", type=int, help="helmets, sites or groups per task file")
+    tasks_command.add_argument("--max-tasks", type=int, help="write at most this many task files")
+    tasks_command.add_argument("--groups", help="discover: JSON list of {id, region, markets, examples, certs}")
+    tasks_command.add_argument("--max-per-brand", type=int, help="gaps, quotes, weights: at most this many helmets per brand")
+    tasks_command.add_argument(
+        "--attempted", default=DEFAULT_ATTEMPTED_LEDGER, help="ledger of helmets and sites already given to agents"
+    )
+    tasks_command.add_argument("--include-attempted", action="store_true", help="also hand out what the ledger lists")
     probe_command = research_actions.add_parser("probe", help="fetch pages and print their heading and the values the parsers find")
     probe_command.add_argument("urls", nargs="+", help="page or sitemap URLs")
     probe_command.add_argument("--links", action="store_true", help="also list the page's links on the same site")
+    probe_command.add_argument("--text", action="store_true", help="also print the page text that quotes are matched against")
     targets_command = research_actions.add_parser("targets", help="match a list of models to the database and write task files")
     targets_command.add_argument("file", help="JSON list of {brand, model, type}")
     targets_command.add_argument("--out", default="private/ai-notes/research/top", help="folder for the task files")
@@ -275,6 +305,9 @@ def main(argv: list[str] | None = None) -> int:
     add_command.add_argument("files", nargs="+", help="findings JSON files")
     add_command.add_argument(
         "--disputes", default="private/ai-notes/research/disputes.json", help="where to write reported disagreements"
+    )
+    add_command.add_argument(
+        "--parser-notes", default="private/ai-notes/research/parser_notes.json", help="where to write notes on page wording"
     )
     review_command = subcommands.add_parser("review", help="classify similar model names and rebuild")
     review_command.add_argument("--apply", action="store_true", help="save the automatic decisions to data/overrides")

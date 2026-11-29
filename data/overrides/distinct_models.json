@@ -2779,5 +2779,716 @@
     ],
     "reason": "maker-zeus-tw has a separate page for each; model codes differ (b, h)",
     "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 07"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 07)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "CA312",
+      "CA312S"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (s)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "Open FaceCA-330(L)",
+      "Open FaceCA-330(M)"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (l, m)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "Open FaceCA-330(L)",
+      "Open FaceCA-330(XL)"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (l, xl)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "Open FaceCA-330(M)",
+      "Open FaceCA-330(XL)"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (m, xl)",
+    "auto": true
+  },
+  {
+    "brand": "EVO",
+    "models": [
+      "TA502",
+      "TA502S"
+    ],
+    "reason": "maker-evo-tw has a separate page for each; model codes differ (s)",
+    "auto": true
+  },
+  {
+    "brand": "Nitro",
+    "models": [
+      "F160 DVS",
+      "FA1650 DVS"
+    ],
+    "reason": "maker-nitro-global has a separate page for each; model codes differ (160, 1650, f, fa)",
+    "auto": true
+  },
+  {
+    "brand": "Nitro",
+    "models": [
+      "MX730 DVS",
+      "MX780 DVS"
+    ],
+    "reason": "maker-nitro-global has a separate page for each; model codes differ (730, 780)",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "GLAMSTER 05",
+      "GLAMSTER 06"
+    ],
+    "reason": "maker-shoei-au has a separate page for each; model codes differ (05, 06)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "AS-201A",
+      "AS-208A"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (201, 208)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-1600",
+      "ZS-3100"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (1600, 3100)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-210B",
+      "ZS-210BC"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (b, bc)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-212A",
+      "ZS-212C"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (a, c)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-212A",
+      "ZS-612A"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (212, 612)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-212C",
+      "ZS-219C"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (212, 219)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3010",
+      "ZS-3030"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3010, 3030)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3030",
+      "ZS-3100"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3030, 3100)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3030",
+      "ZS-3300"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3030, 3300)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-3030",
+      "ZS-3500"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (3030, 3500)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-383A",
+      "ZS-388A"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (383, 388)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-383A",
+      "ZS-823A"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (383, 823)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-388A",
+      "ZS-388AH"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (a, ah)",
+    "auto": true
+  },
+  {
+    "brand": "Zeus",
+    "models": [
+      "ZS-612A",
+      "ZS-613A"
+    ],
+    "reason": "maker-zeus-tw has a separate page for each; model codes differ (612, 613)",
+    "auto": true
+  },
+  {
+    "brand": "6D",
+    "models": [
+      "ATR-2",
+      "ATR-2Y"
+    ],
+    "reason": "maker-6d-eu has a separate page for each; model codes differ (y)",
+    "auto": true
+  },
+  {
+    "brand": "Nitro",
+    "models": [
+      "MX780 DVS",
+      "X780S DVS"
+    ],
+    "reason": "maker-nitro-au has a separate page for each; model codes differ (mx, s, x)",
+    "auto": true
+  },
+  {
+    "brand": "Taurus",
+    "models": [
+      "Urban Tracer",
+      "Urban Tracer S"
+    ],
+    "reason": "maker-taurus-br has a separate page for each; model codes differ (s)",
+    "auto": true
+  },
+  {
+    "brand": "X-Lite",
+    "models": [
+      "X-804 RS",
+      "X-804 ST"
+    ],
+    "reason": "maker-x-lite-it has a separate page for each; model codes differ (rs, st)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 02"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 02)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 03"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 03)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 04"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 04)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 06"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 06)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 08"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 08)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 11"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 11)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 12"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 12)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 01",
+      "ASAMA 13"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (01, 13)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 03"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 03)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 04"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 04)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 06"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 06)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 07"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 07)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 08"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 08)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 02",
+      "ASAMA 12"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (02, 12)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 04"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 04)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 06"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 06)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 07"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 07)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 08"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 08)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 03",
+      "ASAMA 13"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (03, 13)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 04",
+      "ASAMA 06"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (04, 06)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 04",
+      "ASAMA 07"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (04, 07)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 04",
+      "ASAMA 08"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (04, 08)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 04",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (04, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 04",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (04, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 06",
+      "ASAMA 07"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (06, 07)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 06",
+      "ASAMA 08"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (06, 08)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 06",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (06, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 06",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (06, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 07",
+      "ASAMA 08"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (07, 08)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 07",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (07, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 07",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (07, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 08",
+      "ASAMA 09"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (08, 09)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 08",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (08, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 09",
+      "ASAMA 10"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (09, 10)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 10",
+      "ASAMA 11"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (10, 11)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 10",
+      "ASAMA 12"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (10, 12)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 10",
+      "ASAMA 13"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (10, 13)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 11",
+      "ASAMA 12"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (11, 12)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 11",
+      "ASAMA 13"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (11, 13)",
+    "auto": true
+  },
+  {
+    "brand": "ASAMA",
+    "models": [
+      "ASAMA 12",
+      "ASAMA 13"
+    ],
+    "reason": "maker-asama-vn has a separate page for each; model codes differ (12, 13)",
+    "auto": true
+  },
+  {
+    "brand": "Bulldog",
+    "models": [
+      "Heli Carbon",
+      "Heli II Carbon"
+    ],
+    "reason": "maker-bulldog-vn has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Tucano Urbano",
+    "models": [
+      "EL'JETTIN 6.0",
+      "EL'METTIN 6.0"
+    ],
+    "reason": "maker-tucano-urbano-eu has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Feture",
+    "models": [
+      "DEREK Ⅲ",
+      "DEREK Ⅳ"
+    ],
+    "reason": "maker-feture-tw has a separate page for each; model codes differ (iv)",
+    "auto": true
+  },
+  {
+    "brand": "Feture",
+    "models": [
+      "JAYNES",
+      "JAYNES Ⅱ"
+    ],
+    "reason": "maker-feture-tw has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Feture",
+    "models": [
+      "LENNON",
+      "LENNON Ⅱ"
+    ],
+    "reason": "maker-feture-tw has a separate page for each; model codes differ (ii)",
+    "auto": true
+  },
+  {
+    "brand": "Feture",
+    "models": [
+      "THOMAS",
+      "THOMAS Ⅱ"
+    ],
+    "reason": "maker-feture-tw has a separate page for each; model codes differ (ii)",
+    "auto": true
   }
 ]

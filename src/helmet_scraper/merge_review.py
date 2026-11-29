@@ -1,5 +1,6 @@
 import json
 import re
+import unicodedata
 from collections import Counter, defaultdict
 from enum import StrEnum
 from itertools import combinations
@@ -77,7 +78,7 @@ def _same_source_signal(first: Helmet, second: Helmet) -> list[str]:
 
 
 def _tokens(model: str) -> Counter[str]:
-    return Counter(TOKEN.findall(LABEL_NOISE.sub(" ", model).casefold()))
+    return Counter(TOKEN.findall(LABEL_NOISE.sub(" ", unicodedata.normalize("NFKC", model)).casefold()))
 
 
 def _is_code_token(token: str) -> bool:

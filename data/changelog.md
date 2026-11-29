@@ -1,5 +1,931 @@
 # Data changelog
 
+## 2026-11-29
+
+**Needs review:** removals below.
+
+### Removed
+- aerostar-amaze-in
+- aerostar-bliss-in
+- aerostar-diva-in
+- aerostar-essex-hit-in
+- aerostar-essex-wave-in
+- aerostar-extreem-in
+- aerostar-forza-in
+- aerostar-golfi-in
+- aerostar-jet-in
+- aerostar-mini-in
+- aerostar-pulse-in
+- aerostar-trigger-in
+- aerostar-trump-in
+- aerostar-unix-in
+- aerostar-x-ton-in
+- scorpion-exo-1400-evo-ii-eu
+
+### Changed
+- scorpion-exo-gt930-transformer-us: type modular -> None
+
+## 2026-11-29
+
+**Needs review:** removals below.
+
+### Added
+- adn-audace-eu
+- adn-cosmo-eu
+- adn-dinoflash-eu
+- adn-duale-eu
+- adn-veloce-eu
+- aerostar-amaze-in
+- aerostar-beat-in
+- aerostar-bliss-in
+- aerostar-dazzle-in
+- aerostar-diva-in
+- aerostar-essex-hit-in
+- aerostar-essex-wave-in
+- aerostar-extreem-in
+- aerostar-forza-in
+- aerostar-golfi-in
+- aerostar-jet-in
+- aerostar-mini-in
+- aerostar-pulse-in
+- aerostar-trigger-in
+- aerostar-trump-in
+- aerostar-x-ton-in
+- aerostar-z-way-in
+- asama-a103-vn
+- asama-a104-plus-vn
+- asama-a105-vn
+- asama-a106-vn
+- asama-a108-vn
+- asama-a109-vn
+- asama-a114-vn
+- asama-a115-vn
+- asama-a116-vn
+- asama-a117-vn
+- asama-a118-vn
+- asama-a152-vn
+- asama-a161-vn
+- asama-a241-vn
+- asama-asama-02-vn
+- asama-asama-03-vn
+- asama-asama-04-vn
+- asama-asama-06-vn
+- asama-asama-08-vn
+- asama-asama-09-vn
+- asama-asama-10-vn
+- asama-asama-11-vn
+- asama-asama-12-vn
+- asama-asama-13-vn
+- bulldog-heli-carbon-vn
+- bulldog-heli-fiberglass-vn
+- bulldog-perro-4u-vn
+- bulldog-perro-4us-vn
+- bulldog-pom-carbon-vn
+- bulldog-pom-ii-vn
+- bulldog-pom-vn
+- bulldog-shiba-vn
+- bulldog-torii-vn
+- falcon-f09-vn
+- falcon-f10-vn
+- falcon-f16-vn
+- falcon-f17-vn
+- falcon-f18-vn
+- falcon-f19-vn
+- falcon-f22-vn
+- falcon-f23-vn
+- feture-andres-tw
+- feture-derek-iv-tw
+- feture-half-moon-tw
+- feture-hank-custom-tw
+- feture-huade-tw
+- feture-jason-tw
+- feture-jaynes-ii-tw
+- feture-jaynes-tw
+- feture-lennon-ii-tw
+- feture-lennon-tw
+- feture-orson-tw
+- feture-raw-tw
+- feture-roy-tw
+- feture-simon-tw
+- feture-sinx-tw
+- feture-steven-custom-tw
+- feture-thomas-ii-tw
+- feture-thomas-tw
+- feture-van-iii-tw
+- moder-jones-tw
+- moder-louise-tw
+- moder-merlin-tw
+- moder-velo-tw
+- moder-yikouyun-tw
+- oumurs-125a
+- oumurs-805
+- oumurs-806
+- speedpit-xx-707-jp
+- tucano-urbano-el-fan-eu
+- tucano-urbano-el-fast-6-0-eu
+- tucano-urbano-el-fresh-6-0-eu
+- tucano-urbano-el-kid-eu
+- tucano-urbano-el-mettin-6-0-eu
+- tucano-urbano-el-pop-eu
+- tucano-urbano-el-top-eu
+- tucano-urbano-maxijet-eu
+
+### Changed
+- acerbis-profile-junior-eu: type None -> off-road
+- aerostar-carbo-plus-in: type None -> modular
+- aerostar-unix-in: -dot, -is_4151
+- alpinestars-s-m7-us: type None -> off-road
+- alpinestars-sm3-us: type None -> off-road
+- alpinestars-sm3-youth-us: type None -> off-road
+- arai-horizon-x-eu: type None -> full-face
+- arai-tx-strada-jp: type None -> full-face
+- arai-vz-ram-jp: type None -> open-face
+- astone-gt-1000f: type None -> full-face
+- axor-retro-moto-x-in: type None -> full-face
+- bell-tx501-us: type None -> open-face
+- beon-b507: type None -> full-face
+- beon-b707: type None -> modular
+- beon-b709: type None -> modular
+- beon-b711: type None -> modular
+- biltwell-395-us: type None -> full-face
+- biltwell-gringo-us: type None -> full-face
+- biltwell-tahoe-us: type None -> open-face
+- bogotto-h271-bt-bluetooth-helmet-eu: type None -> modular
+- bogotto-h271-helmet-eu: type None -> modular
+- cargloss-cfh-hijab-id: type None -> open-face
+- cargloss-cfm-2-id: type None -> open-face
+- cargloss-cfm-id: type None -> open-face
+- cargloss-ns1-id: type None -> full-face
+- cargloss-yrh-hijab-id: type None -> open-face
+- cargloss-yrj-id: type None -> open-face
+- cargloss-yrm-id: type None -> open-face
+- cgm-mad-fibra-eu: type None -> modular
+- cgm-micro-eu: type None -> full-face
+- cgm-mini-eu: type None -> open-face
+- cgm-mud-x-eu: type None -> off-road
+- cgm-pix-vl-eu: type None -> open-face
+- cgm-pix-vs-eu: type None -> open-face
+- cgm-pod-eu: type None -> open-face
+- cgm-riot-eu: type None -> full-face
+- cgm-rna-carbon-eu: type None -> open-face
+- cgm-rna-eu: type None -> open-face
+- cgm-rna-fibra-eu: type None -> open-face
+- cgm-rna-gt-eu: type None -> open-face
+- cgm-smart-eu: type None -> open-face
+- daytona-helmets-c6-pro-us: type None -> modular
+- daytona-helmets-cruiser-us: type None -> open-face
+- daytona-helmets-glide-us: type None -> modular
+- daytona-helmets-legacy-us: type None -> modular
+- daytona-helmets-skull-cap-us: type None -> open-face
+- daytona-helmets-tactic-us: type None -> off-road
+- falcon-f24-vn: type None -> open-face
+- falcon-f25-vn: type None -> open-face
+- fox-racing-v3-us: type None -> off-road
+- fox-racing-youth-v3-us: type None -> off-road
+- gmax-of-87-us: type None -> open-face
+- grs-a908: type None -> full-face
+- grs-e8: type None -> open-face
+- grs-ga303: type None -> full-face
+- grs-gp656: type None -> modular
+- hjc-i101-eu: type None -> adventure
+- hjc-i20-us: type None -> open-face
+- hjc-i20n-eu: type None -> open-face
+- hjc-i20n-us: type None -> open-face
+- hjc-i30-us: type None -> open-face
+- hjc-i41-eu: type None -> open-face
+- hjc-i50-us: type None -> off-road
+- hjc-rpha-31-eu: type None -> open-face
+- hjc-rpha-31-us: type None -> open-face
+- icon-elsinore-us: type None -> modular
+- icon-threshold-us: type None -> modular
+- index-lady-jr-th: type None -> open-face
+- index-zyra-jr-th: type None -> full-face
+- kabuto-aeroblade-f-mips-us: type None -> full-face
+- kabuto-geosys-gt-mips-us: type None -> adventure
+- kenny-targa-eu: type None -> full-face
+- ls2-kid: type None -> full-face
+- marushin-m-312-eu: type None -> modular
+- marushin-m-612-tarent-eu: type None -> modular
+- marushin-m-929-goja-eu: type None -> full-face
+- marushin-m-969-zodiac-eu: type None -> full-face
+- marushin-rs3-eu: type None -> full-face
+- mt-atom-2-sv-eu: type None -> modular
+- mt-thunder-4-sv-eu: type None -> full-face
+- mt-viale-sv-s-eu: type None -> open-face
+- nexx-x-g30-eu: +ccc, +dot, +gb_811, +nbr_7471; type None -> open-face
+- nexx-y-10-eu: +dot, +nbr_7471; type None -> open-face
+- nolan-n20-2-eu: type None -> open-face
+- nolan-n40-5-06-eu: type None -> open-face
+- nolan-n40-6-eu: type None -> open-face
+- nolan-n60-6-eu: type None -> full-face
+- norisk-flow-br: type None -> full-face
+- norisk-rock-tactical-br: type None -> full-face
+- norisk-v8-br: type None -> full-face
+- nos-ns-11c-carbon-eu: +ece_22_05
+- nos-ns-15c-carbon-eu: +ece_22_05
+- nzi-hopper-eu: type None -> open-face
+- nzi-mad-carbon-eu: type None -> off-road
+- nzi-magma-eu: type None -> open-face
+- nzi-minimod-eu: type None -> modular
+- nzi-pasarela-agatha-ruiz-de-la-prada-eu: type None -> open-face
+- nzi-revival-eu: type None -> full-face
+- nzi-ringway-2-eu: type None -> open-face
+- nzi-single-jr-eu: type None -> open-face
+- nzi-trendy-2-eu: type None -> full-face
+- nzi-trendy-3-stream-eu: type None -> full-face
+- nzi-wake-eu: type None -> full-face
+- oumurs-361s: +dot, +ece_22_06
+- roof-boxxer-2-carbon-eu: type None -> modular
+- roof-desmo-3-carbon-eu: type None -> modular
+- roof-djagger-eu: type None -> full-face
+- roof-ro200-carbon-eu: type None -> full-face
+- roof-ro200-eu: type None -> full-face
+- roof-ro200-s-carbon-eu: type None -> full-face
+- roof-ro200-s-eu: type None -> full-face
+- roof-roadster-eu: type None -> open-face
+- roof-wisper-carbon-eu: type None -> open-face
+- ruroc-carbon-eu: type None -> full-face
+- ruroc-eox-2-0-eu: type None -> full-face
+- ruroc-street-eu: type None -> full-face
+- ruroc-track-eu: type None -> full-face
+- schuberth-c5-carbon-eu: type None -> modular
+- schuberth-c5-carbon-us: type None -> modular
+- schuberth-e1-us: type None -> modular
+- schuberth-m1-pro-eu: type None -> open-face
+- schuberth-m1-pro-us: type None -> open-face
+- schuberth-s3-us: type None -> full-face
+- scorpion-exo-eclipse-carbon-us: type None -> full-face
+- scorpion-exo-gt-sp-air-carbon-eu: type None -> full-face
+- scorpion-exo-gt930-transformer-us: type None -> modular
+- scorpion-exo-jnr-air-eu: type None -> full-face
+- scorpion-exo-r1-air-carbon-us: type None -> full-face
+- scorpion-exo-r1-air-onyx-carbon-us: type None -> full-face
+- scorpion-exo-r1-evo-ii-air-eu: type None -> full-face
+- scorpion-exo-r1-evo-ii-carbon-air-eu: type None -> full-face
+- scorpion-exo-r1-evo-ii-onyx-carbon-air-eu: type None -> full-face
+- scorpion-exo-r1-evo-onyx-carbon-air-eu: type None -> full-face
+- scorpion-exo-r330-us: type None -> full-face
+- scorpion-exo-t530-us: type None -> full-face
+- scorpion-exo-t530i-led-us: type None -> full-face
+- sedici-duale-us: type None -> adventure
+- sedici-strada-2-us: type None -> full-face
+- shark-oxo-dark-shadow-gun-silver-eu: type None -> modular
+- shark-oxo-dashed-white-anthracite-red-eu: type None -> modular
+- shark-oxo-gang-white-anthracite-silver-eu: type None -> modular
+- shark-oxo-mekarium-blue-chrom-orange-eu: type None -> modular
+- shark-oxo-ready-black-blue-red-eu: type None -> modular
+- shark-oxo-rydger-black-white-red-eu: type None -> modular
+- shark-oxo-sikter-black-chrome-silver-eu: type None -> modular
+- shark-oxo-sp-lyne-white-silver-silver-eu: type None -> modular
+- shark-oxo-speed-tech-silver-white-black-eu: type None -> modular
+- shark-race-r-pro-gp-06-blank-carbon-red-eu: type None -> full-face
+- shark-skwal-i3-blank-sp-black-anthracite-red-eu: type None -> full-face
+- soman-kt67-cn: type None -> open-face
+- soman-m11-cn: type None -> off-road
+- soman-m7-cn: type None -> off-road
+- soman-m8-cn: type None -> off-road
+- soman-sm523-cn: type None -> open-face
+- soman-sm955-cn: type None -> modular
+- soman-sm960-cn: type None -> full-face
+- soman-sm961-s-cn: type None -> full-face
+- soman-sm968-cn: type None -> full-face
+- soman-taiko-cn: type None -> full-face
+- soman-x7-cn: type None -> full-face
+- stormer-sun-2-0-eu: type None -> open-face
+- stormer-sun-evo-2-0-eu: type None -> open-face
+- studds-ray-in: type None -> open-face
+- studds-ray-super-in: type None -> open-face
+- studds-thunder-in: type None -> full-face
+- studds-trooper-in: type None -> modular
+- studds-urban-dame-in: type None -> open-face
+- studds-urban-in: type None -> open-face
+- studds-urban-super-in: type None -> open-face
+- studds-vogue-eco-in: type None -> open-face
+- studds-vogue-in: type None -> open-face
+- taurus-joy23-br: type None -> open-face
+- taurus-joy23-by-taurus-br: type None -> open-face
+- taurus-joy23-mototaxi-br: type None -> open-face
+- taurus-joy23-street-br: type None -> open-face
+- taurus-joy23-strike-br: type None -> full-face
+- taurus-san-marino-classic-br: type None -> full-face
+- taurus-san-marino-femme-br: type None -> full-face
+- taurus-san-marino-grafic-br: type None -> full-face
+- taurus-san-marino-mototaxi-br: type None -> full-face
+- taurus-th7-br: type None -> full-face
+- taurus-urban-bigbore-s-br: type None -> full-face
+- taurus-urban-cafe-racer-br: type None -> full-face
+- taurus-urban-desperado-br: type None -> full-face
+- taurus-urban-tracer-br: type None -> open-face
+- taurus-urban-tracer-s-br: type None -> open-face
+- vega-crux-in: type None -> modular
+- vega-spike-in: type None -> modular
+- vega-turbo-in: type None -> full-face
+- x-lite-x-1005-eu: type None -> modular
+- x-lite-x-804-eu: type None -> full-face
+- x-lite-x-804-rs-eu: type None -> full-face
+- x-lite-x-904-eu: type None -> full-face
+- yamaha-max-th: type None -> open-face
+- yamaha-xsr-th: type None -> full-face
+- zeus-as-201a-tw: type None -> open-face
+- zeus-as-208a-tw: type None -> open-face
+
+## 2026-11-29
+
+**Needs review:** removals below.
+
+### Added
+- 6d-atr-1-eu
+- 6d-atr-2y-eu
+- 6d-atr-3y-eu
+- 6d-ats-1r-eu
+- agv-ax9-au
+- agv-compact-st-au
+- agv-irides-au
+- agv-k1-au
+- agv-k1-s-au
+- agv-k3-au
+- agv-k5-jet-au
+- agv-k5-jet-evo-au
+- agv-k5-s-au
+- agv-k6-s-au
+- agv-k7-au
+- agv-pista-gp-rr-au
+- agv-sportmodular-au
+- agv-streetmodular-au
+- arai-astro-gx-jp
+- arai-classic-air-jp
+- arai-hyper-t-jp
+- arai-rapide-neo-jp
+- arai-rx-7x-jp
+- arai-tour-cross-v-jp
+- arai-tx-strada-jp
+- arai-vz-ram-jp
+- arai-x-snc-jp
+- arai-xd-jp
+- cargloss-sircon-id
+- kabuto-aeroblade-f-mips-us
+- kabuto-geosys-gt-mips-us
+- nitro-f160-dvs-au
+- nitro-f920-dvs-au
+- nitro-fa1650-dvs-au
+- nitro-mx502-au
+- nitro-mx700-au
+- nitro-mx710-au
+- nitro-mx730-au
+- nitro-mx760-au
+- nitro-mx780-dvs-au
+- nitro-n501-dvs-au
+- nitro-n670-au
+- nitro-n700-au
+- nitro-n802-au
+- nitro-n915-dvs-au
+- nitro-nz302-au
+- nitro-x100-au
+- nitro-x582-au
+- nitro-x606v-au
+- nitro-x780-jet-dvs-au
+- nitro-x780s-dvs-au
+- nitro-youth-n2300-au
+- ogk-kabuto-kamui-5-jp
+- shoei-j-force-iv
+- taurus-joy23-br
+- taurus-joy23-by-taurus-br
+- taurus-joy23-mototaxi-br
+- taurus-joy23-street-br
+- taurus-joy23-strike-br
+- taurus-san-marino-classic-br
+- taurus-san-marino-femme-br
+- taurus-san-marino-grafic-br
+- taurus-san-marino-mototaxi-br
+- taurus-th7-br
+- taurus-urban-bigbore-s-br
+- taurus-urban-cafe-racer-br
+- taurus-urban-desperado-br
+- taurus-urban-tracer-br
+- taurus-urban-tracer-s-br
+- taurus-wind-v3-femme-br
+- taurus-wind-v3-tecno-br
+- taurus-wind-visor-femme-br
+- taurus-zarref-classic-br
+- taurus-zarref-grafic-br
+- wins-bullet-jp
+- x-lite-x-804-rs-eu
+- x-lite-x-804-st-eu
+
+### Removed
+- nitro-f160-dvs
+- nitro-f920-dvs
+- nitro-fa1650-dvs
+- nitro-mx700
+- nitro-mx760
+- nitro-mx780-dvs
+- nitro-n501-dvs
+- nitro-n670
+- nitro-n700
+- nitro-n802
+- nitro-x100
+- nitro-x582
+- nitro-x606v
+
+### Changed
+- astone-gt-1000f: +jis_t_8133
+- gmax-gm-49y-us: type off-road -> full-face
+- zeus-zs-3010-tw: +jis_t_8133
+- zeus-zs-3100-tw: +jis_t_8133
+- zeus-zs-827-tw: +jis_t_8133
+- zeus-zs-828-tw: +jis_t_8133
+
+## 2026-11-29
+
+**Needs review:** removals below.
+
+### Added
+- adn-mojito-eu
+- adn-spritz-eu
+- adn-stelvio-eu
+- aerostar-axter-in
+- aerostar-blaze-in
+- aerostar-carbo-plus-in
+- aerostar-curvy-in
+- aerostar-evo-in
+- aerostar-roadies-in
+- aerostar-unix-in
+- aerostar-zeal-in
+- asama-a312-paradox-vn
+- asama-a317-esprinta-vn-vn
+- asama-asama-01-vn
+- asama-asama-07-vn
+- astone-dj14
+- bell-lithium-flip-eu
+- bell-lithium-nova-eu
+- bell-magnum-eu
+- bell-moto-3-classic-eu
+- bell-tx-501-eu
+- bell-youth-mx-10-mips-eu
+- bulldog-corgi-vn
+- bulldog-dogo-vn
+- bulldog-heli-ii-carbon-vn
+- bulldog-husky-vn
+- bulldog-pug-vn
+- davida-speedster-v4-eu
+- evo-b02-tw
+- evo-ca-025-half-style-tw
+- evo-ca107-tw
+- evo-ca108-tw
+- evo-ca312s-tw
+- evo-open-faceca-330-l-tw
+- evo-open-faceca-330-m-tw
+- evo-open-faceca-330-xl-tw
+- evo-ta502-tw
+- evo-ta502s-tw
+- falcon-f08-vn
+- falcon-f11-vn
+- falcon-f24-vn
+- falcon-f25-vn
+- feture-derek-iii-tw
+- feture-goden-custom-tw
+- feture-van-iv-tw
+- grs-ga303
+- ls2-advant-x-us
+- ls2-assault-iii-us
+- ls2-bagger-us
+- ls2-blaze-ii-us
+- ls2-centric-us
+- ls2-copter-us
+- ls2-coz-us
+- ls2-gate-ii-us
+- ls2-gate-youth-us
+- ls2-horizon-ii-us
+- ls2-rebellion-us
+- ls2-subverter-evo-us
+- ls2-x-force-carbon-us
+- m2r-bb-200-tw
+- m2r-bb-300-tw
+- m2r-cx-1-tw
+- m2r-fr-2-tw
+- m2r-m390sp-tw
+- m2r-m700-tw
+- m2r-mo-2-tw
+- m2r-mo-3-tw
+- m2r-mx-2-sv-tw
+- m2r-st-303-tw
+- m2r-x4-5-tw
+- m2r-xr-5-sp-tw
+- moder-aron-tw
+- moder-belle-tw
+- moder-mar2ina-tw
+- moder-morendi-tw
+- nitro-f160-dvs
+- nitro-f920-dvs
+- nitro-fa1650-dvs
+- nitro-mx502-retro
+- nitro-mx700
+- nitro-mx710-shard-ii
+- nitro-mx730-dvs
+- nitro-mx760
+- nitro-mx780-dvs
+- nitro-n501-dvs
+- nitro-n670
+- nitro-n700
+- nitro-n802
+- nitro-x100
+- nitro-x582
+- nitro-x606v
+- oumurs-361s
+- shoei-glamster-05-au
+- shoei-neotec-3-au
+- tucano-urbano-el-jettin-6-0-eu
+- tucano-urbano-fastflip-eu
+- tucano-urbano-hyperlink-eu
+- yamaha-fazzio-2025-th
+- yamaha-fazzio-2026-th
+- yamaha-max-th
+- yamaha-xsr-th
+- zeus-as-108s-tw
+- zeus-as-201a-tw
+- zeus-as-208a-tw
+- zeus-zr-a-tw
+- zeus-zr-b-tw
+- zeus-zr-c-tw
+- zeus-zr-d-tw
+- zeus-zs-108mea-tw
+- zeus-zs-1600-tw
+- zeus-zs-1800b-tw
+- zeus-zs-2000c-tw
+- zeus-zs-210bc-tw
+- zeus-zs-212a-tw
+- zeus-zs-212c-tw
+- zeus-zs-213-tw
+- zeus-zs-215e-tw
+- zeus-zs-229b-tw
+- zeus-zs-3030-tw
+- zeus-zs-3050da-tw
+- zeus-zs-309b-tw
+- zeus-zs-380fa-tw
+- zeus-zs-382c-tw
+- zeus-zs-383a-tw
+- zeus-zs-388a-tw
+- zeus-zs-388ah-tw
+- zeus-zs-391-tw
+- zeus-zs-396-tw
+- zeus-zs-612a-tw
+- zeus-zs-631-tw
+- zeus-zs-811-tw
+
+### Removed
+- grs-ga-303
+
+### Changed
+- acerbis-firstway-2-0-eu: type None -> open-face
+- acerbis-krapon-eu: type None -> full-face
+- acerbis-linear-eu: type None -> off-road
+- acerbis-rider-eu: type None -> modular
+- acerbis-serel-eu: type None -> modular
+- acerbis-skodela-eu: type None -> open-face
+- acerbis-t711-eu: type None -> off-road
+- acerbis-tarmak-eu: type None -> full-face
+- acerbis-tarmak-x-eu: type None -> full-face
+- acerbis-x-track-eu: type None -> off-road
+- acerbis-x-way-eu: type None -> full-face
+- agv-k3-us: type None -> full-face
+- agv-tourmodular-us: type None -> modular
+- airoh-h-21-eu: type None -> open-face
+- airoh-helyos-eu: type None -> open-face
+- airoh-j-110-eu: type None -> modular
+- airoh-mathisse-ii-eu: type None -> modular
+- airoh-strycker-us: type None -> off-road
+- astone-gt-1000f: +cns_2396
+- bell-custom-500-carbon-us: type None -> open-face
+- bell-moto-10-mips-us: type None -> off-road
+- bell-moto-9-youth-mips-us: type None -> off-road
+- bell-qualifier-forced-air-us: type None -> adventure
+- caberg-drift-evo-ii-eu: type None -> full-face
+- caberg-duke-x-eu: type None -> modular
+- caberg-flyon-ii-eu: type None -> open-face
+- caberg-freeride-x-eu: type None -> open-face
+- caberg-ghost-x-eu: type None -> open-face
+- caberg-gladio-eu: type None -> full-face
+- caberg-gp-carbon-eu: type None -> full-face
+- caberg-horus-x-eu: type None -> modular
+- caberg-levo-x-eu: type None -> modular
+- caberg-riviera-v4-x-eu: type None -> open-face
+- caberg-roxter-eu: type None -> full-face
+- caberg-soho-eu: type None -> open-face
+- caberg-tanami-eu: type None -> full-face
+- caberg-tourmax-x-eu: type None -> modular
+- cgm-avent-carbon-eu: type None -> full-face
+- cgm-avent-fibra-eu: type None -> full-face
+- cgm-blast-eu: type None -> full-face
+- cgm-c-max-eu: type None -> modular
+- cgm-dual-eu: type None -> adventure
+- cgm-falcon-eu: type None -> modular
+- cgm-flo-vl-eu: type None -> open-face
+- cgm-flo-vs-eu: type None -> open-face
+- cgm-halo-eu: type None -> open-face
+- cgm-ipe-dv-eu: type None -> open-face
+- cgm-ipe-mv-eu: type None -> open-face
+- cgm-luke-eu: type None -> open-face
+- cgm-mad-carbon-eu: type None -> modular
+- cms-helmets-xrds-2-0-eu: type None -> adventure
+- ego-e-20-vn: type None -> open-face
+- ego-e-21-vn: type None -> open-face
+- ego-e-22-vn: type None -> open-face
+- ego-e-23-vn: type None -> open-face
+- ego-e-24-vn: type None -> open-face
+- ego-e-25-vn: type None -> open-face
+- evo-ca002-tw: type None -> open-face
+- evo-ca003-tw: type None -> open-face
+- evo-ca110-tw: type None -> open-face
+- evo-ca112-tw: type None -> open-face
+- evo-ca116-tw: type None -> open-face
+- evo-ca122-tw: type None -> open-face
+- evo-ca302-tw: type None -> open-face
+- evo-ca310-tw: type None -> open-face
+- evo-ca312-tw: type None -> open-face
+- evo-ca335-tw: type None -> open-face
+- evo-ca503-tw: type None -> full-face
+- evo-ca839-tw: +cns_2396; type None -> open-face
+- evo-ca891-tw: +cns_2396; type None -> full-face
+- evo-ca935-tw: +cns_2396; type None -> open-face
+- evo-ca961-tw: type None -> full-face
+- evo-ca965-tw: +cns_2396
+- evo-ca969-tw: type None -> full-face
+- evo-demon-slayer-kimetsu-no-yaiba-tw: type None -> open-face
+- evo-jb200-tw: type None -> open-face
+- evo-jb700-tw: type None -> open-face
+- evo-snow-helmet-for-large-head-tw: type None -> open-face
+- givi-50-x-eu: type None -> full-face
+- givi-50-z-eu: type None -> full-face
+- gmax-ff-18-us: type None -> full-face
+- gmax-ff-49-us: type None -> full-face
+- gmax-gm-49y-us: type full-face -> off-road
+- gp-5-233-tw: +cns_2396
+- gp-5-235-tw: +cns_2396
+- gp-5-615-r-tw: +cns_2396
+- gp-5-673-tw: +cns_2396; type None -> modular
+- gp-5-682-tw: +cns_2396; type None -> full-face
+- gp-5-683-tw: +cns_2396; type None -> full-face
+- gp-5-721-tw: +cns_2396; type None -> full-face
+- gp-5-723-tw: +cns_2396; type None -> full-face
+- gp-5-725-tw: +cns_2396; type None -> full-face
+- gp-5-726-tw: +cns_2396; type None -> full-face
+- gp-5-728-tw: +cns_2396; type None -> full-face
+- gp-5-757-tw: +cns_2396; type None -> full-face
+- gp-5-768-tw: +cns_2396; type None -> full-face
+- grs-a-801: type None -> full-face
+- grs-a106: type None -> open-face
+- grs-a27: type None -> open-face
+- grs-a649: type None -> open-face
+- grs-a719: type None -> open-face
+- grs-a780: type None -> open-face
+- grs-ga-332: type None -> full-face
+- hjc-c20-us: type None -> open-face
+- hjc-c50-eu: type None -> off-road
+- hjc-c50-us: type None -> off-road
+- hjc-c80-us: type None -> modular
+- hjc-c92-eu: type None -> modular
+- hjc-f100-us: type None -> modular
+- hjc-i100-us: type None -> modular
+- index-411-th: type None -> full-face
+- index-811-th: type None -> full-face
+- index-astro-th: type None -> open-face
+- index-big-1-th: type None -> full-face
+- index-lady-th: type None -> open-face
+- index-monza-th: type None -> open-face
+- index-tesla-th: type None -> open-face
+- index-titan-ix-th: type None -> open-face
+- index-titan-new-th: type None -> open-face
+- index-xtr-th: type None -> off-road
+- index-zyra-th: type None -> full-face
+- ixs-ixs868-sv-eu: type None -> open-face
+- ixs-ixs912-sv-1-0-eu: type None -> full-face
+- ixs-venture-1-0-eu: type None -> modular
+- ls2-advant-ii: type None -> modular
+- ls2-airflow-ii: type None -> open-face
+- ls2-bob-ii: type None -> open-face
+- ls2-bob-ii-carbon: type None -> open-face
+- ls2-challenger-ii: type None -> full-face
+- ls2-classy: type None -> open-face
+- ls2-copter-ii: type None -> open-face
+- ls2-dragon: type None -> full-face
+- ls2-drifter: type None -> open-face
+- ls2-explorer: type None -> adventure
+- ls2-explorer-carbon: type None -> adventure
+- ls2-fast-evo-ii-mini: type None -> off-road
+- ls2-fast-ii: type None -> off-road
+- ls2-funny-ii: type None -> open-face
+- ls2-infinity-ii: type None -> open-face
+- ls2-infinity-ii-carbon: type None -> open-face
+- ls2-pioneer-ii: type None -> adventure
+- ls2-rapid-iii: type None -> full-face
+- ls2-scope-ii: type None -> modular
+- ls2-sphere-ii: type None -> open-face
+- ls2-sphere-lux-ii: type None -> open-face
+- ls2-spitfire-ii: type None -> open-face
+- ls2-storm-iii: type None -> full-face
+- ls2-stream-ii: type None -> full-face
+- ls2-strobe-ii: type None -> modular
+- ls2-subverter-evo-ii: type None -> off-road
+- ls2-thunder-gp-aero: type None -> full-face
+- ls2-vector-ii: type None -> full-face
+- ls2-vector-ii-carbon: type None -> full-face
+- ls2-verso-ii: type None -> open-face
+- ls2-x-force: type None -> off-road
+- m2r-f-7-tw: +cns_2396; type None -> full-face
+- m2r-j-5-tw: +cns_2396; type None -> open-face
+- m2r-j-7-tw: +cns_2396; type None -> open-face
+- m2r-j-x-tw: +cns_2396; type None -> open-face
+- m2r-ox-3-tw: +cns_2396; type None -> modular
+- m2r-vo-1-tw: +cns_2396; type None -> open-face
+- marushin-889-comfort-eu: type None -> full-face
+- marushin-999-rs-comfort-eu: type None -> full-face
+- marushin-c-159-terra-eu: type None -> open-face
+- marushin-c-600-eu: type None -> open-face
+- marushin-c-609-rider-eu: type None -> open-face
+- marushin-c-650-rebel-eu: type None -> open-face
+- marushin-c-699-eu: type None -> open-face
+- marushin-c-729-tornado-eu: type None -> open-face
+- marushin-c-759-squadron-eu: type None -> off-road
+- marushin-m-299-conqueror-eu: type None -> full-face
+- marushin-m-299-tempo-4-eu: type None -> full-face
+- norisk-city-br: type None -> open-face
+- norisk-downtown-ii-br: type None -> open-face
+- nos-ns-1-eu: type None -> open-face
+- nos-ns-10-eu: type None -> full-face
+- nos-ns-11c-carbon-eu: type None -> full-face
+- nos-ns-15c-carbon-eu: type None -> modular
+- nos-ns-1c-carbon-eu: type None -> open-face
+- nos-ns-2-eu: type None -> open-face
+- nos-ns-6-eu: type None -> full-face
+- nzi-art-eu: type None -> open-face
+- nzi-bambino-eu: type None -> open-face
+- nzi-capital-vision-eu: type None -> open-face
+- nzi-cityan-eu: type None -> open-face
+- nzi-civic-stream-eu: type None -> open-face
+- nzi-combi-2-eu: type None -> modular
+- nzi-combi-3-eu: type None -> modular
+- real-eurega-th: type None -> off-road
+- roof-bamboo-eu: type None -> open-face
+- roof-boxer-alpha-eu: type None -> modular
+- royal-m01-vn: type None -> open-face
+- royal-m02-vn: type None -> full-face
+- royal-m103-vn: type None -> open-face
+- royal-m103k-vn: type None -> open-face
+- royal-m125k-vn: type None -> open-face
+- royal-m134c-vn: type None -> open-face
+- royal-m136-vn: type None -> full-face
+- royal-m138b-vn: type None -> full-face
+- royal-m139-lux-vn: type None -> open-face
+- royal-m139-vn: type None -> open-face
+- royal-m162-vn: type None -> open-face
+- royal-m162k-vn: type None -> open-face
+- royal-m163k-vn: type None -> open-face
+- royal-m163lt-vn: type None -> open-face
+- royal-m179-vn: type None -> modular
+- royal-m189-vn: type None -> open-face
+- royal-m189k-vn: type None -> open-face
+- royal-m199-vn: type None -> open-face
+- royal-m20c-vn: type None -> open-face
+- royal-m20k-vn: type None -> open-face
+- royal-m20ka-vn: type None -> open-face
+- royal-m239-vn: type None -> open-face
+- royal-m258k-vn: type None -> open-face
+- royal-m266-vn: type None -> full-face
+- royal-m268-vn: type None -> open-face
+- royal-m269-vn: type None -> open-face
+- royal-m29-vn: type None -> open-face
+- royal-m297k-vn: type None -> open-face
+- royal-m297lt-vn: type None -> open-face
+- royal-m298-vn: type None -> open-face
+- royal-m298k-vn: type None -> open-face
+- royal-m299-vn: type None -> open-face
+- royal-m339-vn: type None -> open-face
+- royal-m366-vn: type None -> full-face
+- royal-m368-vn: type None -> open-face
+- royal-m368k-vn: type None -> open-face
+- royal-m369-vn: type None -> open-face
+- royal-m379-vn: type None -> open-face
+- royal-m379a-vn: type None -> open-face
+- royal-m379b-vn: type None -> open-face
+- royal-m38-vn: type None -> open-face
+- royal-m39-vn: type None -> open-face
+- royal-m399k-vn: type None -> open-face
+- royal-m568-vn: type None -> open-face
+- royal-m579k-vn: type None -> open-face
+- royal-m579lt-vn: type None -> open-face
+- royal-m66-vn: type None -> full-face
+- royal-m68-vn: type None -> open-face
+- royal-m69-vn: type None -> open-face
+- royal-m777-vn: type None -> open-face
+- royal-m777k-vn: type None -> open-face
+- royal-m778-vn: type None -> open-face
+- royal-m787-vn: type None -> open-face
+- royal-m79-vn: type None -> full-face
+- royal-m88-vn: type None -> open-face
+- royal-m89k-vn: type None -> open-face
+- royal-mu-bao-hiem-royal-m239-lux-vn: type None -> open-face
+- royal-ol20-vn: type None -> open-face
+- royal-ol20k-vn: type None -> open-face
+- scorpion-adf-9000-air-eu: -dot
+- scorpion-adx-2-eu: type None -> modular
+- scorpion-belfast-ii-carbon-eu: type None -> open-face
+- scorpion-belfast-ii-eu: type None -> open-face
+- scorpion-belfast-ii-onyx-carbon-eu: type None -> open-face
+- scorpion-covert-fx-eu: type None -> full-face
+- scorpion-exo-1400-evo-ii-eu: -dot
+- scorpion-exo-1500-air-eu: type None -> full-face
+- scorpion-exo-1500-carbon-air-eu: type None -> full-face
+- scorpion-exo-1500-onyx-carbon-air-eu: type None -> full-face
+- scorpion-exo-230-eu: type None -> open-face
+- scorpion-exo-530-air-eu: type None -> full-face
+- scorpion-exo-530i-air-eu: type None -> full-face
+- scorpion-exo-city-ii-eu: type None -> open-face
+- scorpion-exo-combat-ii-eu: type None -> open-face
+- shaft-sh-212-co: type None -> open-face
+- shaft-sh-226-gt-co: type None -> open-face
+- shaft-sh-226-sp-co: type None -> open-face
+- shaft-sh-227-trial-co: type None -> open-face
+- shaft-sh-239-jp-co: type None -> open-face
+- shaft-sh-246-sp-co: type None -> open-face
+- shaft-sh-3540-dv-co: type None -> modular
+- shaft-sh-3610-dv-co: type None -> modular
+- shaft-sh-3820-sp-co: type None -> modular
+- shaft-sh-pro-240-dv-co: type None -> open-face
+- shaft-sh-pro-4000-dv-evo-co: type None -> modular
+- shaft-shpro-343-dv-co: type None -> open-face
+- shaft-shpro-4160-co: type None -> modular
+- shaft-shpro-4180-dv-co: type None -> modular
+- shaft-shpro-4200-dv-co: type None -> modular
+- shark-oxo-blank-gun-metal-eu: type None -> modular
+- shoei-hornet-adv-06-eu: type None -> off-road
+- shoei-j-cruise-3-eu: type None -> open-face
+- shoei-j-cruise-3-us: type None -> open-face
+- shoei-jo2-eu: type None -> open-face
+- shoei-vfx-wr-06-eu: type None -> off-road
+- sol-gmax-ff-18-tw: +cns_2396; type None -> full-face
+- sol-gmax-of-77-tw: +cns_2396; type None -> open-face
+- sol-sf-2-tw: +cns_2396; type None -> full-face
+- sol-sf-2m-tw: +cns_2396; type None -> full-face
+- sol-sf-7-tw: +cns_2396; type None -> full-face
+- sol-sm-3-tw: +cns_2396; type None -> modular
+- sol-sm-6p-tw: +cns_2396; type None -> modular
+- sol-so-12-tw: +cns_2396; type None -> open-face
+- sol-so-14-tw: +cns_2396; type None -> open-face
+- sol-so-7-tw: +cns_2396; type None -> open-face
+- sol-so-7e-tw: +cns_2396; type None -> open-face
+- sol-so-xp-tw: +cns_2396; type None -> open-face
+- stormer-aura-eu: type None -> open-face
+- stormer-blaster-eu: type None -> full-face
+- stormer-blow-eu: type None -> modular
+- stormer-clyde-eu: type None -> open-face
+- stormer-crusher-eu: type None -> modular
+- stormer-history-eu: type None -> full-face
+- stormer-mind-eu: type None -> open-face
+- stormer-quartz-eu: type None -> open-face
+- stormer-ride-eu: type None -> open-face
+- stormer-rival-eu: type None -> open-face
+- stormer-run-eu: type None -> open-face
+- stormer-spark-eu: type None -> modular
+- stormer-spin-evo-eu: type None -> modular
+- stormer-strike-eu: type None -> full-face
+- studds-chrome-elite-in: type None -> full-face
+- studds-crest-eco-in: type None -> full-face
+- studds-cub-in: type None -> open-face
+- studds-drifter-in: type None -> full-face
+- studds-femm-super-540-in: type None -> open-face
+- studds-jade-in: type None -> full-face
+- studds-jetstar-classic-in: type None -> open-face
+- studds-marshall-in: type None -> open-face
+- studds-marshall-kids-in: type None -> open-face
+- studds-ninja-elite-super-in: type None -> modular
+- studds-raider-in: type None -> full-face
+- studds-raider-street-in: type None -> full-face
+- zeus-zs-1200e-tw: +cns_2396; type None -> full-face
+- zeus-zs-1200h-tw: +cns_2396; type None -> full-face
+- zeus-zs-202fb-tw: +cns_2396; type None -> open-face
+- zeus-zs-210b-tw: +cns_2396; type None -> open-face
+- zeus-zs-218-tw: +cns_2396; type None -> open-face
+- zeus-zs-219c-tw: +cns_2396; type None -> open-face
+- zeus-zs-3010-tw: +cns_2396; type None -> modular
+- zeus-zs-3100-tw: +cns_2396; type None -> modular
+- zeus-zs-3300-tw: +cns_2396; type None -> modular
+- zeus-zs-3500-tw: +cns_2396; type None -> modular
+- zeus-zs-609-tw: +cns_2396; type None -> open-face
+- zeus-zs-611e-tw: +cns_2396; type None -> open-face
+- zeus-zs-611f-tw: +cns_2396; type None -> open-face
+- zeus-zs-613a-tw: +cns_2396; type None -> open-face
+- zeus-zs-613b-tw: +cns_2396; type None -> open-face
+- zeus-zs-613h-tw: +cns_2396; type None -> open-face
+- zeus-zs-625-tw: +cns_2396; type None -> open-face
+- zeus-zs-630-tw: +cns_2396; type None -> open-face
+- zeus-zs-806f-tw: +cns_2396; type None -> full-face
+- zeus-zs-821-tw: +cns_2396; type None -> full-face
+- zeus-zs-823a-tw: +cns_2396; type None -> full-face
+- zeus-zs-826-tw: +cns_2396; type None -> full-face
+- zeus-zs-827-tw: +cns_2396; type None -> full-face
+- zeus-zs-828-tw: +cns_2396; type None -> full-face
+- zeus-zs-837b-tw: +cns_2396; type None -> full-face
+
 ## 2026-11-28
 
 **Needs review:** removals below.

@@ -9,6 +9,7 @@ from pathlib import Path
 from pydantic import BaseModel, ValidationError
 
 from helmet_scraper.fileio import write_bytes_atomic
+from helmet_scraper.pdf_text import is_pdf, pdf_as_html
 
 INDEX_FILENAME = "index.jsonl"
 
@@ -67,6 +68,8 @@ class SnapshotStore:
 
     def read_text(self, snapshot: Snapshot) -> str:
         body = self.read_body(snapshot)
+        if is_pdf(body, snapshot.content_type):
+            return pdf_as_html(body)
         try:
             return body.decode("utf-8")
         except UnicodeDecodeError:

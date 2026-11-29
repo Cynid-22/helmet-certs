@@ -6,6 +6,7 @@ from xml.etree import ElementTree
 
 from bs4 import BeautifulSoup
 
+from helmet_scraper import attributes
 from helmet_scraper.claims import Claim, ClaimField, EvidenceLabel
 from helmet_scraper.fetching import FetchTarget
 from helmet_scraper.names import collapse_whitespace
@@ -13,6 +14,8 @@ from helmet_scraper.snapshots import Snapshot
 
 FetchText = Callable[[FetchTarget], str]
 SITEMAP_NAMESPACE = {"sm": "http://www.sitemaps.org/schemas/sitemap/0.9"}
+BREADCRUMB_SELECTORS = "[class*='breadcrumb'], [id*='breadcrumb'], [aria-label*='readcrumb']"
+MAX_BREADCRUMB_CHARACTERS = 300
 
 
 class Source(Protocol):
@@ -25,6 +28,22 @@ class Source(Protocol):
 
 class NotAHelmetPage(Exception):
     pass
+
+
+def breadcrumb_text(soup: BeautifulSoup) -> str | None:
+    for element in soup.select(BREADCRUMB_SELECTORS):
+        text = collapse_whitespace(element.get_text(" "))
+        if text and len(text) <= MAX_BREADCRUMB_CHARACTERS:
+            return text
+    return None
+
+
+def breadcrumb_with_type(soup: BeautifulSoup) -> str | None:
+    for element in soup.select(BREADCRUMB_SELECTORS):
+        text = collapse_whitespace(element.get_text(" "))
+        if len(text) <= MAX_BREADCRUMB_CHARACTERS and attributes.helmet_type(text):
+            return text
+    return None
 
 
 @dataclass
