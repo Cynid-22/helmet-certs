@@ -641,9 +641,18 @@ function renderFeedbackLinks() {
   }
 }
 
+let countedView = null;
+
+function countVisit() {
+  if (state.view === countedView || !window.goatcounter?.count) return;
+  countedView = state.view;
+  window.goatcounter.count({ path: state.view === "helmets" ? "/helmet-certs/" : `/helmet-certs/?view=${state.view}`, title: document.title });
+}
+
 function renderView() {
   for (const panel of document.querySelectorAll("[data-view-panel]")) panel.hidden = panel.dataset.viewPanel !== state.view;
   document.title = VIEW_PAGE_TITLES[state.view] ?? SITE_TITLE;
+  countVisit();
   document.querySelector('link[rel="canonical"]')?.setAttribute("href", state.view === "helmets" ? SITE_URL : `${SITE_URL}?view=${state.view}`);
   for (const link of document.querySelectorAll("[data-view]")) {
     if (link.dataset.view === state.view) link.setAttribute("aria-current", "page");
@@ -953,4 +962,5 @@ renderModeToggle();
 renderFeedbackLinks();
 bindEvents();
 renderView();
+document.getElementById("visit-counter")?.addEventListener("load", countVisit);
 load();
