@@ -81,6 +81,15 @@
     "note": "official site of ASAMA Helmet, Vietnamese helmet maker and logo printer, own model lines A312, A317, A103 and numbered fullface models"
   },
   {
+    "id": "axxis-global",
+    "brand": "Axxis",
+    "market": "GLOBAL",
+    "domains": [
+      "axxis-helmets.com"
+    ],
+    "note": "official brand site (Spanish brand, About page: helmets for riders worldwide); sold in Chile and Argentina through retailers such as Ripley and Falabella"
+  },
+  {
     "id": "bell-ie",
     "brand": "Bell",
     "market": "IE",
@@ -117,6 +126,15 @@
     "note": "official site, header BEON Helmets; footer address Meizhou City, Meixian District (Guangdong, China); company BEON Helmet Co., Ltd., established 2005"
   },
   {
+    "id": "bieffe-br",
+    "brand": "BIEFFE",
+    "market": "BR",
+    "domains": [
+      "bieffe.com.br"
+    ],
+    "note": "Bieffe's own product site (Portuguese, prices in BRL). Found in search results; press says Starplast (Iracemapolis SP) makes and owns the brand. Footer not read, so operator not confirmed."
+  },
+  {
     "id": "bulldog-vn",
     "brand": "Bulldog",
     "market": "VN",
@@ -142,6 +160,15 @@
       "carglosshelmet.com"
     ],
     "note": "Cargloss Helmet webstore linked from cargloss.co.id"
+  },
+  {
+    "id": "ckx-ca",
+    "brand": "CKX",
+    "market": "CA",
+    "domains": [
+      "ckxgear.com"
+    ],
+    "note": "Canadian brand; footer and about page name CKX; sells in CAD (en-ca) and USD; search result ADM Sport calls CKX Proudly Canadian"
   },
   {
     "id": "davida-uk",
@@ -196,6 +223,15 @@
       "gforce.com"
     ],
     "note": "official G-Force Racing Gear site, product pages list Junior CMR weight"
+  },
+  {
+    "id": "germot-de",
+    "brand": "Germot",
+    "market": "DE",
+    "domains": [
+      "germot.de"
+    ],
+    "note": "Germot own shop; eBay listing names GERMOT Zweirad-Zubehoer Vertriebs GmbH as maker. Also sells other brands. Domain did not come up in search results, so a person should confirm it is the brand site."
   },
   {
     "id": "givi-it-web",
@@ -254,6 +290,15 @@
     "note": "GRS brand site (us path), operated by 鼎立興實業 Dinglixing Industrial, Taiwan; products exported"
   },
   {
+    "id": "harley-davidson-us",
+    "brand": "Harley-Davidson",
+    "market": "US",
+    "domains": [
+      "harley-davidson.com"
+    ],
+    "note": "official H-D site; product page blocked by robots.txt for the probe, so no leads taken"
+  },
+  {
     "id": "held-de",
     "brand": "Held",
     "market": "DE",
@@ -281,6 +326,15 @@
     "note": "page titled HJC HELMETS KOREA OFFICIAL WEBSITE, linked from HJC global pages, run with distributor ROUTE6"
   },
   {
+    "id": "hot-leathers-us",
+    "brand": "Hot Leathers",
+    "market": "US",
+    "domains": [
+      "hotleathers.com"
+    ],
+    "note": "official Hot Leathers Shopify store (Milwaukee Leather, established 1983); US shipping and pricing"
+  },
+  {
     "id": "jpx-id",
     "brand": "JPX",
     "market": "ID",
@@ -297,6 +351,15 @@
       "kabutoamericas.com"
     ],
     "note": "Kabuto Americas product pages, footer and copy name OGK Kabuto"
+  },
+  {
+    "id": "kali-us",
+    "brand": "Kali",
+    "market": "US",
+    "domains": [
+      "kaliprotectives.com"
+    ],
+    "note": "official Kali Protectives Shopify site, English, product pages state DOT; country of sale not verified, marked US"
   },
   {
     "id": "kenny-eu",
@@ -534,6 +597,15 @@
     "note": "official Shoei worldwide site, product page shoei.com/worldwide/en/helmet/fullface/gt-air_ii/ has no h1 heading"
   },
   {
+    "id": "shot-race-gear-eu",
+    "brand": "SHOT Race Gear",
+    "market": "EU",
+    "domains": [
+      "shotracegear.com"
+    ],
+    "note": "manufacturer named as SHOT Race Gear - Powersports on a product safety listing; homepage not read, sitemap blocked by robots"
+  },
+  {
     "id": "simpson-us-web",
     "brand": "Simpson",
     "market": "US",
@@ -606,6 +678,15 @@
     "note": "Italian brand site, h1 Tucano Urbano, sells helmets across EU countries; footer and pages name Tucano Urbano and Mandelli Lab"
   },
   {
+    "id": "typhoon-helmets-us",
+    "brand": "Typhoon Helmets",
+    "market": "US",
+    "domains": [
+      "typhoonhelmets.com"
+    ],
+    "note": "official Typhoon Helmets Shopify store, free shipping within the Continental US; not the SMK Typhoon brand"
+  },
+  {
     "id": "unik-es",
     "brand": "Unik",
     "market": "ES",
@@ -613,6 +694,24 @@
       "unik.es"
     ],
     "note": "official Unik Racing site, based in Espluges de Llobregat (Spain); home page states ECE 22.06 helmets, no product pages in its sitemaps"
+  },
+  {
+    "id": "voss-global",
+    "brand": "Voss",
+    "market": "GLOBAL",
+    "domains": [
+      "voss-helmets.com"
+    ],
+    "note": "Voss Helmets, headquartered in Vancouver BC per search results; sells worldwide incl. Canada storefront (CAD)"
+  },
+  {
+    "id": "wcl-ca",
+    "brand": "WCL",
+    "market": "CA",
+    "domains": [
+      "wclhelmet.com"
+    ],
+    "note": "WCL Helmets, brand of West Coast Leather (Calgary, Western Canada); product pages are generic headings without model numbers, so no leads"
   },
   {
     "id": "wins-jp",
@@ -677,5 +776,14 @@
       "zoraxhelmets.co.uk"
     ],
     "note": "official UK site names Zorax Motorbike Helmets and states ECE 22.06, but no product pages are linked; sells mainly via Amazon UK"
+  },
+  {
+    "id": "zox-global",
+    "brand": "Zox",
+    "market": "GLOBAL",
+    "domains": [
+      "zoxhelmets.com"
+    ],
+    "note": "official Zox WordPress site with street/dirt category pages; no product pages reached (category pages list models only); sells in US and Canada"
   }
 ]

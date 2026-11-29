@@ -1,5 +1,6 @@
 import json
 import re
+import unicodedata
 from collections import defaultdict
 from collections.abc import Callable
 from pathlib import Path
@@ -41,7 +42,8 @@ SIZE_NAMED = re.compile(
 )
 TITLE_SELECTORS = "h1, title, meta[property='og:title']"
 VERSION_WORD = re.compile(r"[0-9]{1,2}|ii|iii|iv|evo|pro|plus|max")
-MATERIAL_KEYWORD = re.compile(r"shell|material|construction|outer", re.IGNORECASE)
+ROMAN_VERSION_NUMBERS = {"i": "1", "ii": "2", "iii": "3", "iv": "4"}
+MATERIAL_KEYWORD = re.compile(rf"material|construction|outer|{SHELL_KEYWORD.pattern}", re.IGNORECASE)
 RESEARCHED_FIELDS = (
     ClaimField.CERTIFICATION,
     ClaimField.WEIGHT_GRAMS,
@@ -60,6 +62,7 @@ class ResearchSite(BaseModel):
     render: bool = False
     min_interval_seconds: float | None = None
     heading_selector: str = "h1"
+    exclude_selectors: list[str] = []
     note: str | None = None
 
     @property
@@ -108,6 +111,7 @@ def _manufacturer_research_sites(paths: ProjectPaths) -> list[ResearchSite]:
                     domains=domains,
                     render=entry.get("render", False),
                     min_interval_seconds=entry.get("min_interval_seconds"),
+                    exclude_selectors=entry.get("exclude_selectors", []),
                 )
             )
     return sites
@@ -153,18 +157,40 @@ KEYWORDS: dict[ClaimField, re.Pattern] = {
     ClaimField.SHELL_MATERIAL: MATERIAL_KEYWORD,
     ClaimField.RETENTION: RETENTION_KEYWORD,
 }
+OTHER_PARTS_BY_FIELD: dict[ClaimField, re.Pattern] = {
+    ClaimField.SHELL_MATERIAL: attributes.OTHER_PART_WORDS,
+    ClaimField.RETENTION: attributes.OTHER_PART_WORDS,
+}
+
+
+def _folded(text: str) -> str:
+    decomposed = unicodedata.normalize("NFKD", romanize(text).lower())
+    return "".join(character for character in decomposed if not unicodedata.combining(character))
 
 
 def _name_tokens(text: str) -> str:
-    return "".join(re.findall(r"[a-z0-9]+", romanize(text).lower()))
+    return "".join(re.findall(r"[a-z0-9]+", _folded(text)))
+
+
+def _version_number(word: str) -> str:
+    return ROMAN_VERSION_NUMBERS.get(word, word)
+
+
+def _repeats_model_version(model_words: list[str], word: str) -> bool:
+    if not model_words:
+        return False
+    trailing = re.search(r"\d+$", model_words[-1])
+    model_version = trailing.group(0) if trailing else _version_number(model_words[-1])
+    return model_version.isdigit() and _version_number(word) == model_version
 
 
 def names_model(model: str, heading: str) -> bool:
     letters = _name_tokens(model)
     if not letters:
         return False
+    model_words = re.findall(r"[a-z0-9]+", _folded(model))
     pattern = re.compile("[^a-z0-9]*".join(re.escape(letter) for letter in letters))
-    text = romanize(heading).lower()
+    text = _folded(heading)
     for match in pattern.finditer(text):
         before, after = text[: match.start()], text[match.end():]
         if before[-1:].isalnum() and before[-1:].isalpha() == letters[0].isalpha():
@@ -172,10 +198,9 @@ def names_model(model: str, heading: str) -> bool:
         if after[:1].isalnum():
             continue
         next_word = re.match(r"[^a-z0-9]*([a-z0-9]+)", after)
-        if next_word and VERSION_WORD.fullmatch(next_word.group(1)):
+        if next_word and VERSION_WORD.fullmatch(next_word.group(1)) and not _repeats_model_version(model_words, next_word.group(1)):
             continue
         return True
-    model_words = re.findall(r"[a-z0-9]+", romanize(model).lower())
     heading_words = re.findall(r"[a-z0-9]+", text)
     extra_words = set(heading_words) - set(model_words)
     return (
@@ -214,10 +239,9 @@ def find_evidence(field: ClaimField, value: str, prose: str, heading: str, quote
         return _snippet_around(prose, position, position + len(found.matched_text))
     keyword = KEYWORDS.get(field)
     if keyword is not None:
-        for match in keyword.finditer(prose):
-            window = prose[match.start(): match.start() + KEYWORD_WINDOW_CHARACTERS].strip()
-            if _has_value(parser, window, value):
-                return window
+        for window in attributes.keyword_windows(prose, keyword, OTHER_PARTS_BY_FIELD.get(field)):
+            if _has_value(parser, window.strip(), value):
+                return window.strip()
         if field == ClaimField.WEIGHT_GRAMS:
             for match in UNIT_WEIGHT.finditer(prose):
                 if _has_value(parser, match.group(0), value):
@@ -241,7 +265,7 @@ def scanned_values(prose: str, heading: str) -> dict[ClaimField, list[str]]:
         if field == ClaimField.HELMET_TYPE:
             texts = [heading]
         elif keyword is not None:
-            texts = [prose[match.start(): match.start() + KEYWORD_WINDOW_CHARACTERS] for match in keyword.finditer(prose)]
+            texts = attributes.keyword_windows(prose, keyword, OTHER_PARTS_BY_FIELD.get(field))
         else:
             texts = [prose]
         if field == ClaimField.RETENTION and (retention := attributes.unambiguous_retention(prose)):
@@ -307,6 +331,9 @@ class ResearchSource:
         type_text = heading if attributes.helmet_type(heading) else breadcrumb_with_type(soup) or heading
         for chrome in soup.select(PAGE_CHROME_SELECTORS):
             chrome.decompose()
+        if page_site and page_site.exclude_selectors:
+            for excluded in soup.select(", ".join(page_site.exclude_selectors)):
+                excluded.decompose()
         prose = collapse_whitespace((soup.body or soup).get_text(" "))
 
         claims: list[Claim] = []

@@ -1,3 +1,5 @@
+import re
+
 import pytest
 
 from helmet_scraper import attributes
@@ -222,3 +224,88 @@ def test_more_helmet_type_wordings(text, helmet_type):
 )
 def test_more_shell_wordings(text, materials):
     assert {match.value for match in attributes.shell_materials(text)} == materials
+
+
+@pytest.mark.parametrize(
+    ("text", "grams"),
+    [("Gewicht: 1600 Gramm (+/- 50 g)", "1600"), ("Weighs 1600±50 gms", "1600"),
+     ("Gewicht / Weight: ca.1.350 g (+/- 50 g)", "1350"), ("重量：XLサイズ 約1745ｇ（±100ｇ）", "1745")],
+)
+def test_weight_wordings_from_parser_notes(text, grams):
+    assert attributes.weight_grams(text).value == grams
+
+
+@pytest.mark.parametrize(
+    ("text", "retention"),
+    [("Verschluss: Doppel-D", "double-d"), ("Fechamento: Duplo-D", "double-d"), ("マイクロラチェットバックル", "micrometric")],
+)
+def test_retention_wordings_from_parser_notes(text, retention):
+    assert attributes.retention(text).value == retention
+
+
+@pytest.mark.parametrize(
+    ("text", "helmet_type"),
+    [("Cascos Integrales Casco Eurus 4 Duo", "full-face"), ("nel mondo dei caschi modulari", "modular"),
+     ("Casque ouvert de trial, pour adulte", "open-face"), ("our brand-new 395 dirt bike helmet", "off-road"),
+     ("Dual-purpose model", "adventure")],
+)
+def test_helmet_type_wordings_from_parser_notes(text, helmet_type):
+    assert attributes.helmet_type(text).value == helmet_type
+
+
+@pytest.mark.parametrize(
+    ("text", "materials"),
+    [("帽體材質：抗衝擊性ABS。", {"thermoplastic"}), ("カーボン＆コンポジットファイバー", {"carbon", "composite"}),
+     ("ABSとポリカーボネートの複合素材", {"thermoplastic", "polycarbonate"}), ("high impact absorption", set())],
+)
+def test_shell_wordings_next_to_cjk_text(text, materials):
+    assert {match.value for match in attributes.shell_materials(text)} == materials
+
+
+def test_keyword_windows_include_the_words_just_before_the_keyword():
+    keyword = re.compile("shell", re.IGNORECASE)
+    assert attributes.keyword_windows("an injection-molded thermoplastic shell", keyword)[0].startswith("an injection-molded thermoplastic")
+    assert "carbon" not in attributes.keyword_windows("Colour: carbon. Shell: ABS", keyword)[0]
+
+
+@pytest.mark.parametrize(
+    ("prose", "field", "value"),
+    [
+        ("high resistance Fiberglass outer shell", "shell_material", "fibreglass"),
+        ("Casco injetado em ABS natural", "shell_material", "thermoplastic"),
+        ("Chất liệu vỏ: Carbon", "shell_material", "carbon"),
+        ("Made of Durable ABS (Acrylonitrile Butadiene Styrene) Material", "shell_material", "thermoplastic"),
+        ("Featuring HJC's lightweight APC (Advanced Polycarbonate Compound) shell", "shell_material", "polycarbonate"),
+        ("dilengkapi dengan Quick Release Buckle", "retention", "other"),
+        ("Padded quick-release strap system.", "retention", "other"),
+    ],
+)
+def test_research_scan_reads_parser_note_wordings(prose, field, value):
+    from helmet_scraper.claims import ClaimField
+    from helmet_scraper.sources.research import scanned_values
+
+    assert value in scanned_values(prose, "").get(ClaimField(field), [])
+
+
+@pytest.mark.parametrize(
+    "prose",
+    [
+        "Chất liệu: ABS nguyên sinh, xốp EPS mật độ dày Kính: Phủ trắng, từ polycarbonate",
+        "Casco: resina termoplástica ABS; Spoiler: policarbonato, para integração",
+        "規格 材質：ABS 認證：CNS 尺寸：Free Size 半罩式童帽 鏡片採用高強度PC材質，耐用度",
+        "dengan visor smoke berbahan polycarbonate dengan antiscratch",
+    ],
+)
+def test_a_visor_or_spoiler_material_is_not_the_shell(prose):
+    from helmet_scraper.claims import ClaimField
+    from helmet_scraper.sources.research import scanned_values
+
+    assert "polycarbonate" not in scanned_values(prose, "").get(ClaimField.SHELL_MATERIAL, [])
+
+
+def test_a_shell_named_right_after_a_visor_is_still_read():
+    from helmet_scraper.claims import ClaimField
+    from helmet_scraper.sources.research import scanned_values
+
+    prose = "Système de double écran fumé intégré Coque résine thermoplastique Écran cranté anti-rayure"
+    assert scanned_values(prose, "")[ClaimField.SHELL_MATERIAL] == ["thermoplastic"]

@@ -3490,5 +3490,23 @@
     ],
     "reason": "maker-feture-tw has a separate page for each; model codes differ (ii)",
     "auto": true
+  },
+  {
+    "brand": "MODER",
+    "models": [
+      "MORENDI",
+      "MORENDIⅡ"
+    ],
+    "reason": "maker-moder-tw has a separate page for each",
+    "auto": true
+  },
+  {
+    "brand": "Shoei",
+    "models": [
+      "J-CRUISE II",
+      "J-CRUISE III"
+    ],
+    "reason": "maker-shoei-au has a separate page for each; model codes differ (ii)",
+    "auto": true
   }
 ]

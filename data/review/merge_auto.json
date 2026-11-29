@@ -1,69 +1,34 @@
 [
   {
-    "brand": "Feture",
+    "brand": "MODER",
     "models": [
-      "DEREK Ⅲ",
-      "DEREK Ⅳ"
+      "MORENDI",
+      "MORENDIⅡ"
     ],
     "helmet_ids": [
-      "feture-derek-iii-tw",
-      "feture-derek-iv-tw"
+      "moder-morendi-tw",
+      "moder-morendiii-tw"
     ],
-    "score": 85.7,
+    "score": 93.3,
     "verdict": "distinct",
     "reasons": [
-      "maker-feture-tw has a separate page for each",
-      "model codes differ (iv)"
+      "maker-moder-tw has a separate page for each"
     ]
   },
   {
-    "brand": "Feture",
+    "brand": "Shoei",
     "models": [
-      "JAYNES",
-      "JAYNES Ⅱ"
+      "J-CRUISE II",
+      "J-CRUISE III"
     ],
     "helmet_ids": [
-      "feture-jaynes-tw",
-      "feture-jaynes-ii-tw"
+      "shoei-j-cruise-ii-au",
+      "shoei-j-cruise-iii-au"
     ],
-    "score": 85.7,
+    "score": 95.7,
     "verdict": "distinct",
     "reasons": [
-      "maker-feture-tw has a separate page for each",
-      "model codes differ (ii)"
-    ]
-  },
-  {
-    "brand": "Feture",
-    "models": [
-      "LENNON",
-      "LENNON Ⅱ"
-    ],
-    "helmet_ids": [
-      "feture-lennon-tw",
-      "feture-lennon-ii-tw"
-    ],
-    "score": 85.7,
-    "verdict": "distinct",
-    "reasons": [
-      "maker-feture-tw has a separate page for each",
-      "model codes differ (ii)"
-    ]
-  },
-  {
-    "brand": "Feture",
-    "models": [
-      "THOMAS",
-      "THOMAS Ⅱ"
-    ],
-    "helmet_ids": [
-      "feture-thomas-tw",
-      "feture-thomas-ii-tw"
-    ],
-    "score": 85.7,
-    "verdict": "distinct",
-    "reasons": [
-      "maker-feture-tw has a separate page for each",
+      "maker-shoei-au has a separate page for each",
       "model codes differ (ii)"
     ]
   }

@@ -385,3 +385,26 @@ def test_an_unreadable_pdf_gives_an_empty_page():
     from helmet_scraper.pdf_text import pdf_as_html
 
     assert pdf_as_html(b"%PDF-1.4 truncated") == "<html><body></body></html>"
+
+
+@pytest.mark.parametrize(
+    ("model", "heading", "named"),
+    [
+        ("GT-AIR 3", "Shoei GT-Air3 III (3) Solid Black Gloss Helmet", True),
+        ("J-CRUISE II", "Shoei J-Cruise II (2) Open Face Helmet Black Gloss", True),
+        ("NEOTEC I", "Shoei Neotec I (1) Motorcycle Sport Touring Helmet", True),
+        ("Formula 1 Classic", "Capacete Fórmula 1 Classic Preto Fosco", True),
+        ("GT-AIR", "Shoei GT-Air 3 Helmet", False),
+        ("GT-AIR 2", "Shoei GT-Air 2 III Helmet", False),
+    ],
+)
+def test_a_heading_that_repeats_the_version_or_adds_accents_still_names_the_model(model, heading, named):
+    from helmet_scraper.sources.research import names_model
+
+    assert names_model(model, heading) is named
+
+
+def test_a_hyphenated_pin_lock_is_pinlock_ready():
+    from helmet_scraper import attributes
+
+    assert [match.value for match in attributes.features("Pin-lock: Max Vision system.")] == ["pinlock_ready"]

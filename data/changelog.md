@@ -4,6 +4,74 @@
 
 **Needs review:** removals below.
 
+### Added
+- asama-a312-vn
+- asama-a317-vn
+- asama-a419-vn
+- asama-bao-an-vn
+- asama-bee-school-vn
+- asama-cun-iu-vn
+- asama-geddy-vn
+- asama-safe-sound-vn
+- axxis-blazer-sv
+- axxis-fenix
+- axxis-hawk-evo-sv
+- axxis-lynx-sv
+- axxis-panther-sv
+- bieffe-3-sport-hills-br
+- bieffe-b-carbon-connect-br
+- bieffe-b12-ft-br
+- bieffe-b40-essence-br
+- ckx-atlas-ca
+- ckx-rr619-ca
+- hot-leathers-t68-us
+- hot-leathers-t72-us
+- kali-octane-us
+- moder-morendiii-tw
+- norisk-rock-br
+- shoei-gt-air3-au
+- shoei-j-cruise-ii-au
+- shoei-j-cruise-iii-au
+- shoei-vfx-wr06-au
+- speedpit-b-60neo-jp
+- speedpit-gs-6-jp
+- speedpit-zf-4-jp
+- taurus-formula-1-classic-br
+- taurus-formula-1-femme-br
+- taurus-formula-1-grafic-br
+- taurus-formula-1-neo-br
+- taurus-san-marino-speed-br
+- taurus-san-marino-tittanium-br
+- taurus-wind-visor-xl-br
+- taurus-wind-xl-br
+- taurus-zarref-neon-br
+- voss-580-conquest
+- voss-601-d2
+- voss-989-moto-v
+- voss-991
+- voss-993-moto-s
+
+### Removed
+- norisk-rock-tactical-br
+
+### Changed
+- kenny-trial-up-eu: type None -> open-face
+- nolan-n70-2-x-06-eu: type None -> adventure
+- nolan-n90-3-06-eu: type None -> modular
+- nos-ns-11c-carbon-eu: -ece_22_05
+- nos-ns-15c-carbon-eu: -ece_22_05
+- nzi-eurus-4-eu: type None -> full-face
+- nzi-eurus-4-stream-eu: type None -> full-face
+- nzi-flat-track-2-eu: type None -> full-face
+- nzi-freccia-eu: type None -> full-face
+- nzi-go-rider-stream-eu: type None -> full-face
+- nzi-rcv-racing-carbon-eu: type None -> full-face
+- tucano-urbano-hyperlink-eu: type full-face -> modular
+
+## 2026-11-29
+
+**Needs review:** removals below.
+
 ### Removed
 - aerostar-amaze-in
 - aerostar-bliss-in

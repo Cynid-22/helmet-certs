@@ -33,11 +33,11 @@ WEIGHT_KEYWORD = re.compile(
     re.IGNORECASE,
 )
 SHELL_KEYWORD = re.compile(
-    r"shell|calott|guscio|carcasa|\bcoque\b|\bschale\b|\bcasque\s+en\b|vỏ\s+(?:mũ|nón|nhựa)|chất\s+liệu|\bhull\b|\bcoraza\b|helmschale|วัสดุ|材質|材质|เปลือก|外壳|外殼|帽體|帽体|帽殼|\bcangkang\b|\bskorupa\b",
+    r"shell|calott|\bcalota\b|guscio|carcasa|\bcoque\b|schale\b|\bcasque\s+en\b|\bcasco\s*(?::|injetad|feito|em\b|extern)|シェル|\bberbahan\b|\bterbuat\s+dari\b|ผลิตจาก|vỏ\s+(?:mũ|nón|nhựa)|chất\s+liệu|\bhull\b|\bcoraza\b|helmschale|วัสดุ|材質|材质|เปลือก|外壳|外殼|帽體|帽体|帽殼|\bcangkang\b|\bskorupa\b",
     re.IGNORECASE,
 )
 RETENTION_KEYWORD = re.compile(
-    r"retention|retenci[oó]n|chin\s*strap|buckle|fastener|chiusura|cierre|fermeture|verschluss|jugulaire|cinturino|\bkhóa\b|สายรัดคาง|釦環|扣環|扣环",
+    r"retention|retenci[oó]n|chin\s*strap|quick[\s-]?release\s+straps?|buckle|fastener|chiusura|cierre|fermeture|verschluss|jugulaire|cinturino|\bkhóa\b|สายรัดคาง|釦環|扣環|扣环",
     re.IGNORECASE,
 )
 
@@ -126,11 +126,8 @@ def _snippet_around(text: str, start: int, end: int) -> str:
     return window[left_marker + 1 if left_marker >= 0 else 0: right_marker if right_marker >= 0 else len(window)].strip()
 
 
-def _keyword_windows(text: str, keyword: re.Pattern) -> list[str]:
-    return [
-        text[match.start(): match.start() + KEYWORD_WINDOW_CHARACTERS].split(EXCLUSION_MARKER)[0].strip()
-        for match in keyword.finditer(text)
-    ]
+def _keyword_windows(text: str, keyword: re.Pattern, other_parts: re.Pattern | None = None) -> list[str]:
+    return [window.split(EXCLUSION_MARKER)[0].strip() for window in attributes.keyword_windows(text, keyword, other_parts)]
 
 
 class ManufacturerSource:
@@ -284,7 +281,7 @@ class ManufacturerSource:
                 break
 
         shell_materials_found: set[str] = set()
-        for window in _keyword_windows(prose, SHELL_KEYWORD):
+        for window in _keyword_windows(prose, SHELL_KEYWORD, attributes.OTHER_PART_WORDS):
             for material in attributes.shell_materials(window):
                 if material.value not in shell_materials_found:
                     shell_materials_found.add(material.value)
@@ -296,7 +293,7 @@ class ManufacturerSource:
                 claim(ClaimField.RETENTION, retention.value, _snippet_around(prose, position, position + len(retention.matched_text)))
             )
         else:
-            for window in _keyword_windows(prose, RETENTION_KEYWORD):
+            for window in _keyword_windows(prose, RETENTION_KEYWORD, attributes.OTHER_PART_WORDS):
                 if retention := attributes.retention(window):
                     claims.append(claim(ClaimField.RETENTION, retention.value, window.strip()))
                     break

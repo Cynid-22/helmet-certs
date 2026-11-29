@@ -1665,6 +1665,9 @@
     "model_strip_patterns": [
       " Helmet$"
     ],
+    "exclude_selectors": [
+      ".model-compare-section"
+    ],
     "min_interval_seconds": 6,
     "enabled": true
   },
