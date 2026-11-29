@@ -6,10 +6,10 @@ const SEARCH_DELAY_MS = 150;
 const QUOTES_SHOWN = 3;
 const SHARP_MAX = 5;
 const VIEWS = ["helmets", "standards", "sources", "method", "accessibility"];
-const SITE_TITLE = "Helmet Certification List: ECE, DOT, Snell, FIM | Helmet Certs";
+const SITE_TITLE = "Helmet Certification List and Safety Ratings: ECE, DOT, Snell, FIM | Helmet Certs";
 const SITE_URL = "https://cynid-22.github.io/helmet-certs/";
 const VIEW_PAGE_TITLES = {
-  standards: "Helmet Certification Comparison: Which Standard Is Safest | Helmet Certs",
+  standards: "Helmet Safety Standards Compared: ECE vs DOT vs Snell vs FIM | Helmet Certs",
   sources: "Sources | Helmet Certs",
   method: "Method | Helmet Certs",
   accessibility: "Accessibility | Helmet Certs",
